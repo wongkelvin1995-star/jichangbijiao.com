@@ -104,7 +104,7 @@ describe("Title 的站名后缀（审计 TS-06）", () => {
     assert.equal(documentTitle(tooLong), tooLong);
     const home = "机场比较：18 家机场套餐价格、每 GB 成本与线路对比";
     assert.equal(documentTitle(home), home);
-    assert.equal(documentTitle("2026 机场比较与推荐指南"), "2026 机场比较与推荐指南");
+    assert.equal(documentTitle("2026 机场比较与机场推荐指南"), "2026 机场比较与机场推荐指南");
   });
 
   it("buildMetadata 一律输出 absolute 标题，absoluteTitle 不再影响后缀；Open Graph 与 Twitter 的标题不加后缀", () => {

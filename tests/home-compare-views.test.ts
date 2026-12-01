@@ -294,7 +294,7 @@ describe("首页 Title 与描述（2026-11-25 站长决定）", () => {
     const seo = getHomeSeo();
     assert.deepEqual(seo, { ...homeSeoText(real.length, board), h1: HOME_H1 });
     assert.ok(seo.title.includes(`${real.length} 家`));
-    assert.equal(HOME_SEO.h1, "2026 机场比较与推荐指南");
+    assert.equal(HOME_SEO.h1, "2026 机场比较与机场推荐指南");
   });
 
   it("主导航里排行榜的说明是「排名、价格榜与品牌速览」", () => {

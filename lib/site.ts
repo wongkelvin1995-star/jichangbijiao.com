@@ -32,10 +32,10 @@ export const PUBLISHER = {
 };
 
 /**
- * 首页的 h1：原始建站说明指定的「2026 机场比较与推荐指南」（components/home/Hero.tsx 使用）。
+ * 首页的 h1：原始建站说明指定的「2026 机场比较与机场推荐指南」（components/home/Hero.tsx 使用）。
  * 首页的 Title 与 Meta Description 不再写在这里，由 lib/home-seo.ts 用现算的品牌数调用 homeSeoText() 生成。
  */
-export const HOME_H1 = "2026 机场比较与推荐指南";
+export const HOME_H1 = "2026 机场比较与机场推荐指南";
 export const HOME_SEO = { h1: HOME_H1 } as const;
 
 /**
