@@ -1,0 +1,138 @@
+{
+  "brandId": "muguang-jiasu",
+  "receivedAt": "2026-11-13",
+  "provenance": "站长 2026-11-13 说明：这组图的数据由品牌方提供，品牌方无法提供更多测试细节；带 tizituijian.cc-lab 水印的三张卡片出自站长自己的站点；节点批量测速图的速度单位为 MB/s。 后续核对结论：节点批量测速图实为闪跃的测速图改换标题与时间，不采用。",
+  "fieldTests": [],
+  "notUsed": [
+    {
+      "id": "node-batch-relabelled",
+      "what": "节点批量测速图：标题为“快狸 · 节点测速实测”，页脚测试时间写 2026-08-11 19:52:22",
+      "why": "2026-11-13 核对发现，这张图的表格主体与闪跃 FlashLeap 的 MiaoKo 原始测速图（*.sbs-4998，测试时间 2026-07-18 21:18:08）逐行相同，节点名称也是闪跃的命名方式；本图的标题与测试时间是后期替换的。它不是暮光加速的测试数据，曾短暂生成为公开记录，已撤下，不得使用。",
+      "file": "Desktop/更改后的 MD/幕光加速-节点测速实测.png",
+      "asShown": {
+        "title": "快狸 · 节点测速实测 | 原始测速主体数据保留",
+        "footer": [
+          "已核实 TLS 证书。TLS RTT 为单次数据交换延迟，HTTPS Ping 为单次请求体感延迟。",
+          "主端=4.3.3 (696) 喵速=4.7.0 (A11-32) 珠海联通 9Gbps32线程，线程=32 概要=50/50 排序=平均速度降序 过滤器=",
+          "测试时间：2026-08-11 19:52:22（CST），本图为实测结果，原始测速主体数据保留。"
+        ],
+        "note": "标题与页脚最后一行的文字是后期替换的，表格主体是工具输出"
+      },
+      "readings": "逐行读数见 speedtests-shanyue.json（闪跃原图转录）"
+    },
+    {
+      "id": "peak-card-2026-10-19",
+      "what": "晚高峰实测性能遥测卡片（2026-10-19 晚高峰，Clash Verge Rev / Speedtest.net）",
+      "asShown": {
+        "title": "暮光加速 · 晚高峰实测性能遥测 (Speed & Latency Telemetry)",
+        "statusLine": "晚高峰三网全绿 / 0% 专线丢包",
+        "rows": [
+          {
+            "region": "HK",
+            "latencyMs": 26,
+            "downloadMbps": 509
+          },
+          {
+            "region": "TW",
+            "latencyMs": 40,
+            "downloadMbps": 107
+          },
+          {
+            "region": "SG",
+            "latencyMs": 43,
+            "downloadMbps": 419
+          },
+          {
+            "region": "JP",
+            "latencyMs": 53,
+            "downloadMbps": 150
+          },
+          {
+            "region": "US",
+            "latencyMs": 160,
+            "downloadMbps": 19
+          }
+        ]
+      },
+      "why": "没有具体时间、测试网络与原始输出；卡片把速度写成 Mbps，数值却与节点批量测速图的 MB/s 读数同一量级（例如 419 对 419.59、150 对 149.55），两者单位对不上，暂不使用。"
+    },
+    {
+      "id": "unlock-card",
+      "what": "流媒体与 AI 服务可用性矩阵卡片（RegionRestrictionCheck，无日期）",
+      "asShown": {
+        "title": "暮光加速 · 流媒体与 AI 服务可用性矩阵 (Service Availability Matrix)",
+        "sourceLine": "数据来源：梯子推荐实验室抽样检测 · 原生落地节点优先",
+        "rows": [
+          {
+            "group": "AI",
+            "service": "ChatGPT (OpenAI)",
+            "status": "Operational",
+            "captionAsShown": "GPT-4o / Canvas 原生支持"
+          },
+          {
+            "group": "AI",
+            "service": "Claude (Anthropic)",
+            "status": "Operational",
+            "captionAsShown": "Sonnet 3.5 纯净原生 IP"
+          },
+          {
+            "group": "AI",
+            "service": "Gemini (Google)",
+            "status": "Partial（部分节点）",
+            "captionAsShown": "高级多模态区域访问"
+          },
+          {
+            "group": "流媒体",
+            "service": "Netflix",
+            "status": "Operational",
+            "captionAsShown": "非自制剧 / 4K HDR 全解锁"
+          },
+          {
+            "group": "流媒体",
+            "service": "Disney+",
+            "status": "Operational",
+            "captionAsShown": "全区原创与 IMAX 增强"
+          },
+          {
+            "group": "流媒体",
+            "service": "YouTube Premium",
+            "status": "Operational",
+            "captionAsShown": "4K 60FPS 极速缓冲无广告"
+          },
+          {
+            "group": "流媒体",
+            "service": "TikTok",
+            "status": "Operational",
+            "captionAsShown": "换区算法推流免拔卡"
+          },
+          {
+            "group": "流媒体",
+            "service": "Spotify",
+            "status": "Operational",
+            "captionAsShown": "全球无限制账号漫游"
+          }
+        ]
+      },
+      "why": "没有检测日期与逐节点结果，不能作为检测记录。其中的服务名称并入品牌自述的宣称列表（YouTube Premium、TikTok、Spotify、Gemini 部分节点），图中的宣传性描述不采用。"
+    },
+    {
+      "id": "topology-card",
+      "what": "网络拓扑路径图",
+      "asShown": {
+        "title": "暮光加速 · 网络拓扑路径图 (Network Path Observatory)",
+        "path": [
+          "用户本地设备：PC / 手机 / 软路由；加密协议 VLESS / Shadowsocks",
+          "国内中转入口：国内 BGP 智能入口调度",
+          "BGP 专线智能调度，跨境光纤直连",
+          "海外落地集群：覆盖主流亚太与欧美核心枢纽节点；原生住宅 / 双 ISP 纯净 IP",
+          "目标终端服务：ChatGPT、Claude、Netflix；0% 专线丢包"
+        ],
+        "differsFromBrandProfile": [
+          "图中协议为 VLESS / Shadowsocks，品牌档案为 VLESS",
+          "图中落地覆盖亚太与欧美，品牌档案的节点地区为香港、台湾、日本、新加坡、美国"
+        ]
+      },
+      "why": "示意图，不是测试数据；线路类型已在品牌档案中。"
+    }
+  ]
+}

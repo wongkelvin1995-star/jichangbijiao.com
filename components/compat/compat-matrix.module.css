@@ -1,0 +1,115 @@
+@reference "../../app/globals.css";
+
+/*
+ * 兼容性矩阵（/ranking/ 的「AI 与流媒体兼容性」）专用样式。
+ * 矩阵有一百多格，原来每格都有一层包裹 div、一长串工具类和一个内联 SVG 图标，HTML 很重。
+ * 这里把这些元素上原有的工具类原样搬过来（@apply），标记里只留短 class，看起来与原来一样：
+ *  - 行标题（品牌名那一列）：吸在左侧、最后一行不画下边框、整行悬停时变色；
+ *  - 格子：去掉包裹 div 后，用「子元素按内容定宽、相邻元素上下间隔 0.375rem」还原原来竖排、左对齐、gap-1.5 的排法；
+ *  - 状态标记的图标：改成 ::before 加遮罩图，图形与原来的 SVG 相同，颜色跟随文字颜色；
+ *  - 本站检测、品牌方数据、品牌自述三种附加行。
+ * 不在 Tailwind 的 layer 里：同一个属性会盖过 globals.css 里 .data-table 的样式，这正是这里要的。
+ * 只有 CompatMatrix.tsx 引入这个文件。品牌页的兼容性卡片（BrandCompat）不用它：测试会直接加载品牌页，那条引用链里不放 CSS。
+ * Tailwind 的组件类（badge、tnum 等）不能 @apply，仍然写在标记里。
+ */
+
+/* ---------- 行标题：品牌名与本站检测进度 ---------- */
+
+.matrix tbody th {
+  @apply left-0 z-[5] border-border/70 bg-surface px-3 py-2 align-top text-sm font-semibold whitespace-normal text-text shadow-[1px_0_0_0_var(--color-border)];
+}
+
+.matrix tbody tr:last-child th {
+  @apply border-b-0;
+}
+
+@media (hover: hover) {
+  .matrix tbody tr:hover th {
+    background-color: color-mix(in srgb, var(--color-surface-hover) 60%, var(--color-surface));
+  }
+}
+
+.matrix tbody th > a {
+  @apply inline-flex min-h-9 items-center break-all hover:text-primary;
+}
+
+/* 本站检测进度：披露信息，字号不小于 12px（审计 UI-04） */
+.matrix tbody th > span {
+  @apply block text-xs leading-4 font-normal tracking-normal text-muted;
+}
+
+/* ---------- 格子：没有包裹 div，子元素竖排、按内容定宽 ---------- */
+
+.matrix tbody td {
+  @apply px-2.5;
+}
+
+/* 每组场景的第一列：左侧分隔线 */
+.groupStart {
+  @apply border-l border-l-border/70;
+}
+
+.matrix tbody td > * {
+  width: fit-content;
+}
+
+.matrix tbody td > span {
+  display: flex;
+}
+
+.matrix tbody td > a {
+  display: block;
+}
+
+.matrix tbody td > * + * {
+  @apply mt-1.5;
+}
+
+/* ---------- 状态标记：图标用遮罩图，颜色取 currentColor ---------- */
+
+.state::before {
+  content: "";
+  width: 0.75rem;
+  height: 0.75rem;
+  flex-shrink: 0;
+  background-color: currentColor;
+  -webkit-mask: var(--state-icon) center / contain no-repeat;
+  mask: var(--state-icon) center / contain no-repeat;
+}
+
+.ok {
+  --state-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
+  @apply border-success/30 bg-success/10 text-success;
+}
+
+.fail {
+  --state-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6.5 6.5l11 11M17.5 6.5l-11 11'/%3E%3C/svg%3E");
+  @apply border-danger/30 bg-danger/10 text-danger;
+}
+
+.untested {
+  --state-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='3.2 3.6'%3E%3Ccircle cx='12' cy='12' r='8'/%3E%3C/svg%3E");
+  @apply border-dashed border-border text-muted;
+}
+
+/* ---------- 附加行（披露信息，字号不小于 12px，审计 UI-04） ---------- */
+
+/* 本站检测：日期与解锁节点数 */
+.site {
+  @apply text-xs leading-4 text-muted;
+}
+
+/* 品牌方 / 第三方数据：警示色加左侧竖线，与状态标记明显不同 */
+.ext {
+  @apply border-l-2 border-warning/60 pl-1.5 text-xs leading-4 text-warning;
+}
+
+.site > span,
+.ext > span {
+  white-space: nowrap;
+}
+
+/* 品牌自述小标签 */
+.claim {
+  @apply rounded border border-border px-1 text-xs leading-4 font-medium text-muted;
+}

@@ -1,0 +1,8873 @@
+[
+  {
+    "id": "ft-breezenet-node-batch-2026-07-19",
+    "brandId": "breezenet",
+    "kind": "node_batch",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-19T18:38:20+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，32 线程",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "speedUnit": "MB/s",
+    "threads": 32,
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港 01",
+        "tlsRttMs": 99,
+        "httpsMs": 890,
+        "avgSpeed": 540.76,
+        "maxSpeed": 608,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 02",
+        "tlsRttMs": 112,
+        "httpsMs": 535,
+        "avgSpeed": 468.91,
+        "maxSpeed": 570.52,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 03",
+        "tlsRttMs": 100,
+        "httpsMs": 490,
+        "avgSpeed": 541.03,
+        "maxSpeed": 589.53,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 04",
+        "tlsRttMs": 101,
+        "httpsMs": 502,
+        "avgSpeed": 533.31,
+        "maxSpeed": 612.47,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 05",
+        "tlsRttMs": 97,
+        "httpsMs": 601,
+        "avgSpeed": 546.2,
+        "maxSpeed": 602.27,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 06",
+        "tlsRttMs": 108,
+        "httpsMs": 1172,
+        "avgSpeed": 535.54,
+        "maxSpeed": 619.64,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 07",
+        "tlsRttMs": 112,
+        "httpsMs": 640,
+        "avgSpeed": 545.47,
+        "maxSpeed": 618.96,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 08",
+        "tlsRttMs": 115,
+        "httpsMs": 548,
+        "avgSpeed": 538.64,
+        "maxSpeed": 592.49,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 09",
+        "tlsRttMs": 211,
+        "httpsMs": 598,
+        "avgSpeed": 544.2,
+        "maxSpeed": 606.69,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 10",
+        "tlsRttMs": 108,
+        "httpsMs": 528,
+        "avgSpeed": 512.01,
+        "maxSpeed": 604.03,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 11",
+        "tlsRttMs": 114,
+        "httpsMs": 530,
+        "avgSpeed": 541.99,
+        "maxSpeed": 612.47,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 12",
+        "tlsRttMs": 105,
+        "httpsMs": 881,
+        "avgSpeed": 519.28,
+        "maxSpeed": 590.04,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 13",
+        "tlsRttMs": 102,
+        "httpsMs": 526,
+        "avgSpeed": 538.88,
+        "maxSpeed": 586.1,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 14",
+        "tlsRttMs": 106,
+        "httpsMs": 569,
+        "avgSpeed": 530.02,
+        "maxSpeed": 586.72,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 15",
+        "tlsRttMs": 111,
+        "httpsMs": 519,
+        "avgSpeed": 516.84,
+        "maxSpeed": 593.04,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 01",
+        "tlsRttMs": 175,
+        "httpsMs": 1126,
+        "avgSpeed": 87.22,
+        "maxSpeed": 107.61,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 02",
+        "tlsRttMs": 213,
+        "httpsMs": 1453,
+        "avgSpeed": 0,
+        "maxSpeed": 0,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 03",
+        "tlsRttMs": 176,
+        "httpsMs": 1197,
+        "avgSpeed": 96.35,
+        "maxSpeed": 113.86,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 04",
+        "tlsRttMs": 204,
+        "httpsMs": 936,
+        "avgSpeed": 103,
+        "maxSpeed": 113.63,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 05",
+        "tlsRttMs": 151,
+        "httpsMs": 1136,
+        "avgSpeed": 73.28,
+        "maxSpeed": 99.95,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 01",
+        "tlsRttMs": 79,
+        "httpsMs": 514,
+        "avgSpeed": 297.37,
+        "maxSpeed": 412.44,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 02",
+        "tlsRttMs": 93,
+        "httpsMs": 466,
+        "avgSpeed": 251.14,
+        "maxSpeed": 307.95,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 03",
+        "tlsRttMs": 96,
+        "httpsMs": 481,
+        "avgSpeed": 194.94,
+        "maxSpeed": 528.35,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 04",
+        "tlsRttMs": 89,
+        "httpsMs": 451,
+        "avgSpeed": 302.48,
+        "maxSpeed": 405.75,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 05",
+        "tlsRttMs": 84,
+        "httpsMs": 458,
+        "avgSpeed": 135.34,
+        "maxSpeed": 432.97,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 06",
+        "tlsRttMs": 95,
+        "httpsMs": 845,
+        "avgSpeed": 401.25,
+        "maxSpeed": 446.39,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 07",
+        "tlsRttMs": 85,
+        "httpsMs": 442,
+        "avgSpeed": 293.36,
+        "maxSpeed": 357.28,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 08",
+        "tlsRttMs": 84,
+        "httpsMs": 436,
+        "avgSpeed": 281.28,
+        "maxSpeed": 385.64,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 09",
+        "tlsRttMs": 94,
+        "httpsMs": 505,
+        "avgSpeed": 335.67,
+        "maxSpeed": 534.96,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 10",
+        "tlsRttMs": 78,
+        "httpsMs": 439,
+        "avgSpeed": 281.29,
+        "maxSpeed": 423.69,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 01",
+        "tlsRttMs": 143,
+        "httpsMs": 844,
+        "avgSpeed": 133.9,
+        "maxSpeed": 217.59,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 02",
+        "tlsRttMs": 136,
+        "httpsMs": 1230,
+        "avgSpeed": 174.32,
+        "maxSpeed": 316,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 03",
+        "tlsRttMs": 139,
+        "httpsMs": 951,
+        "avgSpeed": 99.42,
+        "maxSpeed": 191.75,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 04",
+        "tlsRttMs": 143,
+        "httpsMs": 731,
+        "avgSpeed": 257.97,
+        "maxSpeed": 382.99,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 05",
+        "tlsRttMs": 137,
+        "httpsMs": 708,
+        "avgSpeed": 0.008,
+        "maxSpeed": 0.08,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 06",
+        "tlsRttMs": 135,
+        "httpsMs": 704,
+        "avgSpeed": 208.59,
+        "maxSpeed": 321.37,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 07",
+        "tlsRttMs": 142,
+        "httpsMs": 712,
+        "avgSpeed": 79.73,
+        "maxSpeed": 217.88,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 08",
+        "tlsRttMs": 137,
+        "httpsMs": 703,
+        "avgSpeed": 175.06,
+        "maxSpeed": 356.04,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 09",
+        "tlsRttMs": 135,
+        "httpsMs": 1121,
+        "avgSpeed": 117.02,
+        "maxSpeed": 233.69,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 10",
+        "tlsRttMs": 135,
+        "httpsMs": 1755,
+        "avgSpeed": 157.1,
+        "maxSpeed": 360.38,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 01",
+        "tlsRttMs": 243,
+        "httpsMs": 1009,
+        "avgSpeed": 9.9,
+        "maxSpeed": 11.64,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 02",
+        "tlsRttMs": 250,
+        "httpsMs": 1013,
+        "avgSpeed": 11.92,
+        "maxSpeed": 23.76,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 03",
+        "tlsRttMs": 247,
+        "httpsMs": 991,
+        "avgSpeed": 21.03,
+        "maxSpeed": 90.6,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 04",
+        "tlsRttMs": 246,
+        "httpsMs": 993,
+        "avgSpeed": 15.52,
+        "maxSpeed": 47.42,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 05",
+        "tlsRttMs": 250,
+        "httpsMs": 1010,
+        "avgSpeed": 13.08,
+        "maxSpeed": 20.49,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 06",
+        "tlsRttMs": 246,
+        "httpsMs": 1060,
+        "avgSpeed": 17.49,
+        "maxSpeed": 52.86,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 07",
+        "tlsRttMs": 250,
+        "httpsMs": 995,
+        "avgSpeed": 13.49,
+        "maxSpeed": 26.3,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 08",
+        "tlsRttMs": 244,
+        "httpsMs": 998,
+        "avgSpeed": 12.5,
+        "maxSpeed": 22.66,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 09",
+        "tlsRttMs": 249,
+        "httpsMs": 1013,
+        "avgSpeed": 15.99,
+        "maxSpeed": 55.22,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 10",
+        "tlsRttMs": 246,
+        "httpsMs": 1015,
+        "avgSpeed": 11.42,
+        "maxSpeed": 21.44,
+        "udpType": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 测速截图，站长存档"
+      }
+    ],
+    "notes": "速度按工具输出的 MB/s 记录，1 MB/s 等于 8 Mbps。测试使用 9 Gbps 线路和 32 线程，带宽远高于一般家庭宽带，读数不代表日常使用速度。台湾 02 节点速度为 0，日本 05 节点只有 8 KB/s。",
+    "status": "published"
+  },
+  {
+    "id": "ft-breezenet-node-unlock-2026-07-19",
+    "brandId": "breezenet",
+    "kind": "node_unlock",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-19T18:29:03+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，流媒体检测脚本",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "services": [
+      "YouTube",
+      "Netflix",
+      "Disney+"
+    ],
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港 01",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 02",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 03",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 04",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 05",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 06",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 07",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 08",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 09",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 10",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 11",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 12",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 13",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 14",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 15",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 01",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 02",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 03",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 04",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 05",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 01",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 02",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 03",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 04",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 05",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 06",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 07",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 08",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 09",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 10",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 01",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 02",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 03",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 04",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 05",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 06",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 07",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 08",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 09",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 10",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 01",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 02",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 03",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 04",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 05",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 06",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 07",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 08",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 09",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 10",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 检测截图，站长存档"
+      }
+    ],
+    "notes": "结果是检测当时的状态，流媒体平台的策略会变化。",
+    "status": "published"
+  },
+  {
+    "id": "ft-dalaoyun-node-batch-2026-09-23",
+    "brandId": "dalaoyun",
+    "kind": "node_batch",
+    "conductedBy": "brand",
+    "testedAt": "2026-09-23T15:13:41+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.6.3，32 线程",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "speedUnit": "MB/s",
+    "threads": 32,
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港01",
+        "tlsRttMs": 23,
+        "httpsMs": 818,
+        "avgSpeed": 24.58,
+        "maxSpeed": 43.11,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港02",
+        "tlsRttMs": 30,
+        "httpsMs": 183,
+        "avgSpeed": 22.45,
+        "maxSpeed": 22.65,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港03",
+        "tlsRttMs": 127,
+        "httpsMs": 894,
+        "avgSpeed": 21.17,
+        "maxSpeed": 22.65,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港04",
+        "tlsRttMs": 22,
+        "httpsMs": 377,
+        "avgSpeed": 23.11,
+        "maxSpeed": 28.24,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港05",
+        "tlsRttMs": 28,
+        "httpsMs": 787,
+        "avgSpeed": 21.19,
+        "maxSpeed": 22.61,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港06",
+        "tlsRttMs": 23,
+        "httpsMs": 388,
+        "avgSpeed": 24.02,
+        "maxSpeed": 38.34,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港07",
+        "tlsRttMs": 27,
+        "httpsMs": 160,
+        "avgSpeed": 22.47,
+        "maxSpeed": 22.97,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港08",
+        "tlsRttMs": 34,
+        "httpsMs": 403,
+        "avgSpeed": 22.37,
+        "maxSpeed": 22.49,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港09",
+        "tlsRttMs": 26,
+        "httpsMs": 397,
+        "avgSpeed": 22.5,
+        "maxSpeed": 24.02,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港10",
+        "tlsRttMs": 26,
+        "httpsMs": 366,
+        "avgSpeed": 9.46,
+        "maxSpeed": 22.44,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港11",
+        "tlsRttMs": 35,
+        "httpsMs": 517,
+        "avgSpeed": 24.13,
+        "maxSpeed": 36.05,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港12",
+        "tlsRttMs": 32,
+        "httpsMs": 679,
+        "avgSpeed": 20.47,
+        "maxSpeed": 22.64,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港13",
+        "tlsRttMs": 26,
+        "httpsMs": 328,
+        "avgSpeed": 20.57,
+        "maxSpeed": 22.56,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港14",
+        "tlsRttMs": 29,
+        "httpsMs": 325,
+        "avgSpeed": 22.59,
+        "maxSpeed": 23.02,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港15",
+        "tlsRttMs": 25,
+        "httpsMs": 246,
+        "avgSpeed": 19.65,
+        "maxSpeed": 22.69,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港16",
+        "tlsRttMs": 97,
+        "httpsMs": 465,
+        "avgSpeed": 22.66,
+        "maxSpeed": 23.47,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港17",
+        "tlsRttMs": 29,
+        "httpsMs": 606,
+        "avgSpeed": 21.73,
+        "maxSpeed": 22.55,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港18",
+        "tlsRttMs": 233,
+        "httpsMs": 1007,
+        "avgSpeed": 22.53,
+        "maxSpeed": 23.15,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港19",
+        "tlsRttMs": 28,
+        "httpsMs": 321,
+        "avgSpeed": 16.89,
+        "maxSpeed": 22.61,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港20",
+        "tlsRttMs": 29,
+        "httpsMs": 710,
+        "avgSpeed": 20.25,
+        "maxSpeed": 22.65,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾01",
+        "tlsRttMs": 66,
+        "httpsMs": 336,
+        "avgSpeed": 23.9,
+        "maxSpeed": 41.2,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾02",
+        "tlsRttMs": 57,
+        "httpsMs": 306,
+        "avgSpeed": 22.85,
+        "maxSpeed": 27.26,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾03",
+        "tlsRttMs": 66,
+        "httpsMs": 340,
+        "avgSpeed": 23.91,
+        "maxSpeed": 45.07,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾04",
+        "tlsRttMs": 61,
+        "httpsMs": 336,
+        "avgSpeed": 21.44,
+        "maxSpeed": 24.66,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾05",
+        "tlsRttMs": 65,
+        "httpsMs": 360,
+        "avgSpeed": 24.07,
+        "maxSpeed": 43.95,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾06",
+        "tlsRttMs": 67,
+        "httpsMs": 490,
+        "avgSpeed": 22.31,
+        "maxSpeed": 25.26,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾07",
+        "tlsRttMs": 75,
+        "httpsMs": 719,
+        "avgSpeed": 24.06,
+        "maxSpeed": 43.21,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾08",
+        "tlsRttMs": 72,
+        "httpsMs": 363,
+        "avgSpeed": 23.94,
+        "maxSpeed": 41.59,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾09",
+        "tlsRttMs": 149,
+        "httpsMs": 439,
+        "avgSpeed": 23.5,
+        "maxSpeed": 36.67,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾10",
+        "tlsRttMs": 136,
+        "httpsMs": 415,
+        "avgSpeed": 22.3,
+        "maxSpeed": 28.01,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡01",
+        "tlsRttMs": 69,
+        "httpsMs": 587,
+        "avgSpeed": 22.42,
+        "maxSpeed": 27.75,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡02",
+        "tlsRttMs": 76,
+        "httpsMs": 346,
+        "avgSpeed": 22.48,
+        "maxSpeed": 28.83,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡03",
+        "tlsRttMs": 64,
+        "httpsMs": 457,
+        "avgSpeed": 22.59,
+        "maxSpeed": 28.1,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡04",
+        "tlsRttMs": 67,
+        "httpsMs": 475,
+        "avgSpeed": 24,
+        "maxSpeed": 41.31,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡05",
+        "tlsRttMs": 78,
+        "httpsMs": 540,
+        "avgSpeed": 22.36,
+        "maxSpeed": 28.67,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡06",
+        "tlsRttMs": 70,
+        "httpsMs": 352,
+        "avgSpeed": 22.58,
+        "maxSpeed": 28.04,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡07",
+        "tlsRttMs": 69,
+        "httpsMs": 406,
+        "avgSpeed": 22.94,
+        "maxSpeed": 30.15,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡08",
+        "tlsRttMs": 63,
+        "httpsMs": 430,
+        "avgSpeed": 22.68,
+        "maxSpeed": 28.79,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡09",
+        "tlsRttMs": 72,
+        "httpsMs": 383,
+        "avgSpeed": 22.73,
+        "maxSpeed": 30,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡10",
+        "tlsRttMs": 65,
+        "httpsMs": 321,
+        "avgSpeed": 22.74,
+        "maxSpeed": 28.78,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本01",
+        "tlsRttMs": 91,
+        "httpsMs": 495,
+        "avgSpeed": 22.53,
+        "maxSpeed": 32.83,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本02",
+        "tlsRttMs": 73,
+        "httpsMs": 1471,
+        "avgSpeed": 12.92,
+        "maxSpeed": 35.69,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本03",
+        "tlsRttMs": 75,
+        "httpsMs": 425,
+        "avgSpeed": 12.53,
+        "maxSpeed": 22.69,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本04",
+        "tlsRttMs": 77,
+        "httpsMs": 445,
+        "avgSpeed": 12.56,
+        "maxSpeed": 23.25,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本05",
+        "tlsRttMs": null,
+        "httpsMs": null,
+        "avgSpeed": 0,
+        "maxSpeed": 0,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本06",
+        "tlsRttMs": null,
+        "httpsMs": null,
+        "avgSpeed": 0,
+        "maxSpeed": 0,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本07",
+        "tlsRttMs": 76,
+        "httpsMs": 459,
+        "avgSpeed": 13.62,
+        "maxSpeed": 33.12,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本08",
+        "tlsRttMs": 76,
+        "httpsMs": 437,
+        "avgSpeed": 14.21,
+        "maxSpeed": 35.66,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本09",
+        "tlsRttMs": null,
+        "httpsMs": null,
+        "avgSpeed": 0,
+        "maxSpeed": 0,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本10",
+        "tlsRttMs": 71,
+        "httpsMs": 431,
+        "avgSpeed": 12.59,
+        "maxSpeed": 23.28,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国01",
+        "tlsRttMs": 182,
+        "httpsMs": 1354,
+        "avgSpeed": 24.22,
+        "maxSpeed": 34.2,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国02",
+        "tlsRttMs": 180,
+        "httpsMs": 1305,
+        "avgSpeed": 23.18,
+        "maxSpeed": 33.64,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国03",
+        "tlsRttMs": 176,
+        "httpsMs": 1338,
+        "avgSpeed": 19.24,
+        "maxSpeed": 24.45,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国04",
+        "tlsRttMs": 182,
+        "httpsMs": 992,
+        "avgSpeed": 23.2,
+        "maxSpeed": 30.69,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国05",
+        "tlsRttMs": 179,
+        "httpsMs": 1176,
+        "avgSpeed": 24.46,
+        "maxSpeed": 34.49,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国06",
+        "tlsRttMs": 180,
+        "httpsMs": 1350,
+        "avgSpeed": 19.85,
+        "maxSpeed": 29.98,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国07",
+        "tlsRttMs": 486,
+        "httpsMs": 1421,
+        "avgSpeed": 19.1,
+        "maxSpeed": 26.33,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国08",
+        "tlsRttMs": 182,
+        "httpsMs": 1276,
+        "avgSpeed": 23.15,
+        "maxSpeed": 33.93,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国09",
+        "tlsRttMs": 185,
+        "httpsMs": 779,
+        "avgSpeed": 21.43,
+        "maxSpeed": 26.3,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国10",
+        "tlsRttMs": 179,
+        "httpsMs": 1408,
+        "avgSpeed": 18.25,
+        "maxSpeed": 24.89,
+        "udpType": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 测速截图，站长存档"
+      }
+    ],
+    "notes": "速度按工具输出的 MB/s 记录，1 MB/s 等于 8 Mbps。测试使用 9 Gbps 线路和 32 线程，读数不代表日常使用速度。日本 05、06、09 三个节点没有延迟读数，速度为 0。图中共 60 个节点，没有韩国节点。",
+    "status": "published"
+  },
+  {
+    "id": "ft-firefly-node-batch-2026-07-16",
+    "brandId": "firefly",
+    "kind": "node_batch",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-16T01:14:26+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，32 线程",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "speedUnit": "MB/s",
+    "threads": 32,
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港0001",
+        "tlsRttMs": 91,
+        "httpsMs": 434,
+        "avgSpeed": 0,
+        "maxSpeed": 0,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0002",
+        "tlsRttMs": 112,
+        "httpsMs": 802,
+        "avgSpeed": 540.74,
+        "maxSpeed": 614.18,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0003",
+        "tlsRttMs": 107,
+        "httpsMs": 535,
+        "avgSpeed": 542.44,
+        "maxSpeed": 625.47,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0004",
+        "tlsRttMs": 115,
+        "httpsMs": 564,
+        "avgSpeed": 548.04,
+        "maxSpeed": 634.72,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0005",
+        "tlsRttMs": 97,
+        "httpsMs": 529,
+        "avgSpeed": 543.11,
+        "maxSpeed": 616.13,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0006",
+        "tlsRttMs": 112,
+        "httpsMs": 538,
+        "avgSpeed": 525.51,
+        "maxSpeed": 605.02,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0007",
+        "tlsRttMs": 117,
+        "httpsMs": 514,
+        "avgSpeed": 541.9,
+        "maxSpeed": 598.76,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0008",
+        "tlsRttMs": 102,
+        "httpsMs": 532,
+        "avgSpeed": 550.55,
+        "maxSpeed": 620.28,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0009",
+        "tlsRttMs": 111,
+        "httpsMs": 573,
+        "avgSpeed": 533.7,
+        "maxSpeed": 571.7,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0010",
+        "tlsRttMs": 106,
+        "httpsMs": 565,
+        "avgSpeed": 539.9,
+        "maxSpeed": 592.1,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0011",
+        "tlsRttMs": 114,
+        "httpsMs": 589,
+        "avgSpeed": 541.95,
+        "maxSpeed": 584.19,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0012",
+        "tlsRttMs": 108,
+        "httpsMs": 667,
+        "avgSpeed": 520.42,
+        "maxSpeed": 613.91,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0013",
+        "tlsRttMs": 109,
+        "httpsMs": 551,
+        "avgSpeed": 536.68,
+        "maxSpeed": 605.86,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0014",
+        "tlsRttMs": 105,
+        "httpsMs": 583,
+        "avgSpeed": 542.7,
+        "maxSpeed": 609.81,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港0015",
+        "tlsRttMs": 102,
+        "httpsMs": 634,
+        "avgSpeed": 547.27,
+        "maxSpeed": 601.06,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾0001",
+        "tlsRttMs": 184,
+        "httpsMs": 1025,
+        "avgSpeed": 92.61,
+        "maxSpeed": 114.23,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾0002",
+        "tlsRttMs": 188,
+        "httpsMs": 1192,
+        "avgSpeed": 82.72,
+        "maxSpeed": 106.78,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾0003",
+        "tlsRttMs": 186,
+        "httpsMs": 843,
+        "avgSpeed": 30.55,
+        "maxSpeed": 86.49,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾0004",
+        "tlsRttMs": 169,
+        "httpsMs": 917,
+        "avgSpeed": 76.51,
+        "maxSpeed": 95.67,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾0005",
+        "tlsRttMs": 163,
+        "httpsMs": 772,
+        "avgSpeed": 71.24,
+        "maxSpeed": 96.68,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0001",
+        "tlsRttMs": 99,
+        "httpsMs": 509,
+        "avgSpeed": 233.11,
+        "maxSpeed": 299.43,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0002",
+        "tlsRttMs": 111,
+        "httpsMs": 1006,
+        "avgSpeed": 119.42,
+        "maxSpeed": 238.55,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0003",
+        "tlsRttMs": 202,
+        "httpsMs": 961,
+        "avgSpeed": 119.92,
+        "maxSpeed": 361.49,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0004",
+        "tlsRttMs": 103,
+        "httpsMs": 979,
+        "avgSpeed": 0.0064,
+        "maxSpeed": 0.064,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0005",
+        "tlsRttMs": 109,
+        "httpsMs": 669,
+        "avgSpeed": 224.97,
+        "maxSpeed": 277.36,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0006",
+        "tlsRttMs": 86,
+        "httpsMs": 479,
+        "avgSpeed": 292.83,
+        "maxSpeed": 384.41,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0007",
+        "tlsRttMs": 99,
+        "httpsMs": 500,
+        "avgSpeed": 265.71,
+        "maxSpeed": 301.96,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0008",
+        "tlsRttMs": 130,
+        "httpsMs": 792,
+        "avgSpeed": 396.58,
+        "maxSpeed": 441.44,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0009",
+        "tlsRttMs": 105,
+        "httpsMs": 476,
+        "avgSpeed": 296.38,
+        "maxSpeed": 343.36,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0010",
+        "tlsRttMs": 102,
+        "httpsMs": 536,
+        "avgSpeed": 278.41,
+        "maxSpeed": 340.41,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本0001",
+        "tlsRttMs": 132,
+        "httpsMs": 851,
+        "avgSpeed": 58.38,
+        "maxSpeed": 189.37,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本0002",
+        "tlsRttMs": 133,
+        "httpsMs": 1537,
+        "avgSpeed": 36.7,
+        "maxSpeed": 133.88,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本0003",
+        "tlsRttMs": 133,
+        "httpsMs": 855,
+        "avgSpeed": 45.83,
+        "maxSpeed": 140.23,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本0004",
+        "tlsRttMs": 137,
+        "httpsMs": 691,
+        "avgSpeed": 37.72,
+        "maxSpeed": 152.71,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本0005",
+        "tlsRttMs": 135,
+        "httpsMs": 1686,
+        "avgSpeed": 55.16,
+        "maxSpeed": 263.06,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本0006",
+        "tlsRttMs": 134,
+        "httpsMs": 680,
+        "avgSpeed": 31.28,
+        "maxSpeed": 86.64,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本0007",
+        "tlsRttMs": 138,
+        "httpsMs": 689,
+        "avgSpeed": 66.09,
+        "maxSpeed": 174.05,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本0008",
+        "tlsRttMs": 153,
+        "httpsMs": 862,
+        "avgSpeed": 19.39,
+        "maxSpeed": 76.6,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本0009",
+        "tlsRttMs": 133,
+        "httpsMs": 677,
+        "avgSpeed": 88.06,
+        "maxSpeed": 238.94,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本0010",
+        "tlsRttMs": 134,
+        "httpsMs": 684,
+        "avgSpeed": 43.49,
+        "maxSpeed": 160.5,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国0001",
+        "tlsRttMs": 250,
+        "httpsMs": 990,
+        "avgSpeed": 12.17,
+        "maxSpeed": 25.83,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国0002",
+        "tlsRttMs": 248,
+        "httpsMs": 982,
+        "avgSpeed": 8.02,
+        "maxSpeed": 13.02,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国0003",
+        "tlsRttMs": 249,
+        "httpsMs": 986,
+        "avgSpeed": 9.84,
+        "maxSpeed": 11.69,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国0004",
+        "tlsRttMs": 245,
+        "httpsMs": 978,
+        "avgSpeed": 11.25,
+        "maxSpeed": 16.87,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国0005",
+        "tlsRttMs": 254,
+        "httpsMs": 991,
+        "avgSpeed": 10.26,
+        "maxSpeed": 12.51,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国0006",
+        "tlsRttMs": 254,
+        "httpsMs": 986,
+        "avgSpeed": 11.47,
+        "maxSpeed": 14.94,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国0008",
+        "tlsRttMs": 246,
+        "httpsMs": 982,
+        "avgSpeed": 11.01,
+        "maxSpeed": 13.62,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国0009",
+        "tlsRttMs": 246,
+        "httpsMs": 985,
+        "avgSpeed": 13.39,
+        "maxSpeed": 22.09,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国0010",
+        "tlsRttMs": 246,
+        "httpsMs": 980,
+        "avgSpeed": 12.47,
+        "maxSpeed": 23.28,
+        "udpType": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 测速截图，站长存档"
+      }
+    ],
+    "notes": "速度按工具输出的 MB/s 记录，1 MB/s 等于 8 Mbps。测试使用 9 Gbps 线路和 32 线程，读数不代表日常使用速度。测试时间是凌晨 1 点，属于网络空闲时段。香港0001 节点速度为 0，新加坡0004 节点只有 6.40 KB/s。图中共 49 个节点，没有美国0007。",
+    "status": "published"
+  },
+  {
+    "id": "ft-firefly-node-unlock-2026-07-17",
+    "brandId": "firefly",
+    "kind": "node_unlock",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-17T12:11:59+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，流媒体检测脚本",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "services": [
+      "YouTube",
+      "Netflix",
+      "Disney+"
+    ],
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港0001",
+        "results": [
+          "送中(CN)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0002",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0003",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0004",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0005",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0006",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0007",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0008",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0009",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0010",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0011",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0012",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0013",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0014",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0015",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾0001",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾0002",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾0003",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾0004",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾0005",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0001",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0002",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0003",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0004",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0005",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0006",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0007",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0008",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0009",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0010",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0001",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0002",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0003",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0004",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0005",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0006",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0007",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0008",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0009",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0010",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0001",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0002",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0003",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0004",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0005",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0006",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0008",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0009",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0010",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 检测截图，站长存档"
+      }
+    ],
+    "notes": "结果是检测当时的状态，流媒体平台的策略会变化。香港0001 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区。",
+    "status": "published"
+  },
+  {
+    "id": "ft-firefly-ai-unlock-2026-07-17",
+    "brandId": "firefly",
+    "kind": "node_unlock",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-17T11:48:25+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，AI 检测脚本",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "services": [
+      "OpenAI",
+      "Copilot",
+      "Gemini",
+      "Meta AI"
+    ],
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港0001",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0002",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0003",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0004",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0005",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0006",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0007",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0008",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0009",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0010",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0011",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0012",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0013",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0014",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港0015",
+        "results": [
+          "失败",
+          "失败",
+          "失败",
+          "解锁"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾0001",
+        "results": [
+          "N/A",
+          "失败",
+          "解锁(TW)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾0002",
+        "results": [
+          "N/A",
+          "失败",
+          "解锁(TW)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾0003",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(TW)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾0004",
+        "results": [
+          "N/A",
+          "失败",
+          "解锁(TW)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾0005",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(TW)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0001",
+        "results": [
+          "解锁(SG)",
+          "失败",
+          "解锁(SG)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0002",
+        "results": [
+          "解锁(SG)",
+          "失败",
+          "解锁(SG)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0003",
+        "results": [
+          "解锁(SG)",
+          "失败",
+          "解锁(SG)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0004",
+        "results": [
+          "解锁(SG)",
+          "失败",
+          "解锁(SG)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0005",
+        "results": [
+          "解锁(SG)",
+          "失败",
+          "解锁(SG)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0006",
+        "results": [
+          "解锁(SG)",
+          "失败",
+          "解锁(SG)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0007",
+        "results": [
+          "解锁(SG)",
+          "失败",
+          "解锁(SG)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0008",
+        "results": [
+          "解锁(SG)",
+          "失败",
+          "解锁(SG)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0009",
+        "results": [
+          "解锁(SG)",
+          "失败",
+          "解锁(SG)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡0010",
+        "results": [
+          "解锁(SG)",
+          "失败",
+          "解锁(SG)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0001",
+        "results": [
+          "解锁(JP)",
+          "失败",
+          "解锁(JP)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0002",
+        "results": [
+          "解锁(JP)",
+          "失败",
+          "解锁(JP)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0003",
+        "results": [
+          "解锁(JP)",
+          "失败",
+          "解锁(JP)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0004",
+        "results": [
+          "解锁(JP)",
+          "失败",
+          "解锁(JP)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0005",
+        "results": [
+          "解锁(JP)",
+          "失败",
+          "解锁(JP)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0006",
+        "results": [
+          "解锁(JP)",
+          "失败",
+          "解锁(JP)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0007",
+        "results": [
+          "解锁(JP)",
+          "失败",
+          "解锁(JP)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0008",
+        "results": [
+          "解锁(JP)",
+          "失败",
+          "解锁(JP)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0009",
+        "results": [
+          "解锁(JP)",
+          "失败",
+          "解锁(JP)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本0010",
+        "results": [
+          "解锁(JP)",
+          "失败",
+          "解锁(JP)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0001",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(US)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0002",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(US)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0003",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(US)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0004",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(US)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0005",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(US)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0006",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(US)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0008",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(US)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0009",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(US)",
+          "解锁"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国0010",
+        "results": [
+          "解锁(US)",
+          "失败",
+          "解锁(US)",
+          "解锁"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 检测截图，站长存档"
+      }
+    ],
+    "notes": "结果是检测当时的状态。图中 Claude 一列全部没有给出结果，这里不列；香港 15 个节点的 OpenAI、Copilot、Gemini 均为失败；Copilot 在全部 49 个节点上均为失败。",
+    "status": "published"
+  },
+  {
+    "id": "ft-kuajie-node-batch-2026-07-19",
+    "brandId": "kuajie",
+    "kind": "node_batch",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-19T16:18:50+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，32 线程",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "speedUnit": "MB/s",
+    "threads": 32,
+    "nodes": [
+      {
+        "region": "US",
+        "name": "美国US01",
+        "tlsRttMs": 244,
+        "httpsMs": 988,
+        "avgSpeed": 10.38,
+        "maxSpeed": 17,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国US02",
+        "tlsRttMs": 242,
+        "httpsMs": 991,
+        "avgSpeed": 12.31,
+        "maxSpeed": 23.56,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国US03",
+        "tlsRttMs": 245,
+        "httpsMs": 1016,
+        "avgSpeed": 11.13,
+        "maxSpeed": 14.38,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国US04",
+        "tlsRttMs": 245,
+        "httpsMs": 995,
+        "avgSpeed": 11.39,
+        "maxSpeed": 16.35,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国US05",
+        "tlsRttMs": 245,
+        "httpsMs": 990,
+        "avgSpeed": 14.35,
+        "maxSpeed": 33.55,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国US06",
+        "tlsRttMs": 243,
+        "httpsMs": 981,
+        "avgSpeed": 11.47,
+        "maxSpeed": 15.38,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国US07",
+        "tlsRttMs": 245,
+        "httpsMs": 1020,
+        "avgSpeed": 12.94,
+        "maxSpeed": 21.81,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国US08",
+        "tlsRttMs": 246,
+        "httpsMs": 982,
+        "avgSpeed": 11.84,
+        "maxSpeed": 18,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国US09",
+        "tlsRttMs": 247,
+        "httpsMs": 998,
+        "avgSpeed": 12.24,
+        "maxSpeed": 22.63,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国US10",
+        "tlsRttMs": 245,
+        "httpsMs": 992,
+        "avgSpeed": 15.89,
+        "maxSpeed": 75.81,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN01",
+        "tlsRttMs": 137,
+        "httpsMs": 1427,
+        "avgSpeed": 102.45,
+        "maxSpeed": 168.4,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN02",
+        "tlsRttMs": 135,
+        "httpsMs": 1272,
+        "avgSpeed": 169.89,
+        "maxSpeed": 337.1,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN03",
+        "tlsRttMs": 137,
+        "httpsMs": 736,
+        "avgSpeed": 112.67,
+        "maxSpeed": 194.21,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN04",
+        "tlsRttMs": 140,
+        "httpsMs": 1161,
+        "avgSpeed": 172.91,
+        "maxSpeed": 394.16,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN05",
+        "tlsRttMs": 144,
+        "httpsMs": 754,
+        "avgSpeed": 87.69,
+        "maxSpeed": 203.27,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN06",
+        "tlsRttMs": 156,
+        "httpsMs": 759,
+        "avgSpeed": 168.47,
+        "maxSpeed": 296.99,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN07",
+        "tlsRttMs": 136,
+        "httpsMs": 769,
+        "avgSpeed": 116.35,
+        "maxSpeed": 216.2,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN08",
+        "tlsRttMs": 135,
+        "httpsMs": 736,
+        "avgSpeed": 155.79,
+        "maxSpeed": 305.61,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN09",
+        "tlsRttMs": 138,
+        "httpsMs": 735,
+        "avgSpeed": 118.97,
+        "maxSpeed": 219.11,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN10",
+        "tlsRttMs": 136,
+        "httpsMs": 2440,
+        "avgSpeed": 157.59,
+        "maxSpeed": 432.19,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾TWN01",
+        "tlsRttMs": 176,
+        "httpsMs": 1330,
+        "avgSpeed": 20.73,
+        "maxSpeed": 89.59,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾TWN02",
+        "tlsRttMs": 173,
+        "httpsMs": 913,
+        "avgSpeed": 68.33,
+        "maxSpeed": 84.72,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾TWN03",
+        "tlsRttMs": 162,
+        "httpsMs": 1810,
+        "avgSpeed": 0,
+        "maxSpeed": 0,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾TWN04",
+        "tlsRttMs": 188,
+        "httpsMs": 854,
+        "avgSpeed": 67.7,
+        "maxSpeed": 88.4,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾TWN05",
+        "tlsRttMs": 173,
+        "httpsMs": 847,
+        "avgSpeed": 84.78,
+        "maxSpeed": 116.83,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK01",
+        "tlsRttMs": 103,
+        "httpsMs": 502,
+        "avgSpeed": 520.32,
+        "maxSpeed": 568.19,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK02",
+        "tlsRttMs": 100,
+        "httpsMs": 489,
+        "avgSpeed": 516.3,
+        "maxSpeed": 591.77,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK03",
+        "tlsRttMs": 114,
+        "httpsMs": 517,
+        "avgSpeed": 514.71,
+        "maxSpeed": 558.37,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK04",
+        "tlsRttMs": 102,
+        "httpsMs": 495,
+        "avgSpeed": 514.49,
+        "maxSpeed": 571.89,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK05",
+        "tlsRttMs": 186,
+        "httpsMs": 1117,
+        "avgSpeed": 424.21,
+        "maxSpeed": 562.04,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK06",
+        "tlsRttMs": 110,
+        "httpsMs": 627,
+        "avgSpeed": 511.17,
+        "maxSpeed": 543.36,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK07",
+        "tlsRttMs": 117,
+        "httpsMs": 500,
+        "avgSpeed": 487.05,
+        "maxSpeed": 561.83,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK08",
+        "tlsRttMs": 97,
+        "httpsMs": 483,
+        "avgSpeed": 502.11,
+        "maxSpeed": 569.79,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK09",
+        "tlsRttMs": 104,
+        "httpsMs": 583,
+        "avgSpeed": 514,
+        "maxSpeed": 587.33,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK10",
+        "tlsRttMs": 111,
+        "httpsMs": 553,
+        "avgSpeed": 544.15,
+        "maxSpeed": 587.45,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK11",
+        "tlsRttMs": 121,
+        "httpsMs": 559,
+        "avgSpeed": 474.03,
+        "maxSpeed": 577.83,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK12",
+        "tlsRttMs": 107,
+        "httpsMs": 491,
+        "avgSpeed": 541.51,
+        "maxSpeed": 604.08,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK13",
+        "tlsRttMs": 194,
+        "httpsMs": 686,
+        "avgSpeed": 512.15,
+        "maxSpeed": 588.02,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK14",
+        "tlsRttMs": 101,
+        "httpsMs": 481,
+        "avgSpeed": 544.48,
+        "maxSpeed": 603.14,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HK15",
+        "tlsRttMs": 106,
+        "httpsMs": 528,
+        "avgSpeed": 547.67,
+        "maxSpeed": 617.89,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG01",
+        "tlsRttMs": 88,
+        "httpsMs": 490,
+        "avgSpeed": 67.88,
+        "maxSpeed": 255.1,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG02",
+        "tlsRttMs": 100,
+        "httpsMs": 474,
+        "avgSpeed": 206.2,
+        "maxSpeed": 274.72,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG03",
+        "tlsRttMs": 104,
+        "httpsMs": 656,
+        "avgSpeed": 321.21,
+        "maxSpeed": 434.92,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG04",
+        "tlsRttMs": 90,
+        "httpsMs": 456,
+        "avgSpeed": 192.8,
+        "maxSpeed": 283.14,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG05",
+        "tlsRttMs": 169,
+        "httpsMs": 1647,
+        "avgSpeed": 339.04,
+        "maxSpeed": 412.84,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG06",
+        "tlsRttMs": 95,
+        "httpsMs": 1311,
+        "avgSpeed": 182.37,
+        "maxSpeed": 312.45,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG07",
+        "tlsRttMs": 87,
+        "httpsMs": 815,
+        "avgSpeed": 203.97,
+        "maxSpeed": 272.17,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG08",
+        "tlsRttMs": 100,
+        "httpsMs": 575,
+        "avgSpeed": 212.66,
+        "maxSpeed": 290.7,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG09",
+        "tlsRttMs": 85,
+        "httpsMs": 442,
+        "avgSpeed": 201.51,
+        "maxSpeed": 267.13,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG10",
+        "tlsRttMs": 91,
+        "httpsMs": 451,
+        "avgSpeed": 230.44,
+        "maxSpeed": 398.96,
+        "udpType": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 测速截图，站长存档"
+      }
+    ],
+    "notes": "速度按工具输出的 MB/s 记录，1 MB/s 等于 8 Mbps。测试使用 9 Gbps 线路和 32 线程，读数不代表日常使用速度。台湾 TWN03 节点速度为 0。",
+    "status": "published"
+  },
+  {
+    "id": "ft-kuajie-node-unlock-2026-07-19",
+    "brandId": "kuajie",
+    "kind": "node_unlock",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-19T16:07:45+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，流媒体检测脚本",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "services": [
+      "YouTube",
+      "Netflix",
+      "Disney+"
+    ],
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港HK01",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK02",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK03",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK04",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK05",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK06",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK07",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK08",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK09",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK10",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK11",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK12",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK13",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK14",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HK15",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾TWN01",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾TWN02",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾TWN03",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾TWN04",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾TWN05",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG01",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG02",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG03",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG04",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG05",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG06",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG07",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG08",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG09",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SG10",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN01",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN02",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN03",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN04",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN05",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN06",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN07",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN08",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN09",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本JPN10",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国US01",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国US02",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国US03",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国US04",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国US05",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国US06",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国US07",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国US08",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国US09",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国US10",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 检测截图，站长存档"
+      }
+    ],
+    "notes": "结果是检测当时的状态，流媒体平台的策略会变化。",
+    "status": "published"
+  },
+  {
+    "id": "ft-lingdongyun-node-latency",
+    "brandId": "lingdongyun",
+    "kind": "node_latency",
+    "conductedBy": "site",
+    "testedAt": null,
+    "testTool": "客户端内置延迟测试",
+    "testNetwork": null,
+    "clientApp": null,
+    "protocol": null,
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港01",
+        "latencyMs": 62
+      },
+      {
+        "region": "HK",
+        "name": "香港02",
+        "latencyMs": 80
+      },
+      {
+        "region": "HK",
+        "name": "香港03",
+        "latencyMs": 72
+      },
+      {
+        "region": "HK",
+        "name": "香港04",
+        "latencyMs": 91
+      },
+      {
+        "region": "HK",
+        "name": "香港05",
+        "latencyMs": 61
+      },
+      {
+        "region": "HK",
+        "name": "香港06",
+        "latencyMs": 53
+      },
+      {
+        "region": "HK",
+        "name": "香港07",
+        "latencyMs": 59
+      },
+      {
+        "region": "HK",
+        "name": "香港08",
+        "latencyMs": 49
+      },
+      {
+        "region": "HK",
+        "name": "香港09",
+        "latencyMs": 508
+      },
+      {
+        "region": "HK",
+        "name": "香港10",
+        "latencyMs": 54
+      },
+      {
+        "region": "HK",
+        "name": "香港11",
+        "latencyMs": 61
+      },
+      {
+        "region": "HK",
+        "name": "香港12",
+        "latencyMs": 88
+      },
+      {
+        "region": "HK",
+        "name": "香港13",
+        "latencyMs": 84
+      },
+      {
+        "region": "HK",
+        "name": "香港14",
+        "latencyMs": 53
+      },
+      {
+        "region": "HK",
+        "name": "香港15",
+        "latencyMs": 77
+      },
+      {
+        "region": "HK",
+        "name": "香港16",
+        "latencyMs": 88
+      },
+      {
+        "region": "HK",
+        "name": "香港17",
+        "latencyMs": 129
+      },
+      {
+        "region": "HK",
+        "name": "香港18",
+        "latencyMs": 54
+      },
+      {
+        "region": "HK",
+        "name": "香港19",
+        "latencyMs": 53
+      },
+      {
+        "region": "HK",
+        "name": "香港20",
+        "latencyMs": 74
+      },
+      {
+        "region": "TW",
+        "name": "台湾1",
+        "latencyMs": 57
+      },
+      {
+        "region": "TW",
+        "name": "台湾2",
+        "latencyMs": 59
+      },
+      {
+        "region": "TW",
+        "name": "台湾3",
+        "latencyMs": 55
+      },
+      {
+        "region": "TW",
+        "name": "台湾4",
+        "latencyMs": 59
+      },
+      {
+        "region": "TW",
+        "name": "台湾5",
+        "latencyMs": 60
+      },
+      {
+        "region": "TW",
+        "name": "台湾6",
+        "latencyMs": 62
+      },
+      {
+        "region": "TW",
+        "name": "台湾7",
+        "latencyMs": 209
+      },
+      {
+        "region": "TW",
+        "name": "台湾8",
+        "latencyMs": 39
+      },
+      {
+        "region": "TW",
+        "name": "台湾9",
+        "latencyMs": 56
+      },
+      {
+        "region": "TW",
+        "name": "台湾10",
+        "latencyMs": 60
+      },
+      {
+        "region": "JP",
+        "name": "日本1",
+        "latencyMs": 52
+      },
+      {
+        "region": "JP",
+        "name": "日本2",
+        "latencyMs": 59
+      },
+      {
+        "region": "JP",
+        "name": "日本3",
+        "latencyMs": 229
+      },
+      {
+        "region": "JP",
+        "name": "日本4",
+        "latencyMs": 71
+      },
+      {
+        "region": "JP",
+        "name": "日本5",
+        "latencyMs": 314
+      },
+      {
+        "region": "JP",
+        "name": "日本6",
+        "latencyMs": 68
+      },
+      {
+        "region": "JP",
+        "name": "日本7",
+        "latencyMs": 70
+      },
+      {
+        "region": "JP",
+        "name": "日本8",
+        "latencyMs": 82
+      },
+      {
+        "region": "JP",
+        "name": "日本9",
+        "latencyMs": 82
+      },
+      {
+        "region": "JP",
+        "name": "日本10",
+        "latencyMs": 57
+      },
+      {
+        "region": "SG",
+        "name": "新加坡1",
+        "latencyMs": 79
+      },
+      {
+        "region": "SG",
+        "name": "新加坡2",
+        "latencyMs": 75
+      },
+      {
+        "region": "SG",
+        "name": "新加坡3",
+        "latencyMs": 79
+      },
+      {
+        "region": "SG",
+        "name": "新加坡4",
+        "latencyMs": 85
+      },
+      {
+        "region": "SG",
+        "name": "新加坡5",
+        "latencyMs": 77
+      },
+      {
+        "region": "SG",
+        "name": "新加坡6",
+        "latencyMs": 233
+      },
+      {
+        "region": "SG",
+        "name": "新加坡7",
+        "latencyMs": 87
+      },
+      {
+        "region": "SG",
+        "name": "新加坡8",
+        "latencyMs": 86
+      },
+      {
+        "region": "SG",
+        "name": "新加坡9",
+        "latencyMs": 112
+      },
+      {
+        "region": "SG",
+        "name": "新加坡10",
+        "latencyMs": 81
+      },
+      {
+        "region": "US",
+        "name": "美国1",
+        "latencyMs": 150
+      },
+      {
+        "region": "US",
+        "name": "美国2",
+        "latencyMs": 494
+      },
+      {
+        "region": "US",
+        "name": "美国3",
+        "latencyMs": 124
+      },
+      {
+        "region": "US",
+        "name": "美国4",
+        "latencyMs": 460
+      },
+      {
+        "region": "US",
+        "name": "美国5",
+        "latencyMs": 156
+      },
+      {
+        "region": "US",
+        "name": "美国6",
+        "latencyMs": 133
+      },
+      {
+        "region": "US",
+        "name": "美国7",
+        "latencyMs": 131
+      },
+      {
+        "region": "US",
+        "name": "美国8",
+        "latencyMs": 127
+      },
+      {
+        "region": "US",
+        "name": "美国9",
+        "latencyMs": 154
+      },
+      {
+        "region": "US",
+        "name": "美国10",
+        "latencyMs": 131
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "客户端节点列表截图 5 张，站长存档"
+      }
+    ],
+    "notes": "读数是客户端对每个节点做一次延迟测试的结果，单次读数会波动。香港09、美国2、美国4、日本5 等节点当次读数明显偏高。",
+    "status": "draft"
+  },
+  {
+    "id": "ft-lingdongyun-connectivity",
+    "brandId": "lingdongyun",
+    "kind": "connectivity",
+    "conductedBy": "site",
+    "testedAt": null,
+    "testTool": "IPCheck.ing 网络连通性检测",
+    "testNetwork": null,
+    "clientApp": null,
+    "protocol": null,
+    "via": "台湾节点，出口台北（AS12198）",
+    "services": [
+      {
+        "name": "ChatGPT",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": 80
+      },
+      {
+        "name": "Claude",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": 90
+      },
+      {
+        "name": "Gemini",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": 140
+      },
+      {
+        "name": "Perplexity",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": 120
+      },
+      {
+        "name": "Meta AI",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": 168
+      },
+      {
+        "name": "Hugging Face",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": 81
+      },
+      {
+        "name": "YouTube",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": 105
+      },
+      {
+        "name": "YouTube Music",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": 103
+      },
+      {
+        "name": "Spotify",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": 133
+      },
+      {
+        "name": "Twitch",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": 165
+      },
+      {
+        "name": "Apple TV+",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": 18
+      },
+      {
+        "name": "Apple Music",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": 9
+      },
+      {
+        "name": "TIDAL",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": 129
+      },
+      {
+        "name": "TuneIn",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": 83
+      },
+      {
+        "name": "Musixmatch",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": 151
+      },
+      {
+        "name": "Mixcloud",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": 183
+      },
+      {
+        "name": "TikTok",
+        "category": "social",
+        "reachable": true,
+        "latencyMs": 161
+      },
+      {
+        "name": "WeChat",
+        "category": "social",
+        "reachable": true,
+        "latencyMs": 14
+      },
+      {
+        "name": "Google",
+        "category": "tools",
+        "reachable": true,
+        "latencyMs": 101
+      },
+      {
+        "name": "GitHub",
+        "category": "tools",
+        "reachable": true,
+        "latencyMs": 159
+      },
+      {
+        "name": "Cloudflare",
+        "category": "tools",
+        "reachable": true,
+        "latencyMs": 89
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "检测页截图，站长存档"
+      }
+    ],
+    "notes": "微信、Apple TV+、Apple Music 的读数明显低于其他网站，可能是按分流规则直连，没有经过节点，不能当作节点表现。",
+    "status": "draft"
+  },
+  {
+    "id": "ft-lingdongyun-exit-ip-tw",
+    "brandId": "lingdongyun",
+    "kind": "exit_ip",
+    "conductedBy": "site",
+    "testedAt": null,
+    "testTool": "IPCheck.ing IP 探针（IPv4）",
+    "testNetwork": null,
+    "clientApp": null,
+    "protocol": null,
+    "region": "TW",
+    "nodeName": "台湾节点",
+    "asn": "AS12198",
+    "org": "JSMSR Network",
+    "location": "台湾台北市",
+    "ipSource": null,
+    "ipType": null,
+    "purity": null,
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "检测页截图，含完整 IP 地址，不公开"
+      }
+    ],
+    "notes": "检测页的 IP 类型、原生性与质量分需要登录后才显示，截图中没有这些读数，因此不对是否原生 IP 下结论。",
+    "status": "draft"
+  },
+  {
+    "id": "ft-lingmao-node-batch-2026-07-19",
+    "brandId": "lingmao",
+    "kind": "node_batch",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-19T17:24:44+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，32 线程",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "speedUnit": "MB/s",
+    "threads": 32,
+    "nodes": [
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 09",
+        "tlsRttMs": 133,
+        "httpsMs": 1304,
+        "avgSpeed": 88.78,
+        "maxSpeed": 207.84,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 Cloud - 03",
+        "tlsRttMs": 147,
+        "httpsMs": 1289,
+        "avgSpeed": 73.77,
+        "maxSpeed": 88.88,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 01",
+        "tlsRttMs": 246,
+        "httpsMs": 1084,
+        "avgSpeed": 9.8,
+        "maxSpeed": 15.42,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 07",
+        "tlsRttMs": 255,
+        "httpsMs": 1033,
+        "avgSpeed": 12.23,
+        "maxSpeed": 18.49,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 09",
+        "tlsRttMs": 256,
+        "httpsMs": 1028,
+        "avgSpeed": 12.95,
+        "maxSpeed": 24.62,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 04",
+        "tlsRttMs": 252,
+        "httpsMs": 1023,
+        "avgSpeed": 11.39,
+        "maxSpeed": 26.47,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 06",
+        "tlsRttMs": 252,
+        "httpsMs": 1020,
+        "avgSpeed": 11.69,
+        "maxSpeed": 16.39,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 08",
+        "tlsRttMs": 242,
+        "httpsMs": 1016,
+        "avgSpeed": 7.74,
+        "maxSpeed": 13.78,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 02",
+        "tlsRttMs": 251,
+        "httpsMs": 1010,
+        "avgSpeed": 10.86,
+        "maxSpeed": 16.72,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 10",
+        "tlsRttMs": 252,
+        "httpsMs": 1004,
+        "avgSpeed": 12.16,
+        "maxSpeed": 21.47,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 05",
+        "tlsRttMs": 246,
+        "httpsMs": 996,
+        "avgSpeed": 12.53,
+        "maxSpeed": 22.38,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 03",
+        "tlsRttMs": 248,
+        "httpsMs": 986,
+        "avgSpeed": 11.37,
+        "maxSpeed": 25.22,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 Cloud - 01",
+        "tlsRttMs": 179,
+        "httpsMs": 944,
+        "avgSpeed": 78.2,
+        "maxSpeed": 112.33,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 06",
+        "tlsRttMs": 147,
+        "httpsMs": 935,
+        "avgSpeed": 139.13,
+        "maxSpeed": 462.34,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 01",
+        "tlsRttMs": 97,
+        "httpsMs": 910,
+        "avgSpeed": 239.78,
+        "maxSpeed": 319.41,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 Cloud - 02",
+        "tlsRttMs": 140,
+        "httpsMs": 868,
+        "avgSpeed": 88.91,
+        "maxSpeed": 100.07,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 Cloud - 04",
+        "tlsRttMs": 186,
+        "httpsMs": 824,
+        "avgSpeed": 18.68,
+        "maxSpeed": 74.59,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 Cloud - 05",
+        "tlsRttMs": 176,
+        "httpsMs": 800,
+        "avgSpeed": 83.29,
+        "maxSpeed": 100.22,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 02",
+        "tlsRttMs": 94,
+        "httpsMs": 790,
+        "avgSpeed": 428.71,
+        "maxSpeed": 604.66,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 01",
+        "tlsRttMs": 113,
+        "httpsMs": 788,
+        "avgSpeed": 529.75,
+        "maxSpeed": 574.44,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 05",
+        "tlsRttMs": 81,
+        "httpsMs": 786,
+        "avgSpeed": 224.87,
+        "maxSpeed": 286.75,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 07",
+        "tlsRttMs": 97,
+        "httpsMs": 752,
+        "avgSpeed": 214.08,
+        "maxSpeed": 306.11,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 03",
+        "tlsRttMs": 139,
+        "httpsMs": 746,
+        "avgSpeed": 107.44,
+        "maxSpeed": 234.83,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 05",
+        "tlsRttMs": 141,
+        "httpsMs": 726,
+        "avgSpeed": 130.54,
+        "maxSpeed": 242.15,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 03",
+        "tlsRttMs": 97,
+        "httpsMs": 719,
+        "avgSpeed": 543.43,
+        "maxSpeed": 596.94,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 10",
+        "tlsRttMs": 153,
+        "httpsMs": 713,
+        "avgSpeed": 121.89,
+        "maxSpeed": 300.36,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 07",
+        "tlsRttMs": 135,
+        "httpsMs": 706,
+        "avgSpeed": 99.6,
+        "maxSpeed": 220.73,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 01",
+        "tlsRttMs": 136,
+        "httpsMs": 705,
+        "avgSpeed": 144.84,
+        "maxSpeed": 278.36,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 04",
+        "tlsRttMs": 133,
+        "httpsMs": 701,
+        "avgSpeed": 172.19,
+        "maxSpeed": 313.2,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 02",
+        "tlsRttMs": 138,
+        "httpsMs": 693,
+        "avgSpeed": 137.86,
+        "maxSpeed": 421.49,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 13",
+        "tlsRttMs": 102,
+        "httpsMs": 692,
+        "avgSpeed": 539.88,
+        "maxSpeed": 584.79,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 08",
+        "tlsRttMs": 129,
+        "httpsMs": 685,
+        "avgSpeed": 147.02,
+        "maxSpeed": 387.7,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 05",
+        "tlsRttMs": 108,
+        "httpsMs": 683,
+        "avgSpeed": 529.76,
+        "maxSpeed": 578.11,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 15",
+        "tlsRttMs": 107,
+        "httpsMs": 666,
+        "avgSpeed": 545.8,
+        "maxSpeed": 608.39,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 06",
+        "tlsRttMs": 102,
+        "httpsMs": 654,
+        "avgSpeed": 469.21,
+        "maxSpeed": 628.05,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 09",
+        "tlsRttMs": 98,
+        "httpsMs": 639,
+        "avgSpeed": 268.54,
+        "maxSpeed": 312,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 04",
+        "tlsRttMs": 103,
+        "httpsMs": 638,
+        "avgSpeed": 519.55,
+        "maxSpeed": 584.1,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 08",
+        "tlsRttMs": 107,
+        "httpsMs": 637,
+        "avgSpeed": 521.29,
+        "maxSpeed": 630.77,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 12",
+        "tlsRttMs": 105,
+        "httpsMs": 633,
+        "avgSpeed": 522.48,
+        "maxSpeed": 582.77,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 02",
+        "tlsRttMs": 93,
+        "httpsMs": 587,
+        "avgSpeed": 322.62,
+        "maxSpeed": 387.26,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 07",
+        "tlsRttMs": 109,
+        "httpsMs": 568,
+        "avgSpeed": 538.17,
+        "maxSpeed": 633.53,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 04",
+        "tlsRttMs": 109,
+        "httpsMs": 551,
+        "avgSpeed": 214.6,
+        "maxSpeed": 264.32,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 10",
+        "tlsRttMs": 96,
+        "httpsMs": 548,
+        "avgSpeed": 530.05,
+        "maxSpeed": 581.44,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 14",
+        "tlsRttMs": 104,
+        "httpsMs": 533,
+        "avgSpeed": 494.07,
+        "maxSpeed": 589.7,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 11",
+        "tlsRttMs": 109,
+        "httpsMs": 528,
+        "avgSpeed": 540.39,
+        "maxSpeed": 613.21,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 09",
+        "tlsRttMs": 105,
+        "httpsMs": 498,
+        "avgSpeed": 537.86,
+        "maxSpeed": 589.66,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 03",
+        "tlsRttMs": 102,
+        "httpsMs": 472,
+        "avgSpeed": 113.08,
+        "maxSpeed": 299.72,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 10",
+        "tlsRttMs": 94,
+        "httpsMs": 463,
+        "avgSpeed": 237.94,
+        "maxSpeed": 307.72,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 08",
+        "tlsRttMs": 88,
+        "httpsMs": 454,
+        "avgSpeed": 265.46,
+        "maxSpeed": 384.02,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 06",
+        "tlsRttMs": 81,
+        "httpsMs": 448,
+        "avgSpeed": 186.69,
+        "maxSpeed": 276.78,
+        "udpType": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 测速截图，站长存档"
+      }
+    ],
+    "notes": "速度按工具输出的 MB/s 记录，1 MB/s 等于 8 Mbps。测试使用 9 Gbps 线路和 32 线程，读数不代表日常使用速度。",
+    "status": "published"
+  },
+  {
+    "id": "ft-lingmao-node-unlock-2026-07-19",
+    "brandId": "lingmao",
+    "kind": "node_unlock",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-19T18:18:02+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，流媒体检测脚本",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "services": [
+      "YouTube",
+      "Netflix",
+      "Disney+"
+    ],
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 01",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 02",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 03",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 04",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 05",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 06",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 07",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 08",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 09",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 10",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 11",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 12",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 13",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 14",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 Cloud - 15",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 Cloud - 01",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 Cloud - 02",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 Cloud - 03",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 Cloud - 04",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 Cloud - 05",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 01",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 02",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 03",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 04",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 05",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 06",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 07",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 08",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 09",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 Cloud - 10",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 01",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 02",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 03",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 04",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 05",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 06",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 07",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 08",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 09",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 Cloud - 10",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 01",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 02",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 03",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 04",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 05",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 06",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 07",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 08",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 09",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 Cloud - 10",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 检测截图，站长存档"
+      }
+    ],
+    "notes": "结果是检测当时的状态，流媒体平台的策略会变化。",
+    "status": "published"
+  },
+  {
+    "id": "ft-shanyue-node-batch-2026-07-18",
+    "brandId": "shanyue",
+    "kind": "node_batch",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-18T21:18:08+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，32 线程",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "speedUnit": "MB/s",
+    "threads": 32,
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong13",
+        "tlsRttMs": 202,
+        "httpsMs": 633,
+        "avgSpeed": 550.88,
+        "maxSpeed": 598.92,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong15",
+        "tlsRttMs": 104,
+        "httpsMs": 507,
+        "avgSpeed": 546,
+        "maxSpeed": 585.19,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong05",
+        "tlsRttMs": 108,
+        "httpsMs": 488,
+        "avgSpeed": 544.03,
+        "maxSpeed": 619.06,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong06",
+        "tlsRttMs": 104,
+        "httpsMs": 656,
+        "avgSpeed": 543.76,
+        "maxSpeed": 597.7,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong10",
+        "tlsRttMs": 98,
+        "httpsMs": 661,
+        "avgSpeed": 542.97,
+        "maxSpeed": 601.87,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong08",
+        "tlsRttMs": 103,
+        "httpsMs": 523,
+        "avgSpeed": 542.46,
+        "maxSpeed": 616.83,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong01",
+        "tlsRttMs": 107,
+        "httpsMs": 543,
+        "avgSpeed": 540.89,
+        "maxSpeed": 583,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong03",
+        "tlsRttMs": 120,
+        "httpsMs": 549,
+        "avgSpeed": 540.28,
+        "maxSpeed": 605.88,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong12",
+        "tlsRttMs": 111,
+        "httpsMs": 514,
+        "avgSpeed": 529.89,
+        "maxSpeed": 595.92,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong02",
+        "tlsRttMs": 197,
+        "httpsMs": 600,
+        "avgSpeed": 528.39,
+        "maxSpeed": 616.84,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong09",
+        "tlsRttMs": 106,
+        "httpsMs": 805,
+        "avgSpeed": 527.74,
+        "maxSpeed": 619.75,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong04",
+        "tlsRttMs": 111,
+        "httpsMs": 729,
+        "avgSpeed": 519.13,
+        "maxSpeed": 610.91,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong14",
+        "tlsRttMs": 122,
+        "httpsMs": 733,
+        "avgSpeed": 516.39,
+        "maxSpeed": 603.5,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong11",
+        "tlsRttMs": 100,
+        "httpsMs": 512,
+        "avgSpeed": 511.82,
+        "maxSpeed": 599.55,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong07",
+        "tlsRttMs": 112,
+        "httpsMs": 539,
+        "avgSpeed": 505.02,
+        "maxSpeed": 589.21,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore06",
+        "tlsRttMs": 105,
+        "httpsMs": 717,
+        "avgSpeed": 419.59,
+        "maxSpeed": 570.86,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore07",
+        "tlsRttMs": 107,
+        "httpsMs": 782,
+        "avgSpeed": 393.67,
+        "maxSpeed": 436.83,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore10",
+        "tlsRttMs": 112,
+        "httpsMs": 547,
+        "avgSpeed": 393.44,
+        "maxSpeed": 506.73,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore01",
+        "tlsRttMs": 103,
+        "httpsMs": 494,
+        "avgSpeed": 344.23,
+        "maxSpeed": 374.41,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore02",
+        "tlsRttMs": 90,
+        "httpsMs": 552,
+        "avgSpeed": 318.36,
+        "maxSpeed": 383.58,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore03",
+        "tlsRttMs": 115,
+        "httpsMs": 1163,
+        "avgSpeed": 298.97,
+        "maxSpeed": 342.49,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore04",
+        "tlsRttMs": 111,
+        "httpsMs": 786,
+        "avgSpeed": 216.41,
+        "maxSpeed": 319.67,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore09",
+        "tlsRttMs": 125,
+        "httpsMs": 1405,
+        "avgSpeed": 205.95,
+        "maxSpeed": 326.56,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan05",
+        "tlsRttMs": 134,
+        "httpsMs": 730,
+        "avgSpeed": 189.69,
+        "maxSpeed": 377.67,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan07",
+        "tlsRttMs": 146,
+        "httpsMs": 733,
+        "avgSpeed": 149.55,
+        "maxSpeed": 309.21,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore05",
+        "tlsRttMs": 113,
+        "httpsMs": 507,
+        "avgSpeed": 145.87,
+        "maxSpeed": 204.45,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan08",
+        "tlsRttMs": 131,
+        "httpsMs": 677,
+        "avgSpeed": 141.7,
+        "maxSpeed": 215.78,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan03",
+        "tlsRttMs": 137,
+        "httpsMs": 1087,
+        "avgSpeed": 130.23,
+        "maxSpeed": 262.9,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan06",
+        "tlsRttMs": 136,
+        "httpsMs": 699,
+        "avgSpeed": 129.03,
+        "maxSpeed": 228.14,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan09",
+        "tlsRttMs": 135,
+        "httpsMs": 741,
+        "avgSpeed": 127.91,
+        "maxSpeed": 308.51,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan01",
+        "tlsRttMs": 141,
+        "httpsMs": 1609,
+        "avgSpeed": 118.45,
+        "maxSpeed": 255.5,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan10",
+        "tlsRttMs": 144,
+        "httpsMs": 1577,
+        "avgSpeed": 116.08,
+        "maxSpeed": 189.65,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan04",
+        "tlsRttMs": 133,
+        "httpsMs": 1435,
+        "avgSpeed": 110.46,
+        "maxSpeed": 232.82,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan02",
+        "tlsRttMs": 134,
+        "httpsMs": 688,
+        "avgSpeed": 106.71,
+        "maxSpeed": 215.38,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 | Taiwan04",
+        "tlsRttMs": 203,
+        "httpsMs": 1048,
+        "avgSpeed": 90.39,
+        "maxSpeed": 124.2,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 | Taiwan05",
+        "tlsRttMs": 391,
+        "httpsMs": 1068,
+        "avgSpeed": 84.14,
+        "maxSpeed": 111.33,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 | Taiwan02",
+        "tlsRttMs": 152,
+        "httpsMs": 789,
+        "avgSpeed": 77.33,
+        "maxSpeed": 97.72,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 | Taiwan03",
+        "tlsRttMs": 193,
+        "httpsMs": 1171,
+        "avgSpeed": 72.45,
+        "maxSpeed": 116.62,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾 | Taiwan01",
+        "tlsRttMs": 189,
+        "httpsMs": 1025,
+        "avgSpeed": 47.48,
+        "maxSpeed": 76.89,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States04",
+        "tlsRttMs": 245,
+        "httpsMs": 1000,
+        "avgSpeed": 13.89,
+        "maxSpeed": 32,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States02",
+        "tlsRttMs": 243,
+        "httpsMs": 986,
+        "avgSpeed": 12.54,
+        "maxSpeed": 24.75,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States05",
+        "tlsRttMs": 245,
+        "httpsMs": 1022,
+        "avgSpeed": 12.2,
+        "maxSpeed": 20.92,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States03",
+        "tlsRttMs": 249,
+        "httpsMs": 1010,
+        "avgSpeed": 11.87,
+        "maxSpeed": 17.86,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States07",
+        "tlsRttMs": 247,
+        "httpsMs": 992,
+        "avgSpeed": 11.52,
+        "maxSpeed": 17.67,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States06",
+        "tlsRttMs": 245,
+        "httpsMs": 1009,
+        "avgSpeed": 10.75,
+        "maxSpeed": 14.94,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States08",
+        "tlsRttMs": 243,
+        "httpsMs": 999,
+        "avgSpeed": 10.41,
+        "maxSpeed": 13.84,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States01",
+        "tlsRttMs": 246,
+        "httpsMs": 993,
+        "avgSpeed": 9.57,
+        "maxSpeed": 14.02,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States09",
+        "tlsRttMs": 246,
+        "httpsMs": 1036,
+        "avgSpeed": 9.26,
+        "maxSpeed": 15.69,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States10",
+        "tlsRttMs": 243,
+        "httpsMs": 998,
+        "avgSpeed": 8.63,
+        "maxSpeed": 15.95,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore08",
+        "tlsRttMs": 107,
+        "httpsMs": 485,
+        "avgSpeed": 0.0096,
+        "maxSpeed": 0.096,
+        "udpType": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 测速截图，站长存档"
+      }
+    ],
+    "notes": "速度按工具输出的 MB/s 记录，1 MB/s 等于 8 Mbps。测试使用 9 Gbps 线路和 32 线程，读数不代表日常使用速度。测试时间在晚高峰时段内。新加坡 Singapore08 节点平均速度只有 9.60 KB/s。",
+    "status": "published"
+  },
+  {
+    "id": "ft-shanyue-node-unlock-2026-07-18",
+    "brandId": "shanyue",
+    "kind": "node_unlock",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-18T21:19:19+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，流媒体检测脚本",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "services": [
+      "YouTube",
+      "Netflix",
+      "Disney+"
+    ],
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong01",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong02",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong03",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong04",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong05",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong06",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong07",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong08",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong09",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong10",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong11",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong12",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong13",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong14",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港 | Hong Kong15",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 | Taiwan01",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 | Taiwan02",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 | Taiwan03",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 | Taiwan04",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾 | Taiwan05",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore01",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore02",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore03",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore04",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore05",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore06",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore07",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore08",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore09",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡 | Singapore10",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan01",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan02",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan03",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan04",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan05",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan06",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan07",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan08",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan09",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本 | Japan10",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States01",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States02",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States03",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States04",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States05",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States06",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States07",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States08",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States09",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国 | United States10",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 检测截图，站长存档"
+      }
+    ],
+    "notes": "结果是检测当时的状态，流媒体平台的策略会变化。",
+    "status": "published"
+  },
+  {
+    "id": "ft-u1s1-node-batch-2026-04-04",
+    "brandId": "u1s1",
+    "kind": "node_batch",
+    "conductedBy": "brand",
+    "testedAt": "2026-04-04T12:55:02+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.6.4，32 线程",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "Shadowsocks",
+    "speedUnit": "MB/s",
+    "threads": 32,
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港-01",
+        "tlsRttMs": 236,
+        "httpsMs": 721,
+        "avgSpeed": 51.15,
+        "maxSpeed": 77.23,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-02",
+        "tlsRttMs": 222,
+        "httpsMs": 680,
+        "avgSpeed": 52.64,
+        "maxSpeed": 79.66,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-03",
+        "tlsRttMs": 213,
+        "httpsMs": 639,
+        "avgSpeed": 52.63,
+        "maxSpeed": 78.59,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-04",
+        "tlsRttMs": 197,
+        "httpsMs": 585,
+        "avgSpeed": 52.65,
+        "maxSpeed": 63.19,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-05",
+        "tlsRttMs": 193,
+        "httpsMs": 579,
+        "avgSpeed": 52.76,
+        "maxSpeed": 64.25,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-06",
+        "tlsRttMs": 233,
+        "httpsMs": 745,
+        "avgSpeed": 53.75,
+        "maxSpeed": 62.47,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-07",
+        "tlsRttMs": 216,
+        "httpsMs": 651,
+        "avgSpeed": 52.14,
+        "maxSpeed": 64.34,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-08",
+        "tlsRttMs": 278,
+        "httpsMs": 835,
+        "avgSpeed": 52.09,
+        "maxSpeed": 70.06,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-09",
+        "tlsRttMs": 253,
+        "httpsMs": 744,
+        "avgSpeed": 52.78,
+        "maxSpeed": 69.2,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-10",
+        "tlsRttMs": 209,
+        "httpsMs": 620,
+        "avgSpeed": 52.42,
+        "maxSpeed": 68.89,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-11",
+        "tlsRttMs": 240,
+        "httpsMs": 718,
+        "avgSpeed": 52.25,
+        "maxSpeed": 63.95,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-12",
+        "tlsRttMs": 187,
+        "httpsMs": 567,
+        "avgSpeed": 52.55,
+        "maxSpeed": 70.57,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-13",
+        "tlsRttMs": 260,
+        "httpsMs": 797,
+        "avgSpeed": 52.55,
+        "maxSpeed": 71.75,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-14",
+        "tlsRttMs": 221,
+        "httpsMs": 583,
+        "avgSpeed": 53.51,
+        "maxSpeed": 66.79,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-15",
+        "tlsRttMs": 216,
+        "httpsMs": 669,
+        "avgSpeed": 52.36,
+        "maxSpeed": 79.2,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-16",
+        "tlsRttMs": 251,
+        "httpsMs": 750,
+        "avgSpeed": 52.41,
+        "maxSpeed": 77.16,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-17",
+        "tlsRttMs": 206,
+        "httpsMs": 634,
+        "avgSpeed": 53.16,
+        "maxSpeed": 76.2,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-18",
+        "tlsRttMs": 204,
+        "httpsMs": 630,
+        "avgSpeed": 52.41,
+        "maxSpeed": 76.78,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-19",
+        "tlsRttMs": 202,
+        "httpsMs": 627,
+        "avgSpeed": 52.43,
+        "maxSpeed": 70.59,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港-20",
+        "tlsRttMs": 208,
+        "httpsMs": 632,
+        "avgSpeed": 53.18,
+        "maxSpeed": 73.73,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国-01",
+        "tlsRttMs": 350,
+        "httpsMs": 1438,
+        "avgSpeed": 37.03,
+        "maxSpeed": 71.51,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国-02",
+        "tlsRttMs": 348,
+        "httpsMs": 1505,
+        "avgSpeed": 28.13,
+        "maxSpeed": 55.61,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国-03",
+        "tlsRttMs": 348,
+        "httpsMs": 1033,
+        "avgSpeed": 33.95,
+        "maxSpeed": 72.53,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国-04",
+        "tlsRttMs": 338,
+        "httpsMs": 1002,
+        "avgSpeed": 31.73,
+        "maxSpeed": 51.55,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国-05",
+        "tlsRttMs": 334,
+        "httpsMs": 992,
+        "avgSpeed": 17.66,
+        "maxSpeed": 67.94,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国-06",
+        "tlsRttMs": 337,
+        "httpsMs": 1002,
+        "avgSpeed": 26.99,
+        "maxSpeed": 73.56,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国-07",
+        "tlsRttMs": 341,
+        "httpsMs": 1016,
+        "avgSpeed": 20.5,
+        "maxSpeed": 85.37,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国-08",
+        "tlsRttMs": 336,
+        "httpsMs": 1005,
+        "avgSpeed": 26.92,
+        "maxSpeed": 66.47,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国-09",
+        "tlsRttMs": 645,
+        "httpsMs": 3723,
+        "avgSpeed": 1.17,
+        "maxSpeed": 2.56,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国-10",
+        "tlsRttMs": 512,
+        "httpsMs": 2897,
+        "avgSpeed": 0,
+        "maxSpeed": 0,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本-01",
+        "tlsRttMs": 234,
+        "httpsMs": 698,
+        "avgSpeed": 51.62,
+        "maxSpeed": 64.03,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本-02",
+        "tlsRttMs": 250,
+        "httpsMs": 744,
+        "avgSpeed": 50.28,
+        "maxSpeed": 69.08,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本-03",
+        "tlsRttMs": 241,
+        "httpsMs": 721,
+        "avgSpeed": 49.33,
+        "maxSpeed": 74.14,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本-04",
+        "tlsRttMs": 269,
+        "httpsMs": 724,
+        "avgSpeed": 50.29,
+        "maxSpeed": 69.98,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本-05",
+        "tlsRttMs": 282,
+        "httpsMs": 852,
+        "avgSpeed": 50.32,
+        "maxSpeed": 78.47,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本-06",
+        "tlsRttMs": 259,
+        "httpsMs": 775,
+        "avgSpeed": 50.89,
+        "maxSpeed": 76.35,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本-07",
+        "tlsRttMs": 309,
+        "httpsMs": 1128,
+        "avgSpeed": 30.35,
+        "maxSpeed": 75.8,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本-08",
+        "tlsRttMs": 239,
+        "httpsMs": 1713,
+        "avgSpeed": 11.29,
+        "maxSpeed": 26.18,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本-09",
+        "tlsRttMs": 232,
+        "httpsMs": 691,
+        "avgSpeed": 7.4,
+        "maxSpeed": 18.44,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本-10",
+        "tlsRttMs": 346,
+        "httpsMs": 2026,
+        "avgSpeed": 14.53,
+        "maxSpeed": 47.11,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡-01",
+        "tlsRttMs": 223,
+        "httpsMs": 664,
+        "avgSpeed": 50.57,
+        "maxSpeed": 74.61,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡-02",
+        "tlsRttMs": 223,
+        "httpsMs": 663,
+        "avgSpeed": 51.79,
+        "maxSpeed": 68.22,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡-03",
+        "tlsRttMs": 221,
+        "httpsMs": 650,
+        "avgSpeed": 51.07,
+        "maxSpeed": 75.67,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡-04",
+        "tlsRttMs": 238,
+        "httpsMs": 707,
+        "avgSpeed": 51.61,
+        "maxSpeed": 80.91,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡-05",
+        "tlsRttMs": 293,
+        "httpsMs": 872,
+        "avgSpeed": 51.22,
+        "maxSpeed": 80.61,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡-06",
+        "tlsRttMs": 246,
+        "httpsMs": 735,
+        "avgSpeed": 51.02,
+        "maxSpeed": 65.03,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡-07",
+        "tlsRttMs": 245,
+        "httpsMs": 733,
+        "avgSpeed": 51.13,
+        "maxSpeed": 73.49,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡-08",
+        "tlsRttMs": 253,
+        "httpsMs": 753,
+        "avgSpeed": 37.18,
+        "maxSpeed": 73.45,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡-09",
+        "tlsRttMs": 287,
+        "httpsMs": 898,
+        "avgSpeed": 51.04,
+        "maxSpeed": 90.79,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡-10",
+        "tlsRttMs": 265,
+        "httpsMs": 796,
+        "avgSpeed": 50.97,
+        "maxSpeed": 67.92,
+        "udpType": null
+      },
+      {
+        "region": "MY",
+        "name": "马来西亚-01",
+        "tlsRttMs": 691,
+        "httpsMs": 2045,
+        "avgSpeed": 10.64,
+        "maxSpeed": 16.82,
+        "udpType": null
+      },
+      {
+        "region": "MY",
+        "name": "马来西亚-02",
+        "tlsRttMs": 223,
+        "httpsMs": 689,
+        "avgSpeed": 0.00184,
+        "maxSpeed": 0.00361,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾-01",
+        "tlsRttMs": 444,
+        "httpsMs": 893,
+        "avgSpeed": 51.97,
+        "maxSpeed": 83.53,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾-02",
+        "tlsRttMs": 282,
+        "httpsMs": 845,
+        "avgSpeed": 51.71,
+        "maxSpeed": 86.64,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾-03",
+        "tlsRttMs": 251,
+        "httpsMs": 779,
+        "avgSpeed": 49.41,
+        "maxSpeed": 67.53,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾-04",
+        "tlsRttMs": 226,
+        "httpsMs": 657,
+        "avgSpeed": 51.12,
+        "maxSpeed": 68.45,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾-05",
+        "tlsRttMs": 245,
+        "httpsMs": 1059,
+        "avgSpeed": 51.39,
+        "maxSpeed": 80.97,
+        "udpType": null
+      },
+      {
+        "region": "RU",
+        "name": "俄罗斯-01",
+        "tlsRttMs": 412,
+        "httpsMs": 1254,
+        "avgSpeed": 10.22,
+        "maxSpeed": 14.66,
+        "udpType": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 测速截图，站长存档"
+      }
+    ],
+    "notes": "速度按工具输出的 MB/s 记录，1 MB/s 等于 8 Mbps。测试使用 9 Gbps 线路和 32 线程，读数不代表日常使用速度。这份数据测于 2026 年 4 月。美国-10 节点速度为 0，马来西亚-02 节点只有 1.84 KB/s。图中前 3 行是订阅信息，不是节点，没有计入。",
+    "status": "published"
+  },
+  {
+    "id": "ft-weituyun-node-batch-2026-05-02",
+    "brandId": "weituyun",
+    "kind": "node_batch",
+    "conductedBy": "brand",
+    "testedAt": "2026-05-02T18:21:45+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.6.4，32 线程",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "speedUnit": "MB/s",
+    "threads": 32,
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 01",
+        "tlsRttMs": 128,
+        "httpsMs": 645,
+        "avgSpeed": 291.33,
+        "maxSpeed": 344.91,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 02",
+        "tlsRttMs": 130,
+        "httpsMs": 633,
+        "avgSpeed": 274.83,
+        "maxSpeed": 318.19,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 03",
+        "tlsRttMs": 133,
+        "httpsMs": 599,
+        "avgSpeed": 269.88,
+        "maxSpeed": 324.73,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 04",
+        "tlsRttMs": 131,
+        "httpsMs": 655,
+        "avgSpeed": 306.03,
+        "maxSpeed": 345.64,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 05",
+        "tlsRttMs": 131,
+        "httpsMs": 612,
+        "avgSpeed": 281.59,
+        "maxSpeed": 357.94,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 06",
+        "tlsRttMs": 142,
+        "httpsMs": 641,
+        "avgSpeed": 283.15,
+        "maxSpeed": 332.8,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 07",
+        "tlsRttMs": 140,
+        "httpsMs": 601,
+        "avgSpeed": 220.57,
+        "maxSpeed": 257.22,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 08",
+        "tlsRttMs": 138,
+        "httpsMs": 655,
+        "avgSpeed": 259.57,
+        "maxSpeed": 285.1,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 09",
+        "tlsRttMs": 137,
+        "httpsMs": 661,
+        "avgSpeed": 293.07,
+        "maxSpeed": 361.89,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 10",
+        "tlsRttMs": 131,
+        "httpsMs": 701,
+        "avgSpeed": 252.7,
+        "maxSpeed": 288.83,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 11",
+        "tlsRttMs": 149,
+        "httpsMs": 624,
+        "avgSpeed": 265.94,
+        "maxSpeed": 337.93,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 12",
+        "tlsRttMs": 131,
+        "httpsMs": 588,
+        "avgSpeed": 257.89,
+        "maxSpeed": 289.67,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 13",
+        "tlsRttMs": 128,
+        "httpsMs": 611,
+        "avgSpeed": 290.95,
+        "maxSpeed": 350.33,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 14",
+        "tlsRttMs": 153,
+        "httpsMs": 632,
+        "avgSpeed": 295.69,
+        "maxSpeed": 377.22,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 15",
+        "tlsRttMs": 144,
+        "httpsMs": 648,
+        "avgSpeed": 261.62,
+        "maxSpeed": 303.87,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 16",
+        "tlsRttMs": 147,
+        "httpsMs": 646,
+        "avgSpeed": 258.48,
+        "maxSpeed": 325.91,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 17",
+        "tlsRttMs": 140,
+        "httpsMs": 709,
+        "avgSpeed": 216.72,
+        "maxSpeed": 268.56,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 18",
+        "tlsRttMs": 132,
+        "httpsMs": 613,
+        "avgSpeed": 262.29,
+        "maxSpeed": 324.06,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 19",
+        "tlsRttMs": 126,
+        "httpsMs": 717,
+        "avgSpeed": 272.5,
+        "maxSpeed": 323.28,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "HK | 香港 | 20",
+        "tlsRttMs": 129,
+        "httpsMs": 630,
+        "avgSpeed": 319.86,
+        "maxSpeed": 357.31,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "TW | 台湾 | 01",
+        "tlsRttMs": 143,
+        "httpsMs": 1234,
+        "avgSpeed": 90.55,
+        "maxSpeed": 120.17,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "TW | 台湾 | 02",
+        "tlsRttMs": 125,
+        "httpsMs": 952,
+        "avgSpeed": 104.6,
+        "maxSpeed": 117.6,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "TW | 台湾 | 03",
+        "tlsRttMs": 133,
+        "httpsMs": 946,
+        "avgSpeed": 97.68,
+        "maxSpeed": 117.07,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "TW | 台湾 | 04",
+        "tlsRttMs": 134,
+        "httpsMs": 1266,
+        "avgSpeed": 91.28,
+        "maxSpeed": 116,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "TW | 台湾 | 05",
+        "tlsRttMs": 177,
+        "httpsMs": 1484,
+        "avgSpeed": 106.13,
+        "maxSpeed": 117.51,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "SG | 新加坡 | 01",
+        "tlsRttMs": 156,
+        "httpsMs": 673,
+        "avgSpeed": 300.14,
+        "maxSpeed": 492.01,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "SG | 新加坡 | 02",
+        "tlsRttMs": 153,
+        "httpsMs": 657,
+        "avgSpeed": 312.6,
+        "maxSpeed": 384,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "SG | 新加坡 | 03",
+        "tlsRttMs": 145,
+        "httpsMs": 664,
+        "avgSpeed": 254.27,
+        "maxSpeed": 421.45,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "SG | 新加坡 | 04",
+        "tlsRttMs": 151,
+        "httpsMs": 661,
+        "avgSpeed": 261.75,
+        "maxSpeed": 405.72,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "SG | 新加坡 | 05",
+        "tlsRttMs": 144,
+        "httpsMs": 675,
+        "avgSpeed": 260.15,
+        "maxSpeed": 373.25,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "SG | 新加坡 | 06",
+        "tlsRttMs": 153,
+        "httpsMs": 669,
+        "avgSpeed": 343.91,
+        "maxSpeed": 456.51,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "SG | 新加坡 | 07",
+        "tlsRttMs": 140,
+        "httpsMs": 647,
+        "avgSpeed": 239.11,
+        "maxSpeed": 311.77,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "SG | 新加坡 | 08",
+        "tlsRttMs": 145,
+        "httpsMs": 660,
+        "avgSpeed": 280.92,
+        "maxSpeed": 369,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "SG | 新加坡 | 09",
+        "tlsRttMs": 147,
+        "httpsMs": 663,
+        "avgSpeed": 277.55,
+        "maxSpeed": 414.39,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "SG | 新加坡 | 10",
+        "tlsRttMs": 148,
+        "httpsMs": 642,
+        "avgSpeed": 249.08,
+        "maxSpeed": 374.7,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "US | 美国 | 01",
+        "tlsRttMs": 200,
+        "httpsMs": 1000,
+        "avgSpeed": 240.44,
+        "maxSpeed": 312.72,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "US | 美国 | 02",
+        "tlsRttMs": 183,
+        "httpsMs": 728,
+        "avgSpeed": 33.99,
+        "maxSpeed": 89.87,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "US | 美国 | 03",
+        "tlsRttMs": 182,
+        "httpsMs": 825,
+        "avgSpeed": 21.61,
+        "maxSpeed": 30.96,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "US | 美国 | 04",
+        "tlsRttMs": 177,
+        "httpsMs": 739,
+        "avgSpeed": 24.35,
+        "maxSpeed": 38.4,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "US | 美国 | 05",
+        "tlsRttMs": 181,
+        "httpsMs": 730,
+        "avgSpeed": 21.95,
+        "maxSpeed": 32.81,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "US | 美国 | 06",
+        "tlsRttMs": 177,
+        "httpsMs": 710,
+        "avgSpeed": 75.88,
+        "maxSpeed": 298.78,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "US | 美国 | 07",
+        "tlsRttMs": 180,
+        "httpsMs": 900,
+        "avgSpeed": 26.43,
+        "maxSpeed": 37.21,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "US | 美国 | 08",
+        "tlsRttMs": 174,
+        "httpsMs": 865,
+        "avgSpeed": 28.46,
+        "maxSpeed": 66.84,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "US | 美国 | 09",
+        "tlsRttMs": 178,
+        "httpsMs": 711,
+        "avgSpeed": 31.21,
+        "maxSpeed": 73.98,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "US | 美国 | 10",
+        "tlsRttMs": 185,
+        "httpsMs": 966,
+        "avgSpeed": 31.5,
+        "maxSpeed": 66.34,
+        "udpType": null
+      },
+      {
+        "region": "MY",
+        "name": "MY | 马来 | 01",
+        "tlsRttMs": 246,
+        "httpsMs": 1389,
+        "avgSpeed": 11.47,
+        "maxSpeed": 20.53,
+        "udpType": null
+      },
+      {
+        "region": "MY",
+        "name": "MY | 马来 | 02",
+        "tlsRttMs": 150,
+        "httpsMs": 744,
+        "avgSpeed": 0,
+        "maxSpeed": 0,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "JP | 日本 | 01",
+        "tlsRttMs": 102,
+        "httpsMs": 513,
+        "avgSpeed": 411.56,
+        "maxSpeed": 465.76,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "JP | 日本 | 02",
+        "tlsRttMs": 84,
+        "httpsMs": 479,
+        "avgSpeed": 414.33,
+        "maxSpeed": 473.93,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "JP | 日本 | 03",
+        "tlsRttMs": 93,
+        "httpsMs": 720,
+        "avgSpeed": 404.02,
+        "maxSpeed": 457.93,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "JP | 日本 | 04",
+        "tlsRttMs": null,
+        "httpsMs": null,
+        "avgSpeed": 0,
+        "maxSpeed": 0,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "JP | 日本 | 05",
+        "tlsRttMs": 103,
+        "httpsMs": 487,
+        "avgSpeed": 377.25,
+        "maxSpeed": 460.57,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "JP | 日本 | 06",
+        "tlsRttMs": 81,
+        "httpsMs": 512,
+        "avgSpeed": 231.04,
+        "maxSpeed": 253.32,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "JP | 日本 | 07",
+        "tlsRttMs": 82,
+        "httpsMs": 479,
+        "avgSpeed": 249.45,
+        "maxSpeed": 273.01,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "JP | 日本 | 08",
+        "tlsRttMs": 79,
+        "httpsMs": 614,
+        "avgSpeed": 252.27,
+        "maxSpeed": 293.6,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "JP | 日本 | 09",
+        "tlsRttMs": 182,
+        "httpsMs": 676,
+        "avgSpeed": 423.23,
+        "maxSpeed": 470.27,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "JP | 日本 | 10",
+        "tlsRttMs": 78,
+        "httpsMs": 443,
+        "avgSpeed": 253.58,
+        "maxSpeed": 277.22,
+        "udpType": null
+      },
+      {
+        "region": "BR",
+        "name": "BRA | 巴西",
+        "tlsRttMs": 379,
+        "httpsMs": 1434,
+        "avgSpeed": 30.24,
+        "maxSpeed": 57.09,
+        "udpType": null
+      },
+      {
+        "region": "EU",
+        "name": "DE | 德国01",
+        "tlsRttMs": 230,
+        "httpsMs": 1374,
+        "avgSpeed": 30.16,
+        "maxSpeed": 54.38,
+        "udpType": null
+      },
+      {
+        "region": "EU",
+        "name": "DE | 德国02",
+        "tlsRttMs": 199,
+        "httpsMs": 1555,
+        "avgSpeed": 30.3,
+        "maxSpeed": 42.25,
+        "udpType": null
+      },
+      {
+        "region": "EU",
+        "name": "DE | 德国03",
+        "tlsRttMs": 234,
+        "httpsMs": 1222,
+        "avgSpeed": 30.54,
+        "maxSpeed": 47.42,
+        "udpType": null
+      },
+      {
+        "region": "EU",
+        "name": "DE | 德国04",
+        "tlsRttMs": 208,
+        "httpsMs": 1418,
+        "avgSpeed": 30.9,
+        "maxSpeed": 47.48,
+        "udpType": null
+      },
+      {
+        "region": "EU",
+        "name": "DE | 德国05",
+        "tlsRttMs": 212,
+        "httpsMs": 866,
+        "avgSpeed": 30.71,
+        "maxSpeed": 41.9,
+        "udpType": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 测速截图，站长存档"
+      }
+    ],
+    "notes": "速度按工具输出的 MB/s 记录，1 MB/s 等于 8 Mbps。测试使用 9 Gbps 线路和 32 线程，读数不代表日常使用速度。这份数据测于 2026 年 5 月。马来 02 节点速度为 0，日本 04 节点没有延迟读数、速度为 0。图中共 63 个节点，德国节点归入欧洲。",
+    "status": "published"
+  },
+  {
+    "id": "ft-wuyou-node-batch-2026-07-18",
+    "brandId": "wuyou",
+    "kind": "node_batch",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-18T21:40:48+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，32 线程",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "speedUnit": "MB/s",
+    "threads": 32,
+    "nodes": [
+      {
+        "region": "JP",
+        "name": "日本TYO - 09",
+        "tlsRttMs": 136,
+        "httpsMs": 2526,
+        "avgSpeed": 122.15,
+        "maxSpeed": 330.33,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 02",
+        "tlsRttMs": 123,
+        "httpsMs": 1631,
+        "avgSpeed": 0.01759,
+        "maxSpeed": 0.17593,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 01",
+        "tlsRttMs": 129,
+        "httpsMs": 1172,
+        "avgSpeed": 352.7,
+        "maxSpeed": 446.19,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾TPE - 05",
+        "tlsRttMs": 269,
+        "httpsMs": 1168,
+        "avgSpeed": 94.72,
+        "maxSpeed": 110.78,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 10",
+        "tlsRttMs": 139,
+        "httpsMs": 1072,
+        "avgSpeed": 168.19,
+        "maxSpeed": 254.44,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 06",
+        "tlsRttMs": 133,
+        "httpsMs": 1036,
+        "avgSpeed": 134.58,
+        "maxSpeed": 179.62,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 05",
+        "tlsRttMs": 253,
+        "httpsMs": 1035,
+        "avgSpeed": 15.41,
+        "maxSpeed": 39.87,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 04",
+        "tlsRttMs": 245,
+        "httpsMs": 1008,
+        "avgSpeed": 14.83,
+        "maxSpeed": 27.08,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 07",
+        "tlsRttMs": 248,
+        "httpsMs": 1007,
+        "avgSpeed": 12.33,
+        "maxSpeed": 24.75,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 09",
+        "tlsRttMs": 247,
+        "httpsMs": 1004,
+        "avgSpeed": 13.19,
+        "maxSpeed": 23.05,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 08",
+        "tlsRttMs": 242,
+        "httpsMs": 1002,
+        "avgSpeed": 12.13,
+        "maxSpeed": 22.61,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 03",
+        "tlsRttMs": 246,
+        "httpsMs": 999,
+        "avgSpeed": 12.81,
+        "maxSpeed": 24.31,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 02",
+        "tlsRttMs": 243,
+        "httpsMs": 997,
+        "avgSpeed": 18.13,
+        "maxSpeed": 56.52,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 06",
+        "tlsRttMs": 245,
+        "httpsMs": 991,
+        "avgSpeed": 12.9,
+        "maxSpeed": 24.87,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 01",
+        "tlsRttMs": 240,
+        "httpsMs": 984,
+        "avgSpeed": 12.59,
+        "maxSpeed": 28.69,
+        "udpType": null
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 10",
+        "tlsRttMs": 242,
+        "httpsMs": 981,
+        "avgSpeed": 15.29,
+        "maxSpeed": 40.83,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 04",
+        "tlsRttMs": 142,
+        "httpsMs": 843,
+        "avgSpeed": 71.4,
+        "maxSpeed": 183.76,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾TPE - 01",
+        "tlsRttMs": 173,
+        "httpsMs": 834,
+        "avgSpeed": 83.73,
+        "maxSpeed": 94.11,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾TPE - 03",
+        "tlsRttMs": 182,
+        "httpsMs": 830,
+        "avgSpeed": 80.29,
+        "maxSpeed": 107.13,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 05",
+        "tlsRttMs": 109,
+        "httpsMs": 807,
+        "avgSpeed": 480.53,
+        "maxSpeed": 588.3,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾TPE - 02",
+        "tlsRttMs": 181,
+        "httpsMs": 791,
+        "avgSpeed": 65.74,
+        "maxSpeed": 101.56,
+        "udpType": null
+      },
+      {
+        "region": "TW",
+        "name": "台湾TPE - 04",
+        "tlsRttMs": 143,
+        "httpsMs": 787,
+        "avgSpeed": 68.1,
+        "maxSpeed": 90.09,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 07",
+        "tlsRttMs": 104,
+        "httpsMs": 776,
+        "avgSpeed": 392.62,
+        "maxSpeed": 607.08,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 08",
+        "tlsRttMs": 126,
+        "httpsMs": 770,
+        "avgSpeed": 211.77,
+        "maxSpeed": 325.22,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 09",
+        "tlsRttMs": 120,
+        "httpsMs": 764,
+        "avgSpeed": 117.89,
+        "maxSpeed": 163.56,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 05",
+        "tlsRttMs": 155,
+        "httpsMs": 748,
+        "avgSpeed": 198.31,
+        "maxSpeed": 408.61,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 03",
+        "tlsRttMs": 139,
+        "httpsMs": 747,
+        "avgSpeed": 96.72,
+        "maxSpeed": 309.68,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 08",
+        "tlsRttMs": 145,
+        "httpsMs": 746,
+        "avgSpeed": 68.55,
+        "maxSpeed": 152.41,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 01",
+        "tlsRttMs": 139,
+        "httpsMs": 744,
+        "avgSpeed": 143.21,
+        "maxSpeed": 338.86,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 02",
+        "tlsRttMs": 134,
+        "httpsMs": 717,
+        "avgSpeed": 60.17,
+        "maxSpeed": 163.18,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 07",
+        "tlsRttMs": 137,
+        "httpsMs": 714,
+        "avgSpeed": 128.04,
+        "maxSpeed": 257.94,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 06",
+        "tlsRttMs": 143,
+        "httpsMs": 704,
+        "avgSpeed": 90.38,
+        "maxSpeed": 172.23,
+        "udpType": null
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 10",
+        "tlsRttMs": 139,
+        "httpsMs": 702,
+        "avgSpeed": 76.35,
+        "maxSpeed": 187.58,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 05",
+        "tlsRttMs": 172,
+        "httpsMs": 630,
+        "avgSpeed": 192.49,
+        "maxSpeed": 298.1,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 07",
+        "tlsRttMs": 129,
+        "httpsMs": 606,
+        "avgSpeed": 239.3,
+        "maxSpeed": 283.91,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 14",
+        "tlsRttMs": 105,
+        "httpsMs": 598,
+        "avgSpeed": 540.63,
+        "maxSpeed": 604.49,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 12",
+        "tlsRttMs": 103,
+        "httpsMs": 572,
+        "avgSpeed": 547.22,
+        "maxSpeed": 638.48,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 04",
+        "tlsRttMs": 117,
+        "httpsMs": 570,
+        "avgSpeed": 94.83,
+        "maxSpeed": 230.14,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 15",
+        "tlsRttMs": 130,
+        "httpsMs": 559,
+        "avgSpeed": 534.62,
+        "maxSpeed": 597.39,
+        "udpType": null
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 03",
+        "tlsRttMs": 102,
+        "httpsMs": 559,
+        "avgSpeed": 226.66,
+        "maxSpeed": 310.2,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 11",
+        "tlsRttMs": 111,
+        "httpsMs": 555,
+        "avgSpeed": 531.23,
+        "maxSpeed": 620.3,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 02",
+        "tlsRttMs": 106,
+        "httpsMs": 548,
+        "avgSpeed": 539.97,
+        "maxSpeed": 600.8,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 06",
+        "tlsRttMs": 104,
+        "httpsMs": 538,
+        "avgSpeed": 546.74,
+        "maxSpeed": 602.83,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 04",
+        "tlsRttMs": 113,
+        "httpsMs": 535,
+        "avgSpeed": 554.59,
+        "maxSpeed": 601.98,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 01",
+        "tlsRttMs": 113,
+        "httpsMs": 519,
+        "avgSpeed": 544.99,
+        "maxSpeed": 613.03,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 13",
+        "tlsRttMs": 100,
+        "httpsMs": 519,
+        "avgSpeed": 518.46,
+        "maxSpeed": 610.55,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 03",
+        "tlsRttMs": 105,
+        "httpsMs": 515,
+        "avgSpeed": 528.86,
+        "maxSpeed": 591.33,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 10",
+        "tlsRttMs": 113,
+        "httpsMs": 507,
+        "avgSpeed": 546.58,
+        "maxSpeed": 596.86,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 09",
+        "tlsRttMs": 102,
+        "httpsMs": 502,
+        "avgSpeed": 518.45,
+        "maxSpeed": 601.08,
+        "udpType": null
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 08",
+        "tlsRttMs": 103,
+        "httpsMs": 494,
+        "avgSpeed": 540.7,
+        "maxSpeed": 598.37,
+        "udpType": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 测速截图，站长存档"
+      }
+    ],
+    "notes": "速度按工具输出的 MB/s 记录，1 MB/s 等于 8 Mbps。测试使用 9 Gbps 线路和 32 线程，读数不代表日常使用速度。测试时间在晚高峰时段内。新加坡 SIN - 02 节点平均速度只有 17.59 KB/s。",
+    "status": "published"
+  },
+  {
+    "id": "ft-wuyou-node-unlock-2026-07-18",
+    "brandId": "wuyou",
+    "kind": "node_unlock",
+    "conductedBy": "brand",
+    "testedAt": "2026-07-18T21:47:23+08:00",
+    "publishedAt": "2026-11-13",
+    "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，流媒体检测脚本",
+    "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+    "clientApp": null,
+    "protocol": "VLESS",
+    "services": [
+      "YouTube",
+      "Netflix",
+      "Disney+"
+    ],
+    "nodes": [
+      {
+        "region": "HK",
+        "name": "香港HKG - 01",
+        "results": [
+          "送中(CN)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 02",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 03",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 04",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 05",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 06",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 07",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 08",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 09",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 10",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 11",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 12",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 13",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 14",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "HK",
+        "name": "香港HKG - 15",
+        "results": [
+          "解锁(HK)",
+          "解锁(HK)",
+          "解锁(HK)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾TPE - 01",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾TPE - 02",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾TPE - 03",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾TPE - 04",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "TW",
+        "name": "台湾TPE - 05",
+        "results": [
+          "解锁(TW)",
+          "解锁(TW)",
+          "解锁(TW)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 01",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 02",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 03",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 04",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 05",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 06",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 07",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 08",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 09",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "SG",
+        "name": "新加坡SIN - 10",
+        "results": [
+          "解锁(SG)",
+          "解锁(SG)",
+          "解锁(SG)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 01",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 02",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 03",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 04",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 05",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 06",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 07",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 08",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 09",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "JP",
+        "name": "日本TYO - 10",
+        "results": [
+          "解锁(JP)",
+          "解锁(JP)",
+          "解锁(JP)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 01",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 02",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 03",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 04",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 05",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 06",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 07",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 08",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 09",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      },
+      {
+        "region": "US",
+        "name": "美国LAX - 10",
+        "results": [
+          "解锁(US)",
+          "解锁(US)",
+          "解锁(US)"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "品牌方提供的 MiaoKo 检测截图，站长存档"
+      }
+    ],
+    "notes": "结果是检测当时的状态，流媒体平台的策略会变化。香港 HKG - 01 节点的 YouTube 结果为“送中(CN)”，即被识别为中国大陆地区。",
+    "status": "published"
+  },
+  {
+    "id": "ft-lingdongyun-node-latency-2026-11-29",
+    "brandId": "lingdongyun",
+    "kind": "node_latency",
+    "conductedBy": "brand",
+    "testedAt": "2026-11-29",
+    "publishedAt": "2026-12-01",
+    "testTool": "灵动云官方客户端内置延迟测试",
+    "testNetwork": "广东广州，中国电信家庭宽带（光纤），品牌方填报",
+    "clientApp": "灵动云官方客户端",
+    "protocol": null,
+    "nodes": [
+      {
+        "region": "SG",
+        "name": "新加坡1",
+        "latencyMs": 11
+      },
+      {
+        "region": "SG",
+        "name": "新加坡2",
+        "latencyMs": 11
+      },
+      {
+        "region": "SG",
+        "name": "新加坡3",
+        "latencyMs": 11
+      },
+      {
+        "region": "SG",
+        "name": "新加坡4",
+        "latencyMs": 10
+      },
+      {
+        "region": "SG",
+        "name": "新加坡5",
+        "latencyMs": 11
+      },
+      {
+        "region": "SG",
+        "name": "新加坡6",
+        "latencyMs": 11
+      },
+      {
+        "region": "SG",
+        "name": "新加坡7",
+        "latencyMs": 11
+      },
+      {
+        "region": "SG",
+        "name": "新加坡8",
+        "latencyMs": 12
+      },
+      {
+        "region": "SG",
+        "name": "新加坡9",
+        "latencyMs": 11
+      },
+      {
+        "region": "SG",
+        "name": "新加坡10",
+        "latencyMs": 18
+      },
+      {
+        "region": "HK",
+        "name": "香港01",
+        "latencyMs": 26
+      },
+      {
+        "region": "HK",
+        "name": "香港02",
+        "latencyMs": 26
+      },
+      {
+        "region": "HK",
+        "name": "香港03",
+        "latencyMs": 27
+      },
+      {
+        "region": "HK",
+        "name": "香港04",
+        "latencyMs": 26
+      },
+      {
+        "region": "HK",
+        "name": "香港05",
+        "latencyMs": 27
+      },
+      {
+        "region": "HK",
+        "name": "香港06",
+        "latencyMs": 29
+      },
+      {
+        "region": "HK",
+        "name": "香港07",
+        "latencyMs": 27
+      },
+      {
+        "region": "HK",
+        "name": "香港08",
+        "latencyMs": 28
+      },
+      {
+        "region": "HK",
+        "name": "香港09",
+        "latencyMs": 26
+      },
+      {
+        "region": "HK",
+        "name": "香港10",
+        "latencyMs": 27
+      },
+      {
+        "region": "HK",
+        "name": "香港11",
+        "latencyMs": 26
+      },
+      {
+        "region": "HK",
+        "name": "香港12",
+        "latencyMs": 29
+      },
+      {
+        "region": "HK",
+        "name": "香港13",
+        "latencyMs": 27
+      },
+      {
+        "region": "HK",
+        "name": "香港14",
+        "latencyMs": 27
+      },
+      {
+        "region": "HK",
+        "name": "香港15",
+        "latencyMs": 27
+      },
+      {
+        "region": "HK",
+        "name": "香港16",
+        "latencyMs": 27
+      },
+      {
+        "region": "HK",
+        "name": "香港17",
+        "latencyMs": 28
+      },
+      {
+        "region": "HK",
+        "name": "香港18",
+        "latencyMs": 28
+      },
+      {
+        "region": "HK",
+        "name": "香港19",
+        "latencyMs": 28
+      },
+      {
+        "region": "HK",
+        "name": "香港20",
+        "latencyMs": 26
+      },
+      {
+        "region": "TW",
+        "name": "台湾1",
+        "latencyMs": 34
+      },
+      {
+        "region": "TW",
+        "name": "台湾2",
+        "latencyMs": 38
+      },
+      {
+        "region": "TW",
+        "name": "台湾3",
+        "latencyMs": 35
+      },
+      {
+        "region": "TW",
+        "name": "台湾4",
+        "latencyMs": 34
+      },
+      {
+        "region": "TW",
+        "name": "台湾5",
+        "latencyMs": 39
+      },
+      {
+        "region": "TW",
+        "name": "台湾6",
+        "latencyMs": 35
+      },
+      {
+        "region": "TW",
+        "name": "台湾7",
+        "latencyMs": 37
+      },
+      {
+        "region": "TW",
+        "name": "台湾8",
+        "latencyMs": 38
+      },
+      {
+        "region": "TW",
+        "name": "台湾9",
+        "latencyMs": 37
+      },
+      {
+        "region": "TW",
+        "name": "台湾10",
+        "latencyMs": 39
+      },
+      {
+        "region": "JP",
+        "name": "日本1",
+        "latencyMs": 51
+      },
+      {
+        "region": "JP",
+        "name": "日本2",
+        "latencyMs": 46
+      },
+      {
+        "region": "JP",
+        "name": "日本3",
+        "latencyMs": 48
+      },
+      {
+        "region": "JP",
+        "name": "日本4",
+        "latencyMs": 47
+      },
+      {
+        "region": "JP",
+        "name": "日本5",
+        "latencyMs": 51
+      },
+      {
+        "region": "JP",
+        "name": "日本6",
+        "latencyMs": 52
+      },
+      {
+        "region": "JP",
+        "name": "日本7",
+        "latencyMs": 49
+      },
+      {
+        "region": "JP",
+        "name": "日本8",
+        "latencyMs": 47
+      },
+      {
+        "region": "JP",
+        "name": "日本9",
+        "latencyMs": 46
+      },
+      {
+        "region": "JP",
+        "name": "日本10",
+        "latencyMs": 51
+      },
+      {
+        "region": "US",
+        "name": "美国1",
+        "latencyMs": 100
+      },
+      {
+        "region": "US",
+        "name": "美国2",
+        "latencyMs": 98
+      },
+      {
+        "region": "US",
+        "name": "美国3",
+        "latencyMs": 100
+      },
+      {
+        "region": "US",
+        "name": "美国4",
+        "latencyMs": 101
+      },
+      {
+        "region": "US",
+        "name": "美国5",
+        "latencyMs": 98
+      },
+      {
+        "region": "US",
+        "name": "美国6",
+        "latencyMs": 100
+      },
+      {
+        "region": "US",
+        "name": "美国7",
+        "latencyMs": 103
+      },
+      {
+        "region": "US",
+        "name": "美国8",
+        "latencyMs": 100
+      },
+      {
+        "region": "US",
+        "name": "美国9",
+        "latencyMs": 96
+      },
+      {
+        "region": "US",
+        "name": "美国10",
+        "latencyMs": 99
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "灵动云提供的汇总图（按客户端截图重新排版），原始截图未提供"
+      }
+    ],
+    "notes": "图上注明：已去除重复截图、自动选择、故障转移和 DIRECT，只统计可读延迟的实际节点。客户端延迟不等于下载速度、长期可用率或真实跨境往返延迟；测试方法与环境本站没有独立核实。图上只有日期，没有具体时间。",
+    "status": "published"
+  },
+  {
+    "id": "ft-lingdongyun-connectivity-2026-11-30",
+    "brandId": "lingdongyun",
+    "kind": "connectivity",
+    "conductedBy": "brand",
+    "testedAt": "2026-11-30T10:40:00+08:00",
+    "publishedAt": "2026-12-01",
+    "testTool": "图上未写明检测工具（报告标注：Cloudflare 测速，灵动云节点）",
+    "testNetwork": "广东广州，中国电信家庭宽带（光纤），品牌方填报",
+    "clientApp": null,
+    "protocol": null,
+    "via": "新加坡出口",
+    "services": [
+      {
+        "name": "Google",
+        "category": "tools",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "YouTube",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "GitHub",
+        "category": "tools",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "Cloudflare",
+        "category": "tools",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "Claude",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "ChatGPT",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "WeChat",
+        "category": "social",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "Spotify",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "TikTok",
+        "category": "social",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "Twitch",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "Apple TV+",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "Apple Music",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "YouTube Music",
+        "category": "streaming",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "Gemini",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "Hugging Face",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "Meta AI",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": null
+      },
+      {
+        "name": "Perplexity",
+        "category": "ai",
+        "reachable": true,
+        "latencyMs": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": null,
+        "note": "灵动云提供的汇总图（重新排版），原始截图未提供"
+      }
+    ],
+    "notes": "只代表这一次、经新加坡出口能否连通，不代表每个节点、每个时段、每个账号都可用，也不等于能使用付费功能。图上没有逐项延迟。同一张图里的宽带速度读数与品牌方评价没有收录。",
+    "status": "published"
+  }
+]

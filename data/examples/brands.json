@@ -1,0 +1,38 @@
+[
+  {
+    "id": "example-demo",
+    "slug": "example-demo",
+    "name": "示例机场（演示数据）",
+    "nameEn": "Demo Airport",
+    "aliases": ["演示机场"],
+    "status": "published",
+    "dataStatus": "verified",
+    "summary": "这是一条演示记录，所有数值均为编造的占位值，用于本地检查比较工具与数据模板。生产环境不会加载。",
+    "officialUrl": "https://example.com/",
+    "purchaseUrl": null,
+    "purchaseLinkType": null,
+    "sponsored": false,
+    "founded": "2024",
+    "protocols": ["Shadowsocks", "Trojan", "VLESS"],
+    "lineTypes": ["IEPL", "BGP 中转"],
+    "regions": ["HK", "JP", "SG", "US"],
+    "nodeCount": 24,
+    "deviceLimit": 5,
+    "clients": {
+      "platforms": { "windows": true, "macos": true, "ios": true, "android": true, "linux": true, "router": null, "tv": false },
+      "subscriptionFormats": ["Clash", "sing-box", "通用订阅"],
+      "note": "演示数据"
+    },
+    "support": { "channels": ["工单", "Telegram 群组"], "responseNote": "演示数据：工单通常 24 小时内回复" },
+    "paymentMethods": ["支付宝", "微信支付", "USDT"],
+    "assessments": {
+      "clients": { "score": 82, "summary": "演示评估：主流平台均有订阅格式，文档清晰。", "sourceIds": ["src-example-editorial"], "assessedAt": "2026-11-01" },
+      "support": { "score": 70, "summary": "演示评估：工单响应稳定，缺少实时客服。", "sourceIds": ["src-example-editorial"], "assessedAt": "2026-11-01" }
+    },
+    "sourceIds": ["src-example-official", "src-example-editorial"],
+    "verifiedAt": "2026-11-01",
+    "createdAt": "2026-11-01",
+    "updatedAt": "2026-11-10",
+    "isExample": true
+  }
+]

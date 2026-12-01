@@ -1,0 +1,23 @@
+[
+  {
+    "brandId": "example-brand",
+    "region": "HK",
+    "nodeName": "示例节点 01",
+    "testDate": "2026-11-14 21:10",
+    "testLocation": "上海",
+    "isp": "中国电信",
+    "tool": "speedtest-cli 2.1.3",
+    "latencyMs": null,
+    "jitterMs": null,
+    "packetLossPercent": null,
+    "downloadMbps": null,
+    "uploadMbps": null,
+    "sampleCount": null,
+    "evidenceUrl": null,
+    "verificationStatus": "pending",
+    "timeOfDay": null,
+    "clientApp": null,
+    "protocol": null,
+    "notes": "这一行只是字段示例，brandId 写的 example-brand 不在 data/brands.json 里，导入时会报错。没有读数的字段留 null，不要写 0。"
+  }
+]

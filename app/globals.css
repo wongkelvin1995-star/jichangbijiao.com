@@ -1,0 +1,801 @@
+@import "tailwindcss";
+
+/* =========================================================
+   Compare Lab｜数据比较实验室 MAX — 设计令牌
+   ========================================================= */
+@theme {
+  /* 主背景 / 卡片 / 边框 / 科技蓝 / 青绿 / 紫蓝点缀 */
+  --color-bg: #070d1b;
+  --color-surface: #111d31;
+  --color-surface-hover: #182a45;
+  --color-primary: #36c5f0;
+  --color-primary-strong: #12a6d6;
+  --color-accent: #34d6af;
+  --color-secondary: #818cf8;
+  --color-text: #f8fafc;
+  --color-muted: #a8b7ce;
+  --color-border: #253754;
+  --color-success: #34d399;
+  --color-warning: #fbbf24;
+  --color-danger: #f87171;
+
+  --font-sans:
+    system-ui, -apple-system, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "微软雅黑",
+    "Noto Sans CJK SC", "Source Han Sans SC", "WenQuanYi Micro Hei", sans-serif;
+  --font-mono:
+    ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --radius-card: 1rem;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 0 0 rgba(255, 255, 255, 0.02) inset, 0 12px 40px -24px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 0 1px rgba(54, 197, 240, 0.18), 0 24px 70px -30px rgba(54, 197, 240, 0.35);
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-fade-up: fade-up 0.6s var(--ease-out-soft) both;
+  --animate-glow-drift: glow-drift 28s ease-in-out infinite alternate;
+  --animate-bar-grow: bar-grow 0.9s var(--ease-out-soft) both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes glow-drift {
+    from {
+      transform: translate3d(-6%, -4%, 0) scale(1);
+    }
+    to {
+      transform: translate3d(6%, 5%, 0) scale(1.12);
+    }
+  }
+  @keyframes bar-grow {
+    from {
+      transform: scaleY(0);
+    }
+    to {
+      transform: scaleY(1);
+    }
+  }
+}
+
+/* =========================================================
+   基础
+   ========================================================= */
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  html {
+    /* 页内锚点平滑滚动；有延后渲染区块（.cv-auto / .cv-card）的页面改为直接跳转，见文件末尾 PF-03 一节 */
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+    font-feature-settings: "kern";
+    overflow-x: hidden;
+  }
+  ::selection {
+    background: rgba(54, 197, 240, 0.35);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  /* #main 只是「跳到主要内容」与「回到顶部」的落点，聚焦时不画框（审计 UI-08） */
+  #main:focus {
+    outline: none;
+  }
+  a {
+    @apply transition-colors duration-200;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-semibold tracking-tight text-text;
+    text-wrap: balance;
+  }
+  table {
+    border-collapse: collapse;
+  }
+  /* 导航栏是吸顶的：跳到页内锚点时留出导航栏的高度，标题不被挡住 */
+  [id] {
+    scroll-margin-top: 5.5rem;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+  summary {
+    cursor: pointer;
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+/* =========================================================
+   组件
+   ========================================================= */
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  /* 数字使用等宽数字 */
+  .tnum {
+    font-variant-numeric: tabular-nums lining-nums;
+    font-feature-settings: "tnum" 1, "lnum" 1;
+  }
+
+  .card {
+    @apply rounded-[var(--radius-card)] border border-border bg-surface shadow-[var(--shadow-card)];
+  }
+  .card-hover {
+    @apply transition-[background-color,border-color,box-shadow,transform] duration-300;
+  }
+  .card-hover:hover {
+    @apply border-primary/40 bg-surface-hover;
+    box-shadow: var(--shadow-glow);
+  }
+  /* 玻璃卡片：柔和光晕 */
+  .card-glass {
+    @apply rounded-[var(--radius-card)] border border-white/10;
+    background: linear-gradient(160deg, rgba(25, 42, 67, 0.85), rgba(17, 29, 48, 0.75));
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow:
+      0 0 0 1px rgba(54, 197, 240, 0.08),
+      0 30px 80px -40px rgba(129, 140, 248, 0.35),
+      0 20px 60px -30px rgba(54, 197, 240, 0.35);
+  }
+
+  /* 按钮：基础样式用选择器列表共享（Tailwind v4 不允许 @apply 自定义组件类） */
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-ghost {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition-all duration-200 select-none;
+  }
+  .btn:disabled,
+  .btn-primary:disabled,
+  .btn-secondary:disabled,
+  .btn-ghost:disabled {
+    @apply cursor-not-allowed opacity-50;
+    transform: none;
+  }
+  .btn-primary {
+    @apply bg-primary text-[#06121f] hover:bg-sky-300;
+    box-shadow: 0 10px 30px -12px rgba(54, 197, 240, 0.6);
+  }
+  .btn-primary:hover:not(:disabled) {
+    box-shadow: 0 14px 36px -12px rgba(54, 197, 240, 0.8);
+    transform: translateY(-1px);
+  }
+  .btn-secondary {
+    @apply border border-border bg-surface text-text hover:border-primary/50 hover:bg-surface-hover;
+  }
+  .btn-ghost {
+    @apply text-muted hover:bg-surface-hover hover:text-text;
+  }
+  .btn-sm {
+    @apply min-h-9 px-3 py-1.5 text-xs;
+  }
+
+  .badge,
+  .badge-neutral,
+  .badge-primary,
+  .badge-secondary,
+  .badge-success,
+  .badge-warning,
+  .badge-danger {
+    @apply inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-medium whitespace-nowrap;
+  }
+  .badge-neutral {
+    @apply border-border bg-surface-hover text-muted;
+  }
+  .badge-primary {
+    @apply border-primary/30 bg-primary/10 text-primary;
+  }
+  .badge-secondary {
+    @apply border-secondary/30 bg-secondary/10 text-indigo-200;
+  }
+  .badge-accent {
+    @apply inline-flex items-center gap-1 rounded-full border border-accent/30 bg-accent/10 px-2.5 py-0.5 text-xs font-medium whitespace-nowrap text-accent;
+  }
+  .badge-success {
+    @apply border-success/30 bg-success/10 text-success;
+  }
+  .badge-warning {
+    @apply border-warning/30 bg-warning/10 text-warning;
+  }
+  .badge-danger {
+    @apply border-danger/30 bg-danger/10 text-danger;
+  }
+
+  /* 小屏用 16px：iOS Safari 遇到小于 16px 的输入框会在聚焦时放大页面（审计 UI-05）；640px 起恢复 14px */
+  .input,
+  .select,
+  .textarea {
+    @apply w-full rounded-xl border border-border bg-bg/60 px-3.5 py-2.5 text-base text-text placeholder:text-muted/70 transition-colors duration-200 sm:text-sm;
+    min-height: 2.75rem;
+  }
+  .input:hover,
+  .select:hover,
+  .textarea:hover {
+    @apply border-muted/60;
+  }
+  .input:focus,
+  .select:focus,
+  .textarea:focus {
+    @apply border-primary outline-none;
+    box-shadow: 0 0 0 3px rgba(54, 197, 240, 0.2);
+  }
+  .select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    padding-right: 2.5rem;
+  }
+  .label {
+    @apply mb-1.5 block text-xs font-medium tracking-wide text-muted;
+  }
+
+  /* 表格：手机端可横向滚动 */
+  .table-wrap {
+    @apply w-full overflow-x-auto rounded-[var(--radius-card)] border border-border bg-surface;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    /* 宽表格只在容器内横向滚动：没有这一行时，容器里的宽度会算进整页宽度，手机上页面会被撑宽 */
+    contain: paint;
+  }
+  .data-table {
+    @apply w-full min-w-[640px] text-sm;
+  }
+  /* 表头用不透明底色，不再给每个 th 加 backdrop-filter（审计 PF-09：几十个模糊层增加合成开销） */
+  .data-table th {
+    @apply sticky top-0 z-10 border-b border-border bg-surface-hover px-4 py-3 text-left text-xs font-semibold tracking-wide text-muted whitespace-nowrap;
+  }
+  .data-table td {
+    @apply border-b border-border/70 px-4 py-3 align-top text-text;
+  }
+  .data-table tbody tr {
+    @apply transition-colors duration-150;
+  }
+  .data-table tbody tr:hover {
+    @apply bg-surface-hover/60;
+  }
+  .data-table tbody tr:last-child td {
+    @apply border-b-0;
+  }
+  .data-table td.num,
+  .data-table th.num {
+    @apply text-right;
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  .section-title {
+    @apply text-2xl font-bold tracking-tight sm:text-3xl;
+  }
+  .section-kicker {
+    @apply mb-2 inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] text-primary uppercase;
+  }
+  .section-desc {
+    @apply mt-3 max-w-2xl text-base leading-relaxed text-muted;
+  }
+
+  .no-data {
+    @apply text-muted/80 italic;
+  }
+
+  /* 正文段落内的链接：下划线保证不只靠颜色区分 */
+  .link-inline {
+    @apply text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary;
+  }
+
+  /* 文章排版 */
+  .prose-article {
+    @apply text-[17px] leading-8 text-slate-200;
+  }
+  .prose-article > * + * {
+    margin-top: 1.1em;
+  }
+  .prose-article h2 {
+    @apply mt-12 mb-4 scroll-mt-28 text-2xl font-bold text-text;
+  }
+  .prose-article h3 {
+    @apply mt-8 mb-3 scroll-mt-28 text-xl font-semibold text-text;
+  }
+  .prose-article p {
+    @apply text-slate-200;
+  }
+  .prose-article a {
+    @apply text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary;
+  }
+  .prose-article strong {
+    @apply font-semibold text-text;
+  }
+  .prose-article ul,
+  .prose-article ol {
+    @apply my-4 space-y-2 pl-6;
+  }
+  .prose-article ul {
+    list-style: disc;
+  }
+  .prose-article ol {
+    list-style: decimal;
+  }
+  .prose-article li::marker {
+    color: var(--color-primary);
+  }
+  .prose-article blockquote {
+    @apply my-6 rounded-r-xl border-l-4 border-primary/60 bg-surface px-5 py-3 text-slate-300;
+  }
+  .prose-article code {
+    @apply rounded-md bg-surface-hover px-1.5 py-0.5 font-mono text-[0.9em] text-sky-200;
+  }
+  .prose-article pre {
+    @apply my-6 overflow-x-auto rounded-xl border border-border bg-[#0b1528] p-4 font-mono text-sm leading-6 text-slate-200;
+  }
+  .prose-article pre code {
+    @apply bg-transparent p-0 text-inherit;
+  }
+  .prose-article table {
+    @apply my-6 w-full min-w-[560px] text-[15px];
+  }
+  .prose-article .table-wrap table {
+    @apply my-0;
+  }
+  .prose-article th {
+    @apply border-b border-border bg-surface-hover/90 px-3.5 py-2.5 text-left text-xs font-semibold tracking-wide text-muted whitespace-nowrap;
+  }
+  .prose-article td {
+    @apply border-b border-border/70 px-3.5 py-2.5 align-top;
+  }
+  .prose-article hr {
+    @apply my-10 border-border;
+  }
+  /* 正文里需要突出的价格差异：用 <mark> 标出 */
+  .prose-article mark {
+    @apply rounded px-1 py-0.5 font-semibold text-text;
+    background: rgba(54, 197, 240, 0.16);
+    box-shadow: inset 0 -2px 0 rgba(54, 197, 240, 0.55);
+  }
+  .prose-article img {
+    @apply my-6 rounded-xl border border-border;
+  }
+
+  /*
+   * 滚动驱动淡入：无 JS、不阻塞首屏；不支持的浏览器直接显示。
+   * 从 0.75 的不透明度开始（站长 2026-11-26 决定，审计 UI-06；原定 0.6，按站长决定改为 0.75）：原来从 0 开始，
+   * 跨首屏的区块加载时偏暗甚至看不见，自动化检查也把还没滚到的内容算成低对比度。保留淡入和 12px 的上移。
+   * 关键帧 reveal-up 在文件里 @keyframes node-pulse 的后面；@theme 里的 fade-up（.fade-up 用）不变。
+   */
+  .reveal {
+    opacity: 1;
+  }
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal {
+        animation: reveal-up linear both;
+        animation-timeline: view();
+        animation-range: entry 0% entry 28%;
+      }
+    }
+  }
+
+  .fade-up {
+    animation: var(--animate-fade-up);
+  }
+  .delay-1 {
+    animation-delay: 80ms;
+  }
+  .delay-2 {
+    animation-delay: 160ms;
+  }
+  .delay-3 {
+    animation-delay: 240ms;
+  }
+
+  /* 图表柱体生长动画 */
+  .bar-grow {
+    transform-origin: bottom;
+    animation: var(--animate-bar-grow);
+  }
+
+  /* 背景缓慢流动的蓝紫光效 */
+  .glow-layer {
+    @apply pointer-events-none fixed inset-0 -z-10 overflow-hidden;
+  }
+  .glow-blob {
+    @apply absolute rounded-full;
+    filter: blur(90px);
+    will-change: transform;
+  }
+  .glow-blob-a {
+    width: 60vw;
+    height: 60vw;
+    max-width: 820px;
+    max-height: 820px;
+    top: -20vw;
+    left: -12vw;
+    background: radial-gradient(circle at 40% 40%, rgba(54, 197, 240, 0.22), rgba(54, 197, 240, 0) 65%);
+    animation: var(--animate-glow-drift);
+  }
+  .glow-blob-b {
+    width: 55vw;
+    height: 55vw;
+    max-width: 760px;
+    max-height: 760px;
+    right: -18vw;
+    top: 22vh;
+    background: radial-gradient(circle at 55% 45%, rgba(52, 214, 175, 0.13), rgba(129, 140, 248, 0.07) 40%, rgba(129, 140, 248, 0) 65%);
+    animation: var(--animate-glow-drift);
+    animation-duration: 36s;
+    animation-direction: alternate-reverse;
+  }
+  .grid-overlay {
+    background-image:
+      linear-gradient(rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse at top, rgba(0, 0, 0, 0.9), transparent 70%);
+  }
+
+  /* 导航栏滚动状态 */
+  .site-header {
+    @apply sticky top-0 z-40 border-b border-transparent transition-[background-color,border-color,box-shadow,backdrop-filter] duration-300;
+    background: linear-gradient(to bottom, rgba(7, 13, 27, 0.9), rgba(7, 13, 27, 0.55));
+  }
+  .site-header.is-scrolled {
+    @apply border-border/80;
+    background: rgba(7, 13, 27, 0.86);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: 0 10px 30px -20px rgba(0, 0, 0, 0.8);
+  }
+
+  /* FAQ 可展开组件 */
+  .faq-item {
+    @apply rounded-xl border border-border bg-surface transition-colors duration-200;
+  }
+  .faq-item[open] {
+    @apply border-primary/40 bg-surface-hover;
+  }
+  .faq-item summary {
+    @apply flex items-start justify-between gap-4 px-5 py-4 text-base font-semibold text-text;
+  }
+  .faq-item summary .chev {
+    @apply mt-1 shrink-0 text-muted transition-transform duration-300;
+  }
+  .faq-item[open] summary .chev {
+    transform: rotate(180deg);
+  }
+  .faq-item .faq-body {
+    @apply px-5 pb-5 text-[15px] leading-7 text-slate-300;
+  }
+
+  /*
+   * 浮动快捷导航的默认停靠位置（右下角）。拖动过之后组件改用 left/top 定位，这个类就不再生效。
+   * 比较清单浮出时自动上移，避免压住清单右端的按钮；不支持 :has() 的浏览器退回到原位置，
+   * 按钮本身是可拖动的，不会卡住操作。
+   */
+  .floating-nav-home {
+    right: 1rem;
+    bottom: 1rem;
+  }
+  body:has(aside[aria-label="品牌比较清单"]) .floating-nav-home {
+    bottom: 7.75rem;
+  }
+  @media (min-width: 640px) {
+    .floating-nav-home {
+      right: 1.5rem;
+      bottom: 1.5rem;
+    }
+    body:has(aside[aria-label="品牌比较清单"]) .floating-nav-home {
+      bottom: 5.25rem;
+    }
+  }
+
+  .skip-link {
+    @apply sr-only;
+  }
+  .skip-link:focus {
+    @apply not-sr-only fixed top-3 left-3 z-50 rounded-lg bg-primary px-4 py-2 text-sm font-semibold text-[#06121f];
+  }
+
+  .divider {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-border to-transparent;
+  }
+
+  /* ---------- Compare Lab MAX 共用元素 ---------- */
+
+  /* 蓝青色小标签，例如“03 · SMART FILTER / 智能筛选”；里面常有中文，字号不小于 12px（审计 UI-04） */
+  .kicker-lab {
+    @apply mb-3 inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold tracking-[0.2em] uppercase;
+    color: var(--color-accent);
+  }
+  .kicker-lab::before {
+    content: "";
+    width: 1.75rem;
+    height: 1px;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+  }
+  /* 标题里的局部强调：科技蓝到青绿的渐变文字 */
+  .text-lab {
+    background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  /* 小型统计卡 */
+  .stat-tile {
+    @apply rounded-2xl border border-border bg-surface/80 px-4 py-3.5;
+    box-shadow: 0 1px 0 0 rgba(255, 255, 255, 0.03) inset;
+  }
+  .stat-tile dt {
+    @apply text-xs text-muted;
+  }
+  .stat-tile dd {
+    @apply mt-1 text-2xl font-bold tracking-tight text-text;
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+  /* 筛选用的选择片：可点击区域不小于 36px */
+  .chip,
+  .chip-on {
+    @apply inline-flex min-h-9 cursor-pointer items-center gap-1.5 rounded-full border px-3.5 py-1 text-sm font-medium whitespace-nowrap transition-colors duration-200 select-none;
+  }
+  .chip {
+    @apply border-border bg-surface text-muted hover:border-primary/40 hover:text-text;
+  }
+  .chip-on {
+    @apply border-primary/50 bg-primary/15 text-primary;
+  }
+  /* 品牌图标底座：深色渐变小方块，图标保持原样不改色 */
+  .icon-tile {
+    @apply inline-flex shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/10;
+    background: radial-gradient(120% 120% at 20% 10%, rgba(54, 197, 240, 0.14), rgba(17, 29, 49, 0.9) 55%), #0c1628;
+    box-shadow: 0 0 0 1px rgba(54, 197, 240, 0.06), 0 10px 26px -18px rgba(54, 197, 240, 0.55);
+  }
+  /* 横向滚动容器（宽表格、对比表） */
+  .scroll-x {
+    @apply w-full overflow-x-auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+  }
+  /* 状态圆点 */
+  .dot {
+    @apply inline-block h-1.5 w-1.5 shrink-0 rounded-full;
+  }
+
+  /* Hero 背景：深蓝黑渐变 + 细网格 + 缓慢移动的光晕 + 少量发光节点（纯 CSS） */
+  .hero-shell {
+    @apply relative isolate overflow-hidden;
+    background:
+      radial-gradient(60% 55% at 78% 8%, rgba(56, 199, 245, 0.12), transparent 70%),
+      radial-gradient(45% 50% at 8% 92%, rgba(38, 217, 189, 0.08), transparent 70%),
+      linear-gradient(180deg, #080f20 0%, #070d1b 100%);
+  }
+  .hero-grid {
+    @apply pointer-events-none absolute inset-0 -z-10;
+    background-image:
+      linear-gradient(rgba(168, 183, 206, 0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(168, 183, 206, 0.055) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(ellipse 85% 75% at 50% 0%, rgba(0, 0, 0, 0.95), transparent 78%);
+    -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 0%, rgba(0, 0, 0, 0.95), transparent 78%);
+  }
+  .hero-orb {
+    @apply pointer-events-none absolute -z-10 rounded-full;
+    filter: blur(80px);
+    will-change: transform;
+    animation: var(--animate-glow-drift);
+  }
+  .hero-node {
+    @apply pointer-events-none absolute rounded-full;
+    width: 6px;
+    height: 6px;
+    background: #38c7f5;
+    box-shadow:
+      0 0 0 4px rgba(56, 199, 245, 0.12),
+      0 0 18px 4px rgba(56, 199, 245, 0.55);
+    animation: node-pulse 4.5s ease-in-out infinite;
+  }
+  .hero-node.is-teal {
+    background: #26d9bd;
+    box-shadow:
+      0 0 0 4px rgba(38, 217, 189, 0.12),
+      0 0 18px 4px rgba(38, 217, 189, 0.5);
+  }
+  /* Hero 连线：静态虚线（站长 2026-11-26 决定，审计 PF-05）。原来的 stroke-dashoffset 流动动画不能交给合成线程，
+     首页空闲时主线程每秒仍要重绘约 60 帧；节点脉冲、光球与背景光斑照常动 */
+  .hero-link {
+    stroke-dasharray: 6 10;
+  }
+
+  .stat-value {
+    @apply text-3xl font-bold tracking-tight text-text sm:text-4xl;
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  /*
+   * 触屏设备上放大小按钮与筛选片的触控区域（审计 UI-11）：WCAG 2.5.8 的 24px 已达标，这里按 44px 的建议值放大。
+   * 只在 pointer: coarse（手机、平板）生效，鼠标操作的桌面布局不变。
+   */
+  @media (pointer: coarse) {
+    .btn-sm,
+    .chip,
+    .chip-on {
+      min-height: 2.75rem;
+    }
+    /* 当按钮用的徽标：首页筛选的地区与客户端选项、反馈表单的类型、更新记录里的页面链接 */
+    :is(button, label, a):is(.badge-neutral, .badge-primary) {
+      min-height: 2.5rem;
+      padding-inline: 0.875rem;
+    }
+    /* 页脚与面包屑里的文字链接：加上下内边距 */
+    body > footer a,
+    nav[aria-label="面包屑"] a {
+      display: inline-block;
+      padding-block: 0.5rem;
+    }
+  }
+}
+
+@keyframes node-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.35);
+  }
+}
+/* .reveal 的滚动淡入：从 0.75 的不透明度与 12px 的下移开始（站长 2026-11-26 决定，审计 UI-06） */
+@keyframes reveal-up {
+  from {
+    opacity: 0.75;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================================
+   动效降级：尊重 prefers-reduced-motion / 低性能设备
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .glow-blob,
+  .hero-orb,
+  .hero-node {
+    animation: none !important;
+  }
+  .fade-up,
+  .reveal,
+  .bar-grow {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* 小屏或低性能：减少模糊半径，避免合成压力 */
+@media (max-width: 640px) {
+  .glow-blob {
+    filter: blur(60px);
+  }
+  .card-glass {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+}
+
+/* =========================================================
+   首屏以下延后渲染（审计 PF-03：移动端 TBT）
+   - .cv-auto 用于页面区块（Section、SectionBlock，或页面里手写的 <section>），.cv-card 用于长列表里的卡片。
+     content-visibility:auto 让离视口较远的块跳过样式计算、排版与绘制，靠近视口才渲染。
+     HTML 与 DOM 不变：文字、标题、链接仍在服务端 HTML 里，页内查找与打印照常可用。
+     无障碍树（Chrome 实测，审计 D-02 / C-R2-02）：读屏软件从页面打开时就在运行，未渲染的块按 DOM 暴露
+     （样式还没算，用 hidden 或 CSS 隐藏的内容也会读到，例如未选中的地区面板）；
+     页面打开之后才启用无障碍功能，未渲染的块要等渲染后才出现在无障碍树里，标题与链接列表暂时缺这些块。
+   - 只能用显式类名启用，不按 main > section 这类结构选择器套用；每个页面的第一个区块不加。
+   - contain-intrinsic-block-size 的 auto：块渲染过一次后浏览器记住真实高度，数值只是第一次渲染前的占位估计；
+     可以在元素上用 --cv-h（1024px 以下）、--cv-h-lg（1024px 及以上）、--cv-card-h 覆盖，这三个变量注册为不继承。
+   - 只在支持滚动锚定（overflow-anchor）的浏览器启用：占位高度换成真实高度时，靠滚动锚定让视口里的内容不动
+     （跳到页内锚点时补偿不了，见下面 scroll-behavior 一条）。Safari 没有滚动锚定，保持原来的整页渲染。
+   ========================================================= */
+@property --cv-h {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 1200px;
+}
+@property --cv-h-lg {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 800px;
+}
+@property --cv-card-h {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 600px;
+}
+
+@layer components {
+  @supports (content-visibility: auto) and (contain-intrinsic-block-size: auto 1px) and (overflow-anchor: auto) and selector(:has(*)) {
+    .cv-auto {
+      content-visibility: auto;
+      contain-intrinsic-block-size: auto var(--cv-h, 1200px);
+      /* 延后渲染自带 paint 包含，内容会被裁在盒子边缘：留出焦点框和卡片阴影的位置 */
+      overflow-clip-margin: 2rem;
+    }
+    @media (min-width: 1024px) {
+      .cv-auto {
+        contain-intrinsic-block-size: auto var(--cv-h-lg, 800px);
+      }
+    }
+    .cv-card {
+      content-visibility: auto;
+      contain-intrinsic-block-size: auto var(--cv-card-h, 600px);
+      overflow-clip-margin: 1rem;
+    }
+    /*
+     * 有延后渲染块的页面，页内锚点（模块导航、本页目录、#plans 这类按钮）直接跳转，不平滑滚动：
+     * 平滑滚动的终点在出发时就算好了，途中经过的块陆续渲染、高度从估计值变成真实值，终点会偏，沿途每一块也都要排版一次。
+     * 直接跳转也不能保证落点：跳到之后目标附近的块才渲染，目标上方的块一变高，目标就被推开几百到几千像素，
+     * 滚动锚定补偿不了（审计 B-01 / D-01）。所以 CvRestoreGuard 在跳转之后校正落点：每隔两帧量一次目标与它的
+     * scroll-margin-top 位置，偏了就 scrollIntoView 重新对齐，稳定后停止，读者自己滚动时立即停止（lib/anchor-reanchor.ts）。
+     * 校正只在这种直接跳转的页面运行：平滑滚动途中量到的位置不能当作偏差。
+     */
+    html:has(.cv-auto, .cv-card) {
+      scroll-behavior: auto;
+    }
+    /* 浏览器前进 / 后退回到另一个页面时，CvRestoreGuard 暂时加上 cv-off：整页按真实高度排版，恢复的滚动位置才对得上 */
+    html.cv-off :is(.cv-auto, .cv-card) {
+      content-visibility: visible;
+    }
+    @media print {
+      .cv-auto,
+      .cv-card {
+        content-visibility: visible;
+      }
+    }
+  }
+}
+
+/*
+ * 手机上的长列表先显示前 6 项（审计 UI-12）：列表带 data-mobile-collapsed 属性时，48rem 以下用 CSS 隐藏第 7 项起的卡片，
+ * 点「展开更多」后组件去掉这个属性。所有卡片仍在服务端 HTML 里；平板与桌面不受影响。
+ * 数字与 lib/mobile-list.ts 的 MOBILE_INITIAL_CARDS 一致，改一处要同时改另一处。
+ * 不放进 @layer：要盖过卡片 <li> 上 flex 之类的工具类（未分层的样式优先于所有 @layer 里的样式）。
+ */
+@media (width < 48rem) {
+  [data-mobile-collapsed] > li:nth-child(n + 7) {
+    display: none;
+  }
+}

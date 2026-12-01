@@ -1,0 +1,43 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# env — never commit real keys
+.env
+.env.local
+.env.production
+.env.production.local
+
+# IndexNow key file is generated at build time from INDEXNOW_KEY
+public/*.txt
+!public/robots.txt
+
+# runtime submissions (reader feedback) — contains personal data
+data/submissions/*.jsonl
+
+# reports produced by scripts
+reports/*.json
+reports/*.html
+
+# misc
+.DS_Store
+Thumbs.db
+*.log
+
+# 审计与 Lighthouse 报告体积大，只留在本地
+reports/
+
+# 本机的 Claude 设置
+.claude/settings.local.json
+
+# 内部审计文档（含本机路径），只留在本地
+WEBSITE_FULL_AUDIT.md
+
+# 品牌方与站长交来的原始截图（可能带出口 IP 等信息），只留在本地；结果已录入 data/
+scripts/imports/raw/_pasted-*/
+scripts/imports/raw/lingdongyun/

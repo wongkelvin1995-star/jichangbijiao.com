@@ -1,0 +1,106 @@
+[
+  {
+    "id": "cmp-lingdongyun-muguang-jiasu",
+    "slug": "lingdongyun-vs-muguang",
+    "brandIds": [
+      "lingdongyun",
+      "muguang-jiasu"
+    ],
+    "title": "灵动云与暮光加速的套餐及使用差异",
+    "status": "draft",
+    "contentFile": "lingdongyun-vs-muguang.mdx",
+    "createdAt": "2026-11-12",
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "cmp-breezenet-feimaoyun",
+    "slug": "breezenet-vs-flycat",
+    "brandIds": [
+      "breezenet",
+      "feimaoyun"
+    ],
+    "title": "微风网络与飞猫云的功能比较",
+    "status": "draft",
+    "contentFile": "breezenet-vs-flycat.mdx",
+    "createdAt": "2026-11-12",
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "cmp-lingdongyun-feimaoyun",
+    "slug": "lingdongyun-vs-feimaoyun",
+    "brandIds": [
+      "lingdongyun",
+      "feimaoyun"
+    ],
+    "title": "灵动云 VS 飞猫云：套餐价格、线路与流量怎么选？",
+    "status": "published",
+    "contentFile": "lingdongyun-vs-feimaoyun.mdx",
+    "createdAt": "2026-11-17",
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "id": "cmp-muguang-jiasu-breezenet",
+    "slug": "muguang-vs-breezenet",
+    "brandIds": [
+      "muguang-jiasu",
+      "breezenet"
+    ],
+    "title": "暮光加速 VS 微风网络：稳定性、晚高峰与节点选择",
+    "status": "published",
+    "contentFile": "muguang-vs-breezenet.mdx",
+    "createdAt": "2026-11-17",
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "id": "cmp-dalaoyun-wavenet",
+    "slug": "dalaoyun-vs-wavenet",
+    "brandIds": [
+      "dalaoyun",
+      "wavenet"
+    ],
+    "title": "大佬云 VS 浪网：流量成本和长期订阅预算怎么算",
+    "status": "published",
+    "contentFile": "dalaoyun-vs-wavenet.mdx",
+    "createdAt": "2026-11-17",
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "id": "cmp-flyv-yinxingren",
+    "slug": "flyv-vs-yinxingren",
+    "brandIds": [
+      "flyv",
+      "yinxingren"
+    ],
+    "title": "FLYV 飞V VS 隐形人：客户端兼容与多设备使用",
+    "status": "published",
+    "contentFile": "flyv-vs-yinxingren.mdx",
+    "createdAt": "2026-11-17",
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "id": "cmp-weituyun-lingmao",
+    "slug": "v2yun-vs-lingmao",
+    "brandIds": [
+      "weituyun",
+      "lingmao"
+    ],
+    "title": "唯兔云 VS 灵猫：低预算用户如何选择套餐？",
+    "status": "published",
+    "contentFile": "v2yun-vs-lingmao.mdx",
+    "createdAt": "2026-11-17",
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "id": "cmp-shanyue-guangsuyun",
+    "slug": "flashleap-vs-guangsu",
+    "brandIds": [
+      "shanyue",
+      "guangsuyun"
+    ],
+    "title": "闪跃 VS 光速云：节点覆盖、线路与流媒体场景怎么选",
+    "status": "published",
+    "contentFile": "flashleap-vs-guangsu.mdx",
+    "createdAt": "2026-11-17",
+    "updatedAt": "2026-11-17"
+  }
+]

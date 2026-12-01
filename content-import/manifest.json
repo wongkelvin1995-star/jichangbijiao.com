@@ -1,0 +1,133 @@
+[
+  {
+    "file": "lingdongyun-vs-muguang.md",
+    "slug": "lingdongyun-vs-muguang",
+    "brandIds": [
+      "lingdongyun",
+      "muguang-jiasu"
+    ],
+    "title": "灵动云与暮光加速的套餐及使用差异",
+    "tags": [
+      "灵动云",
+      "暮光加速",
+      "套餐对比",
+      "使用差异"
+    ],
+    "intent": "想在灵动云和暮光加速之间做选择，需要了解两家的套餐与使用差异",
+    "note": "站内已有一篇草稿（content/comparisons/lingdongyun-vs-muguang.mdx）。原稿送达后与草稿逐项对照，不会直接覆盖。"
+  },
+  {
+    "file": "breezenet-vs-flycat.md",
+    "slug": "breezenet-vs-flycat",
+    "brandIds": [
+      "breezenet",
+      "feimaoyun"
+    ],
+    "title": "微风网络与飞猫云的功能比较",
+    "tags": [
+      "微风网络",
+      "飞猫云",
+      "功能比较",
+      "套餐对比"
+    ],
+    "intent": "想在微风网络和飞猫云之间做选择，需要了解两家的功能与套餐差异",
+    "note": "站内已有一篇草稿（content/comparisons/breezenet-vs-flycat.mdx）。原稿送达后与草稿逐项对照，不会直接覆盖。"
+  },
+  {
+    "file": "lingdongyun-vs-flycat.md",
+    "slug": "lingdongyun-vs-flycat",
+    "brandIds": [
+      "lingdongyun",
+      "feimaoyun"
+    ],
+    "title": "2026 灵动云 VS 飞猫云｜套餐价格、流量与客户端使用差异对比",
+    "tags": [
+      "灵动云",
+      "飞猫云",
+      "机场套餐比较",
+      "机场客户端对比"
+    ],
+    "intent": "灵动云和飞猫云哪个好：月付价格、流量配置、年付套餐、线路描述、设备兼容及不同使用场景"
+  },
+  {
+    "file": "muguang-vs-breezenet.md",
+    "slug": "muguang-vs-breezenet",
+    "brandIds": [
+      "muguang-jiasu",
+      "breezenet"
+    ],
+    "title": "2026 暮光加速 VS 微风网络｜机场价格、流量配置与线路对比",
+    "tags": [
+      "暮光加速",
+      "微风网络",
+      "机场流量对比",
+      "每 GB 成本"
+    ],
+    "intent": "暮光加速和微风网络哪个好：不同价格档位、每 GB 成本、月付与年付差异、线路资料及使用预算"
+  },
+  {
+    "file": "flyv-vs-invisible.md",
+    "slug": "flyv-vs-invisible",
+    "brandIds": [
+      "flyv",
+      "yinxingren"
+    ],
+    "title": "2026 FLYV 飞V VS 隐形人｜客户端兼容、套餐与设备使用对比",
+    "tags": [
+      "FLYV 飞V",
+      "隐形人",
+      "机场客户端兼容",
+      "订阅政策"
+    ],
+    "intent": "FLYV 和隐形人哪个好：官方客户端、第三方订阅政策、iOS 与 Windows 支持、设备限制及套餐配置"
+  },
+  {
+    "file": "v2yun-vs-lingmao.md",
+    "slug": "v2yun-vs-lingmao",
+    "brandIds": [
+      "weituyun",
+      "lingmao"
+    ],
+    "title": "2026 唯兔云 VS 灵猫｜便宜机场、年付套餐与流量成本分析",
+    "tags": [
+      "唯兔云",
+      "灵猫",
+      "便宜机场",
+      "年付套餐"
+    ],
+    "intent": "唯兔云和灵猫哪个好：低预算用户、月付价格、年付流量、每 GB 成本、设备兼容及套餐选择建议"
+  },
+  {
+    "file": "flashleap-vs-lightspeed.md",
+    "slug": "flashleap-vs-lightspeed",
+    "brandIds": [
+      "shanyue",
+      "guangsuyun"
+    ],
+    "title": "2026 闪跃 VS 光速云｜机场节点地区、线路与套餐价格对比",
+    "tags": [
+      "闪跃",
+      "光速云",
+      "机场线路比较",
+      "IPLC 与 IEPL"
+    ],
+    "intent": "闪跃和光速云哪个好：节点地区、线路类型、入门套餐、长期套餐和数据核验情况"
+  },
+  {
+    "file": "dalaoyun-vs-wavenet.md",
+    "slug": "dalaoyun-vs-wavenet",
+    "brandIds": [
+      "dalaoyun",
+      "wavenet"
+    ],
+    "title": "大佬云与浪网的流量成本与长期订阅预算",
+    "tags": [
+      "大佬云",
+      "浪网",
+      "每 GB 成本",
+      "长期订阅"
+    ],
+    "intent": "想在大佬云和浪网之间做选择，需要算清月度与年度的实际总支出",
+    "note": "2026-11-16 大佬云下线时从清单移除，2026-11-17 站长要求恢复上线后补回。"
+  }
+]

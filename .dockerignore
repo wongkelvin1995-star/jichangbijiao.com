@@ -1,0 +1,15 @@
+# Docker 构建上下文里不要带入的文件（docs/DEPLOYMENT.md 第 3 节，审计 SC-05）
+# 本机的环境变量文件含密钥：镜像改用构建参数与运行时环境变量
+.env
+.env.*
+!.env.example
+# 读者反馈（含联系方式与 IP 哈希）：运行时挂载到镜像之外的目录
+data/submissions
+# 构建产物与依赖：镜像里重新安装、重新构建
+.next
+node_modules
+# 本机工具与报告，运行用不到
+.claude
+reports
+*.log
+*.tsbuildinfo

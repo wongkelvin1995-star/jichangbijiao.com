@@ -1,0 +1,103 @@
+{
+  "brandId": "lingdongyun",
+  "receivedAt": "2026-11-13",
+  "provenance": "站长 2026-11-13 提供的 8 张原始截图，存放在 scripts/imports/raw/lingdongyun/。图中看不到测试日期时间、本地网络与客户端名称，待站长补充；补齐后把下面各条的 testedAt、testNetwork、clientApp 填上，重新运行导入脚本即可上线。",
+  "privacy": "02-exit-ip.png 与 03-speedtest-tw.png 中有节点出口的完整 IP 地址，这两张图不公开；页面只显示出口位置与 ASN。",
+  "fieldTests": [
+    {
+      "id": "ft-lingdongyun-node-latency",
+      "kind": "node_latency",
+      "conductedBy": "site",
+      "testedAt": null,
+      "testTool": "客户端内置延迟测试",
+      "testNetwork": null,
+      "clientApp": null,
+      "protocol": null,
+      "evidence": [{ "type": "screenshot", "path": null, "note": "客户端节点列表截图 5 张，站长存档" }],
+      "notes": "读数是客户端对每个节点做一次延迟测试的结果，单次读数会波动。香港09、美国2、美国4、日本5 等节点当次读数明显偏高。",
+      "files": ["04-node-latency-1.png", "05-node-latency-2.png", "06-node-latency-3.png", "07-node-latency-4.png", "08-node-latency-5.png"],
+      "groupsAsShown": { "自动选择": "新加坡7，109 ms", "故障转移": "新加坡7，109 ms", "DIRECT": "169 ms" },
+      "nodes": [
+        ["HK", "香港01", 62], ["HK", "香港02", 80], ["HK", "香港03", 72], ["HK", "香港04", 91], ["HK", "香港05", 61],
+        ["HK", "香港06", 53], ["HK", "香港07", 59], ["HK", "香港08", 49], ["HK", "香港09", 508], ["HK", "香港10", 54],
+        ["HK", "香港11", 61], ["HK", "香港12", 88], ["HK", "香港13", 84], ["HK", "香港14", 53], ["HK", "香港15", 77],
+        ["HK", "香港16", 88], ["HK", "香港17", 129], ["HK", "香港18", 54], ["HK", "香港19", 53], ["HK", "香港20", 74],
+        ["TW", "台湾1", 57], ["TW", "台湾2", 59], ["TW", "台湾3", 55], ["TW", "台湾4", 59], ["TW", "台湾5", 60],
+        ["TW", "台湾6", 62], ["TW", "台湾7", 209], ["TW", "台湾8", 39], ["TW", "台湾9", 56], ["TW", "台湾10", 60],
+        ["JP", "日本1", 52], ["JP", "日本2", 59], ["JP", "日本3", 229], ["JP", "日本4", 71], ["JP", "日本5", 314],
+        ["JP", "日本6", 68], ["JP", "日本7", 70], ["JP", "日本8", 82], ["JP", "日本9", 82], ["JP", "日本10", 57],
+        ["SG", "新加坡1", 79], ["SG", "新加坡2", 75], ["SG", "新加坡3", 79], ["SG", "新加坡4", 85], ["SG", "新加坡5", 77],
+        ["SG", "新加坡6", 233], ["SG", "新加坡7", 87], ["SG", "新加坡8", 86], ["SG", "新加坡9", 112], ["SG", "新加坡10", 81],
+        ["US", "美国1", 150], ["US", "美国2", 494], ["US", "美国3", 124], ["US", "美国4", 460], ["US", "美国5", 156],
+        ["US", "美国6", 133], ["US", "美国7", 131], ["US", "美国8", 127], ["US", "美国9", 154], ["US", "美国10", 131]
+      ]
+    },
+    {
+      "id": "ft-lingdongyun-connectivity",
+      "kind": "connectivity",
+      "conductedBy": "site",
+      "testedAt": null,
+      "testTool": "IPCheck.ing 网络连通性检测",
+      "testNetwork": null,
+      "clientApp": null,
+      "protocol": null,
+      "via": "台湾节点，出口台北（AS12198）",
+      "evidence": [{ "type": "screenshot", "path": null, "note": "检测页截图，站长存档" }],
+      "notes": "微信、Apple TV+、Apple Music 的读数明显低于其他网站，可能是按分流规则直连，没有经过节点，不能当作节点表现。",
+      "files": ["01-connectivity.png"],
+      "services": [
+        ["ChatGPT", "ai", true, 80], ["Claude", "ai", true, 90], ["Gemini", "ai", true, 140], ["Perplexity", "ai", true, 120],
+        ["Meta AI", "ai", true, 168], ["Hugging Face", "ai", true, 81],
+        ["YouTube", "streaming", true, 105], ["YouTube Music", "streaming", true, 103], ["Spotify", "streaming", true, 133],
+        ["Twitch", "streaming", true, 165], ["Apple TV+", "streaming", true, 18], ["Apple Music", "streaming", true, 9],
+        ["TIDAL", "streaming", true, 129], ["TuneIn", "streaming", true, 83], ["Musixmatch", "streaming", true, 151],
+        ["Mixcloud", "streaming", true, 183],
+        ["TikTok", "social", true, 161], ["WeChat", "social", true, 14],
+        ["Google", "tools", true, 101], ["GitHub", "tools", true, 159], ["Cloudflare", "tools", true, 89]
+      ]
+    },
+    {
+      "id": "ft-lingdongyun-exit-ip-tw",
+      "kind": "exit_ip",
+      "conductedBy": "site",
+      "testedAt": null,
+      "testTool": "IPCheck.ing IP 探针（IPv4）",
+      "testNetwork": null,
+      "clientApp": null,
+      "protocol": null,
+      "region": "TW",
+      "nodeName": "台湾节点",
+      "asn": "AS12198",
+      "org": "JSMSR Network",
+      "location": "台湾台北市",
+      "ipSource": null,
+      "ipType": null,
+      "purity": null,
+      "evidence": [{ "type": "screenshot", "path": null, "note": "检测页截图，含完整 IP 地址，不公开" }],
+      "notes": "检测页的 IP 类型、原生性与质量分需要登录后才显示，截图中没有这些读数，因此不对是否原生 IP 下结论。",
+      "files": ["02-exit-ip.png"]
+    }
+  ],
+  "speedTests": [
+    {
+      "status": "等测试日期时间与本地网络补齐后，写入 data/speedtests.json",
+      "region": "TW",
+      "nodeName": "台湾节点（出口台北，AS12198）",
+      "downloadMbps": 115.27,
+      "uploadMbps": 2.1,
+      "latencyMs": 114.35,
+      "jitterMs": 195.36,
+      "packetLossPct": null,
+      "testTool": "IPCheck.ing 网速测试，Cloudflare 边缘节点 TPE，下载 50 MB、上传 15 MB",
+      "file": "03-speedtest-tw.png",
+      "asShown": {
+        "route": "台湾 → 台湾 TPE",
+        "loadedLatency": "↓117.8 ms (+3.5) · ↑117.1 ms (+2.8)",
+        "loadedJitter": "↓149.84 ms · ↑55.53 ms",
+        "consumed": "260 MB",
+        "duration": "4 分钟 47 秒",
+        "scenarios": { "在线视频": "良好", "在线游戏": "较差", "视频会议": "差", "云同步与推流": "较差" }
+      }
+    }
+  ]
+}

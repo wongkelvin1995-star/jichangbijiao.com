@@ -1,0 +1,263 @@
+[
+  {
+    "id": "src-methodology-v1",
+    "type": "editorial",
+    "title": "机场比较平台测试方法 v1.0",
+    "url": "https://jichangbijiao.com/methodology/",
+    "capturedAt": "2026-11-12",
+    "note": "平台公开的测试环境、数据采集规则与评分模型说明",
+    "evidencePath": null
+  },
+  {
+    "id": "src-lingdongyun-material-2026-11-12",
+    "type": "editorial",
+    "title": "灵动云品牌资料（2026-11-12 核对）",
+    "url": null,
+    "capturedAt": "2026-11-12",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-lingdongyun-speedtest-2026-10-28",
+    "type": "speedtest",
+    "title": "灵动云晚高峰测速记录（2026-10-28 21:26–21:45，站长提供）",
+    "url": null,
+    "capturedAt": "2026-10-28",
+    "note": "测试网络中国联通（未注明带宽与城市）；未提供测试工具与版本、客户端与协议、丢包率、截图或日志。满足方法规范前以草稿保存，不公开。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-muguang-jiasu-material-2026-11-12",
+    "type": "editorial",
+    "title": "暮光加速品牌资料（2026-11-12 核对）",
+    "url": null,
+    "capturedAt": "2026-11-12",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-breezenet-material-2026-11-12",
+    "type": "editorial",
+    "title": "微风网络品牌资料（2026-11-12 核对）",
+    "url": null,
+    "capturedAt": "2026-11-12",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-feimaoyun-material-2026-11-12",
+    "type": "editorial",
+    "title": "飞猫云品牌资料（2026-11-12 核对）",
+    "url": null,
+    "capturedAt": "2026-11-12",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-dalaoyun-material-2026-11-12",
+    "type": "editorial",
+    "title": "大佬云品牌资料（2026-11-12 核对）",
+    "url": null,
+    "capturedAt": "2026-11-12",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-wavenet-material-2026-11-12",
+    "type": "editorial",
+    "title": "浪网品牌资料（2026-11-12 核对）",
+    "url": null,
+    "capturedAt": "2026-11-12",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-flyv-material-2026-11-12",
+    "type": "editorial",
+    "title": "FLYV 飞V品牌资料（2026-11-12 核对）",
+    "url": "https://flyv.site",
+    "capturedAt": "2026-11-12",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-yinxingren-material-2026-11-12",
+    "type": "editorial",
+    "title": "隐形人品牌资料（2026-11-12 核对）",
+    "url": null,
+    "capturedAt": "2026-11-12",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-flyv-pricing-screenshots-2026-11-12",
+    "type": "screenshot",
+    "title": "FLYV 官网套餐页价格（2026-11-12）",
+    "url": null,
+    "capturedAt": "2026-11-12",
+    "note": "四档套餐的月付、季付、半年付、年付价格。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-wuyou-material-2026-11-13",
+    "type": "editorial",
+    "title": "无忧连接品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-firefly-material-2026-11-13",
+    "type": "editorial",
+    "title": "Firefly品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-weituyun-material-2026-11-13",
+    "type": "editorial",
+    "title": "唯兔云品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-lingmao-material-2026-11-13",
+    "type": "editorial",
+    "title": "灵猫品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-quanqiuyun-material-2026-11-13",
+    "type": "editorial",
+    "title": "全球云品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-kuajie-material-2026-11-13",
+    "type": "editorial",
+    "title": "跨界品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-shanyue-material-2026-11-13",
+    "type": "editorial",
+    "title": "闪跃品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-sogoyun-material-2026-11-13",
+    "type": "editorial",
+    "title": "Sogo云品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-xingdaomeng-material-2026-11-13",
+    "type": "editorial",
+    "title": "星岛梦品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-guangsuyun-material-2026-11-13",
+    "type": "editorial",
+    "title": "光速云品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-guangsuyun-pricing-2026-11-13",
+    "type": "official_site",
+    "title": "光速云官网套餐页价格（2026-11-13）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "各套餐的流量与月付、季付、半年付、年付价格。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-u1s1-material-2026-11-13",
+    "type": "editorial",
+    "title": "有一说一品牌资料（2026-11-13 核对）",
+    "url": null,
+    "capturedAt": "2026-11-13",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-lingdongyun-line-2026-11-16",
+    "type": "editorial",
+    "title": "灵动云线路更新（2026-11-16 站长告知）",
+    "url": null,
+    "capturedAt": "2026-11-16",
+    "note": "站长告知灵动云现在的线路改为 IEPL。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-affiliate-links-2026-11-16",
+    "type": "editorial",
+    "title": "推广链接清单（2026-11-16 站长提供）",
+    "url": null,
+    "capturedAt": "2026-11-16",
+    "note": "站长在对话中提供的新推广链接，逐个品牌替换 purchaseUrl。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-affiliate-links-2026-11-26",
+    "type": "editorial",
+    "title": "购买链接更新（2026-11-26）",
+    "url": null,
+    "capturedAt": "2026-11-26",
+    "note": "站长确认的推广链接，用作页面上的购买入口。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-tiziyun-material-2026-12-01",
+    "type": "editorial",
+    "title": "梯子云品牌资料（2026-12-01 核对）",
+    "url": null,
+    "capturedAt": "2026-12-01",
+    "note": "品牌套餐、节点、客户端与客服资料。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-affiliate-links-2026-12-01",
+    "type": "editorial",
+    "title": "购买链接更新（2026-12-01）",
+    "url": null,
+    "capturedAt": "2026-12-01",
+    "note": "站长确认的推广链接，用作页面上的购买入口。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-tiziyun-details-2026-12-01",
+    "type": "editorial",
+    "title": "梯子云品牌资料补充（2026-12-01）",
+    "url": null,
+    "capturedAt": "2026-12-01",
+    "note": "成立时间、协议、节点数量与地区分布、设备数、限速、客户端与订阅方式；购买链接更新。",
+    "evidencePath": null
+  }
+]

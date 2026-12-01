@@ -1,0 +1,22 @@
+[
+  {
+    "id": "cmp-lingdongyun-muguang-jiasu",
+    "slug": "lingdongyun-vs-muguang-jiasu",
+    "brandIds": ["lingdongyun", "muguang-jiasu"],
+    "title": "灵动云与暮光加速的套餐及使用差异",
+    "status": "draft",
+    "contentFile": "lingdongyun-vs-muguang-jiasu.mdx",
+    "createdAt": "2026-11-12",
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "cmp-breezenet-feimaoyun",
+    "slug": "breezenet-vs-feimaoyun",
+    "brandIds": ["breezenet", "feimaoyun"],
+    "title": "微风网络与飞猫云的功能比较",
+    "status": "draft",
+    "contentFile": "breezenet-vs-feimaoyun.mdx",
+    "createdAt": "2026-11-12",
+    "updatedAt": "2026-11-12"
+  }
+]

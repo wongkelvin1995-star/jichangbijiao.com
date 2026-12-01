@@ -1,0 +1,91 @@
+/*
+ * 机场排行榜页专用样式。
+ * 通用的背景网格、光晕动效来自 globals.css 的 hero-* 类，那里已经统一处理了 prefers-reduced-motion；
+ * 这里只补位置、尺寸和页内导航的底色，不新增动画。
+ * 注意：CSS Module 不在 Tailwind 的 layer 里，同一个属性会盖过工具类，所以这里只写工具类没有设置的属性。
+ */
+
+/* ---------- Hero 背景光晕 ---------- */
+
+.orbBlue {
+  top: -38%;
+  right: -6%;
+  width: min(52vw, 560px);
+  height: min(52vw, 560px);
+  background: radial-gradient(circle at 50% 50%, rgba(54, 197, 240, 0.17), rgba(54, 197, 240, 0) 70%);
+}
+
+.orbTeal {
+  bottom: -46%;
+  left: -8%;
+  width: min(44vw, 460px);
+  height: min(44vw, 460px);
+  background: radial-gradient(circle at 50% 50%, rgba(52, 214, 175, 0.11), rgba(52, 214, 175, 0) 70%);
+  animation-duration: 36s;
+  animation-direction: alternate-reverse;
+}
+
+/* 小屏：光晕按屏宽放大一些、模糊半径减小，避免合成压力 */
+@media (max-width: 640px) {
+  .orbBlue,
+  .orbTeal {
+    filter: blur(56px);
+  }
+  .orbBlue {
+    top: -8%;
+    right: -30%;
+    width: 82vw;
+    height: 82vw;
+  }
+  .orbTeal {
+    bottom: -6%;
+    left: -30%;
+    width: 70vw;
+    height: 70vw;
+  }
+}
+
+/* ---------- 页内导航 ---------- */
+
+/* 吸顶时盖在正文上面：半透明底色加模糊；不支持 backdrop-filter 的浏览器只有底色，文字仍然清楚 */
+.nav {
+  background: rgba(7, 13, 27, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* 选择片一行排不下时左右滑动；滚动条隐藏，右侧渐隐提示后面还有内容 */
+.navList {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.navList::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 1023.98px) {
+  .navList {
+    padding-right: 2rem;
+    mask-image: linear-gradient(90deg, #000 calc(100% - 2.25rem), transparent);
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 2.25rem), transparent);
+  }
+}
+
+/* ---------- 评分权重条 ---------- */
+
+/* 条形宽度 = 该维度权重占最大权重的比例，由组件按评分模型的常量算出 */
+.weightFill {
+  width: calc(var(--ratio, 0) * 100%);
+}
+
+/* ---------- 原生 <details> 的展开按钮 ---------- */
+
+/* 隐藏浏览器默认的三角标记，外观完全由工具类决定；展开状态由 details 自己记住，不需要脚本 */
+.toggleSummary {
+  list-style: none;
+}
+
+.toggleSummary::-webkit-details-marker {
+  display: none;
+}

@@ -1,0 +1,315 @@
+/*
+ * 首页 Hero 与右侧数据面板（HeroVisual）的专用样式。
+ * 通用的背景、节点、连线动效来自 globals.css 的 hero-* 类，那里已经统一处理了 prefers-reduced-motion；
+ * 这里新增的动效只写在 prefers-reduced-motion: no-preference 里。
+ * 注意：CSS Module 不在 Tailwind 的 layer 里，同一个属性会盖过工具类，所以这里只写工具类没有设置的属性。
+ */
+
+/* 首屏专用色：主文字 / 次要文字 / 强调蓝 / 辅助青 */
+.shell,
+.visual {
+  --hero-text: #f8fafc;
+  --hero-sub: #a8b7ce;
+  --hero-accent: #38c7f5;
+  --hero-aux: #26d9bd;
+}
+
+/* ---------- 外层与背景 ---------- */
+
+/*
+ * .hero-shell 自带 overflow: hidden，会把品牌搜索的下拉列表裁掉；这里放开，背景层改由 .backdrop 自己裁剪。
+ * z-index 让下拉列表盖在下一个模块上面，仍低于吸顶导航栏。
+ */
+.shell {
+  z-index: 10;
+  overflow: visible;
+}
+
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.orbBlue {
+  top: -16%;
+  right: -6%;
+  width: min(56vw, 620px);
+  height: min(56vw, 620px);
+  background: radial-gradient(circle at 50% 50%, rgba(56, 199, 245, 0.18), rgba(56, 199, 245, 0) 70%);
+}
+
+.orbTeal {
+  bottom: -18%;
+  left: -8%;
+  width: min(48vw, 520px);
+  height: min(48vw, 520px);
+  background: radial-gradient(circle at 50% 50%, rgba(38, 217, 189, 0.12), rgba(38, 217, 189, 0) 70%);
+  animation-duration: 36s;
+  animation-direction: alternate-reverse;
+}
+
+/* 小屏：光晕按屏宽放大一些、模糊半径减小，避免合成压力 */
+@media (max-width: 640px) {
+  .orbBlue,
+  .orbTeal {
+    filter: blur(56px);
+  }
+  .orbBlue {
+    top: -6%;
+    right: -26%;
+    width: 80vw;
+    height: 80vw;
+  }
+  .orbTeal {
+    bottom: -4%;
+    left: -28%;
+    width: 72vw;
+    height: 72vw;
+  }
+}
+
+/* ---------- 标题与文字入口 ---------- */
+
+/* H1：字号随屏宽变化，360px 时约 33px；限制行宽让标题固定分成两行，不会撑出屏幕 */
+.title {
+  max-width: 10.5em;
+  font-size: clamp(2rem, 1.15rem + 4.2vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  color: var(--hero-text);
+}
+
+.textLink {
+  color: var(--hero-accent);
+  text-decoration: underline;
+  text-decoration-color: rgba(56, 199, 245, 0.45);
+  text-underline-offset: 5px;
+}
+
+.textLink:hover {
+  text-decoration-color: currentColor;
+}
+
+.aux {
+  color: var(--hero-aux);
+}
+
+/* ---------- 右侧数据面板 ---------- */
+
+.visual {
+  position: relative;
+  min-width: 0;
+}
+
+/* 抽象节点网络：纯装饰。围在面板四周，连线从面板背后穿过 */
+.network {
+  position: absolute;
+  inset: -22px -4px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.links {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+/* .hero-node 是 6px 的圆点，这里把圆心对到坐标上（不用 transform，脉冲动画会改 transform） */
+.node {
+  margin: -3px 0 0 -3px;
+}
+
+.panel {
+  position: relative;
+  z-index: 1;
+}
+
+@media (min-width: 1024px) {
+  .network {
+    inset: -24px -22px;
+  }
+}
+
+/* 左右两侧的节点与连线只在桌面端出现：手机上面板两侧没有空位 */
+@media (max-width: 1023.98px) {
+  .wideOnly {
+    display: none;
+  }
+}
+
+/* 没有可展示的数据时：只留节点网络和一行说明 */
+.visualEmpty {
+  display: grid;
+  min-height: 15rem;
+  place-items: center;
+  border: 1px dashed rgba(168, 183, 206, 0.22);
+  border-radius: 1rem;
+}
+
+.visualEmpty .network {
+  inset: 14px;
+}
+
+.emptyNote {
+  position: relative;
+  z-index: 1;
+  padding: 0.4rem 0.95rem;
+  border: 1px solid rgba(168, 183, 206, 0.22);
+  border-radius: 999px;
+  background: rgba(7, 13, 27, 0.78);
+  color: var(--hero-sub);
+  font-size: 0.875rem;
+  line-height: 1.5rem;
+}
+
+/* ---------- 计费周期分布：细条形，数值标在条形末端 ---------- */
+
+.kindTable {
+  width: 100%;
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+}
+
+/* 表头只给读屏器用，不占高度 */
+.kindTable thead th {
+  padding: 0;
+}
+
+.kindTable tbody th {
+  padding: 0.25rem 0.75rem 0.25rem 0;
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+  color: var(--hero-text);
+}
+
+.kindTable tbody td {
+  width: 100%;
+  padding: 0.25rem 0;
+}
+
+.barRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+/*
+ * 条形宽度 = 可用宽度 × 该类别数量 / 最大数量；--value-space 给末端的数值留位置。
+ * 允许收缩：字体比预估的宽时条形让出几像素，数值不会被挤出这一行。
+ */
+.bar {
+  flex: 0 1 auto;
+  width: calc((100% - var(--value-space, 4rem)) * var(--ratio, 0));
+  min-width: 2px;
+  height: 8px;
+  border-radius: 0 4px 4px 0;
+  background: var(--mark);
+  transform-origin: left center;
+}
+
+.barValue {
+  flex: none;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+  color: var(--hero-text);
+}
+
+.unit {
+  font-weight: 400;
+  color: var(--hero-sub);
+}
+
+/* ---------- 节点地区覆盖：等宽小格，底部细线为覆盖比例 ---------- */
+
+.regionList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+  gap: 0.5rem;
+}
+
+.region {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0 0.375rem;
+  min-width: 0;
+  padding: 0.375rem 0.5rem 0.5rem;
+  overflow: hidden;
+  border: 1px solid rgba(168, 183, 206, 0.16);
+  border-radius: 0.5rem;
+  background: rgba(7, 13, 27, 0.32);
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+}
+
+.regionName {
+  font-weight: 500;
+  color: var(--hero-text);
+}
+
+.regionCount {
+  font-size: 0.75rem;
+  white-space: nowrap;
+  color: var(--hero-sub);
+}
+
+.regionNum {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums lining-nums;
+  color: var(--hero-text);
+}
+
+/* 比例线：底色是同一种蓝的浅色，填充部分为实色 */
+.meter {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 2px;
+}
+
+.meter::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--mark);
+  opacity: 0.26;
+}
+
+.meterFill {
+  position: relative;
+  display: block;
+  width: calc(var(--ratio, 0) * 100%);
+  height: 100%;
+  background: var(--mark);
+  transform-origin: left center;
+}
+
+/* 条形与比例线的生长动画：只播放一次，系统要求减少动效时不播放 */
+@media (prefers-reduced-motion: no-preference) {
+  .bar,
+  .meterFill {
+    animation: grow 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--i, 0) * 60ms + 240ms);
+  }
+}
+
+@keyframes grow {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}

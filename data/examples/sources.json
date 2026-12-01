@@ -1,0 +1,29 @@
+[
+  {
+    "id": "src-example-official",
+    "type": "official_site",
+    "title": "示例机场官网套餐页（演示数据）",
+    "url": "https://example.com/plans",
+    "capturedAt": "2026-11-01",
+    "note": "演示数据，非真实来源",
+    "evidencePath": null
+  },
+  {
+    "id": "src-example-editorial",
+    "type": "editorial",
+    "title": "示例机场编辑评估记录（演示数据）",
+    "url": null,
+    "capturedAt": "2026-11-01",
+    "note": "演示数据，非真实评估",
+    "evidencePath": null
+  },
+  {
+    "id": "src-example-speedtest-log",
+    "type": "speedtest",
+    "title": "示例机场测速日志（演示数据）",
+    "url": null,
+    "capturedAt": "2026-11-05",
+    "note": "演示数据，非真实测试",
+    "evidencePath": null
+  }
+]

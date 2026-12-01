@@ -1,0 +1,71 @@
+{
+  "brandId": "shanyue",
+  "receivedAt": "2026-11-13",
+  "provenance": "站长 2026-11-13 提供。两张 MiaoKo 机器人测速图的标题、页脚与水印完整，站长 2026-11-13 确认这些图由品牌方提供，不是本人发起的测试；本站未复测。",
+  "fieldTests": [
+    {
+      "id": "ft-shanyue-node-batch-2026-07-18",
+      "kind": "node_batch",
+      "conductedBy": "brand",
+      "testedAt": "2026-07-18T21:18:08+08:00",
+      "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，32 线程",
+      "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+      "clientApp": null,
+      "protocol": "VLESS",
+      "speedUnit": "MB/s",
+      "threads": 32,
+      "evidence": [{ "type": "screenshot", "path": null, "note": "品牌方提供的 MiaoKo 测速截图，站长存档" }],
+      "notes": "速度按工具输出的 MB/s 记录，1 MB/s 等于 8 Mbps。测试使用 9 Gbps 线路和 32 线程，读数不代表日常使用速度。测试时间在晚高峰时段内。新加坡 Singapore08 节点平均速度只有 9.60 KB/s。",
+      "asShown": { "title": "*.sbs-4998 - MiaoKo 自定义测试 | speed - 订阅速度", "footer": "主端=4.3.3 (696) 喵速=4.7.0 ([A11-32] 珠海联通 9Gbps32线程), 线程=32 概要=50/50 排序=平均速度降序；测试时间：2026-07-18 21:18:08 (CST)" },
+      "columns": ["region", "node", "tlsRttMs", "httpsMs", "avgSpeed", "maxSpeed"],
+      "rows": [
+        ["HK", "香港 | Hong Kong13", 202, 633, 550.88, 598.92], ["HK", "香港 | Hong Kong15", 104, 507, 546.0, 585.19], ["HK", "香港 | Hong Kong05", 108, 488, 544.03, 619.06],
+        ["HK", "香港 | Hong Kong06", 104, 656, 543.76, 597.7], ["HK", "香港 | Hong Kong10", 98, 661, 542.97, 601.87], ["HK", "香港 | Hong Kong08", 103, 523, 542.46, 616.83],
+        ["HK", "香港 | Hong Kong01", 107, 543, 540.89, 583.0], ["HK", "香港 | Hong Kong03", 120, 549, 540.28, 605.88], ["HK", "香港 | Hong Kong12", 111, 514, 529.89, 595.92],
+        ["HK", "香港 | Hong Kong02", 197, 600, 528.39, 616.84], ["HK", "香港 | Hong Kong09", 106, 805, 527.74, 619.75], ["HK", "香港 | Hong Kong04", 111, 729, 519.13, 610.91],
+        ["HK", "香港 | Hong Kong14", 122, 733, 516.39, 603.5], ["HK", "香港 | Hong Kong11", 100, 512, 511.82, 599.55], ["HK", "香港 | Hong Kong07", 112, 539, 505.02, 589.21],
+        ["SG", "新加坡 | Singapore06", 105, 717, 419.59, 570.86], ["SG", "新加坡 | Singapore07", 107, 782, 393.67, 436.83], ["SG", "新加坡 | Singapore10", 112, 547, 393.44, 506.73],
+        ["SG", "新加坡 | Singapore01", 103, 494, 344.23, 374.41], ["SG", "新加坡 | Singapore02", 90, 552, 318.36, 383.58], ["SG", "新加坡 | Singapore03", 115, 1163, 298.97, 342.49],
+        ["SG", "新加坡 | Singapore04", 111, 786, 216.41, 319.67], ["SG", "新加坡 | Singapore09", 125, 1405, 205.95, 326.56], ["JP", "日本 | Japan05", 134, 730, 189.69, 377.67],
+        ["JP", "日本 | Japan07", 146, 733, 149.55, 309.21], ["SG", "新加坡 | Singapore05", 113, 507, 145.87, 204.45], ["JP", "日本 | Japan08", 131, 677, 141.7, 215.78],
+        ["JP", "日本 | Japan03", 137, 1087, 130.23, 262.9], ["JP", "日本 | Japan06", 136, 699, 129.03, 228.14], ["JP", "日本 | Japan09", 135, 741, 127.91, 308.51],
+        ["JP", "日本 | Japan01", 141, 1609, 118.45, 255.5], ["JP", "日本 | Japan10", 144, 1577, 116.08, 189.65], ["JP", "日本 | Japan04", 133, 1435, 110.46, 232.82],
+        ["JP", "日本 | Japan02", 134, 688, 106.71, 215.38], ["TW", "台湾 | Taiwan04", 203, 1048, 90.39, 124.2], ["TW", "台湾 | Taiwan05", 391, 1068, 84.14, 111.33],
+        ["TW", "台湾 | Taiwan02", 152, 789, 77.33, 97.72], ["TW", "台湾 | Taiwan03", 193, 1171, 72.45, 116.62], ["TW", "台湾 | Taiwan01", 189, 1025, 47.48, 76.89],
+        ["US", "美国 | United States04", 245, 1000, 13.89, 32.0], ["US", "美国 | United States02", 243, 986, 12.54, 24.75], ["US", "美国 | United States05", 245, 1022, 12.2, 20.92],
+        ["US", "美国 | United States03", 249, 1010, 11.87, 17.86], ["US", "美国 | United States07", 247, 992, 11.52, 17.67], ["US", "美国 | United States06", 245, 1009, 10.75, 14.94],
+        ["US", "美国 | United States08", 243, 999, 10.41, 13.84], ["US", "美国 | United States01", 246, 993, 9.57, 14.02], ["US", "美国 | United States09", 246, 1036, 9.26, 15.69],
+        ["US", "美国 | United States10", 243, 998, 8.63, 15.95], ["SG", "新加坡 | Singapore08", 107, 485, "9.60KB", "96.00KB"]
+      ]
+    },
+    {
+      "id": "ft-shanyue-node-unlock-2026-07-18",
+      "kind": "node_unlock",
+      "conductedBy": "brand",
+      "testedAt": "2026-07-18T21:19:19+08:00",
+      "testTool": "MiaoKo 测速机器人，主端 4.3.3 (696)，喵速 4.7.0，流媒体检测脚本",
+      "testNetwork": "珠海联通 9 Gbps 测试线路（机器人后端 A11-32）",
+      "clientApp": null,
+      "protocol": "VLESS",
+      "evidence": [{ "type": "screenshot", "path": null, "note": "品牌方提供的 MiaoKo 检测截图，站长存档" }],
+      "notes": "结果是检测当时的状态，流媒体平台的策略会变化。",
+      "asShown": { "title": "*.sbs-1480 - MiaoKo 自定义测试 | ynd - 御三家流媒体", "footer": "测试时间：2026-07-18 21:19:19 (CST)，概要=50/50 排序=订阅原序" },
+      "services": ["YouTube", "Netflix", "Disney+"],
+      "regionNodes": [
+        ["HK", ["香港 | Hong Kong01", "香港 | Hong Kong02", "香港 | Hong Kong03", "香港 | Hong Kong04", "香港 | Hong Kong05", "香港 | Hong Kong06", "香港 | Hong Kong07", "香港 | Hong Kong08", "香港 | Hong Kong09", "香港 | Hong Kong10", "香港 | Hong Kong11", "香港 | Hong Kong12", "香港 | Hong Kong13", "香港 | Hong Kong14", "香港 | Hong Kong15"]],
+        ["TW", ["台湾 | Taiwan01", "台湾 | Taiwan02", "台湾 | Taiwan03", "台湾 | Taiwan04", "台湾 | Taiwan05"]],
+        ["SG", ["新加坡 | Singapore01", "新加坡 | Singapore02", "新加坡 | Singapore03", "新加坡 | Singapore04", "新加坡 | Singapore05", "新加坡 | Singapore06", "新加坡 | Singapore07", "新加坡 | Singapore08", "新加坡 | Singapore09", "新加坡 | Singapore10"]],
+        ["JP", ["日本 | Japan01", "日本 | Japan02", "日本 | Japan03", "日本 | Japan04", "日本 | Japan05", "日本 | Japan06", "日本 | Japan07", "日本 | Japan08", "日本 | Japan09", "日本 | Japan10"]],
+        ["US", ["美国 | United States01", "美国 | United States02", "美国 | United States03", "美国 | United States04", "美国 | United States05", "美国 | United States06", "美国 | United States07", "美国 | United States08", "美国 | United States09", "美国 | United States10"]]
+      ],
+      "regionDefaults": {
+        "HK": ["解锁(HK)", "解锁(HK)", "解锁(HK)"],
+        "TW": ["解锁(TW)", "解锁(TW)", "解锁(TW)"],
+        "SG": ["解锁(SG)", "解锁(SG)", "解锁(SG)"],
+        "JP": ["解锁(JP)", "解锁(JP)", "解锁(JP)"],
+        "US": ["解锁(US)", "解锁(US)", "解锁(US)"]
+      },
+      "exceptions": {}
+    }
+  ]
+}
