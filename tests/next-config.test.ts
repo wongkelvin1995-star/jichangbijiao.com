@@ -9,18 +9,17 @@
  */
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { PHASE_DEVELOPMENT_SERVER, PHASE_PRODUCTION_BUILD, PHASE_PRODUCTION_SERVER } from "next/constants";
+import { PHASE_PRODUCTION_BUILD, PHASE_PRODUCTION_SERVER } from "next/constants";
 
-import nextConfig, { assertIndexNowKeyForBuild, BRAND_ICON_CACHE_CONTROL, contentSecurityPolicy } from "../next.config";
+import nextConfig, { assertIndexNowKeyForBuild, BRAND_ICON_CACHE_CONTROL, contentSecurityPolicy, staticHeaderRules } from "../next.config";
 
 const FAKE_KEY = "fixture-key-0001abcd";
 
 type HeaderRule = { source: string; headers: { key: string; value: string }[] };
 
-async function headerRules(phase: string): Promise<HeaderRule[]> {
-  const config = nextConfig(phase);
-  assert.ok(config.headers, "next.config.ts 没有 headers()");
-  return (await config.headers()) as HeaderRule[];
+/** 静态导出后响应头写进 public/_headers（scripts/write-static-hosting-files.ts），规则来自 staticHeaderRules() */
+async function headerRules(): Promise<HeaderRule[]> {
+  return staticHeaderRules(true);
 }
 
 function headerOf(rules: HeaderRule[], source: string, key: string): string | undefined {
@@ -29,41 +28,41 @@ function headerOf(rules: HeaderRule[], source: string, key: string): string | un
 
 describe("安全响应头（审计 SC-01）", () => {
   it("运行阶段：每个路径都有 COOP、nosniff 与 Report-Only 的 CSP，CSP 不放行 eval", async () => {
-    const rules = await headerRules(PHASE_PRODUCTION_SERVER);
-    assert.equal(headerOf(rules, "/:path*", "Cross-Origin-Opener-Policy"), "same-origin");
-    assert.equal(headerOf(rules, "/:path*", "X-Content-Type-Options"), "nosniff");
-    const csp = headerOf(rules, "/:path*", "Content-Security-Policy-Report-Only");
+    const rules = await headerRules();
+    assert.equal(headerOf(rules, "/*", "Cross-Origin-Opener-Policy"), "same-origin");
+    assert.equal(headerOf(rules, "/*", "X-Content-Type-Options"), "nosniff");
+    const csp = headerOf(rules, "/*", "Content-Security-Policy-Report-Only");
     assert.ok(csp, "缺少 Content-Security-Policy-Report-Only");
     for (const directive of ["default-src 'self'", "object-src 'none'", "base-uri 'self'", "frame-ancestors 'self'", "form-action 'self'", "img-src 'self' data:"]) {
       assert.ok(csp.includes(directive), `CSP 缺少 ${directive}：${csp}`);
     }
     assert.ok(!csp.includes("unsafe-eval"), csp);
     // 先观察，不强制：不发送会拦截内容的 Content-Security-Policy
-    assert.equal(headerOf(rules, "/:path*", "Content-Security-Policy"), undefined);
+    assert.equal(headerOf(rules, "/*", "Content-Security-Policy"), undefined);
   });
 
   it("HSTS 不由 Next 发送（只能由终止 HTTPS 的 Nginx 或 CDN 发）", async () => {
-    const rules = await headerRules(PHASE_PRODUCTION_SERVER);
+    const rules = await headerRules();
     for (const rule of rules) assert.ok(!rule.headers.some((h) => h.key.toLowerCase() === "strict-transport-security"), rule.source);
   });
 
-  it("开发服务器的 CSP 放行 'unsafe-eval'（React 调试要用），其余与运行阶段相同", async () => {
-    const rules = await headerRules(PHASE_DEVELOPMENT_SERVER);
-    const csp = headerOf(rules, "/:path*", "Content-Security-Policy-Report-Only");
-    assert.ok(csp?.includes("'unsafe-eval'"), csp);
+  it("开发用的 CSP 只多一项 'unsafe-eval'，其余与线上相同", () => {
+    assert.ok(contentSecurityPolicy(true).includes("'unsafe-eval'"));
     assert.equal(contentSecurityPolicy(true).replace(" 'unsafe-eval'", ""), contentSecurityPolicy(false));
   });
 });
 
 describe("缓存与部署追踪（审计 PF-06、SC-05）", () => {
   it("/brand-icons/ 的 Cache-Control 是 7 天缓存", async () => {
-    const rules = await headerRules(PHASE_PRODUCTION_SERVER);
-    assert.equal(headerOf(rules, "/brand-icons/:path*", "Cache-Control"), BRAND_ICON_CACHE_CONTROL);
+    const rules = await headerRules();
+    assert.equal(headerOf(rules, "/brand-icons/*", "Cache-Control"), BRAND_ICON_CACHE_CONTROL);
     assert.match(BRAND_ICON_CACHE_CONTROL, /max-age=604800/);
   });
 
-  it("读者反馈目录排除在所有路由的部署追踪之外", () => {
-    assert.deepEqual(nextConfig(PHASE_PRODUCTION_SERVER).outputFileTracingExcludes, { "/*": ["./data/submissions/**/*"] });
+  it("纯静态导出：output 为 export，非生产环境全站 noindex，生产环境不加", () => {
+    assert.equal(nextConfig(PHASE_PRODUCTION_SERVER).output, "export");
+    assert.equal(headerOf(staticHeaderRules(false), "/*", "X-Robots-Tag"), "noindex, nofollow, noarchive");
+    assert.equal(headerOf(staticHeaderRules(true), "/*", "X-Robots-Tag"), undefined);
   });
 
   it("所有公开路径以 / 结尾", () => {

@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-01-static-export",
+    "date": "2026-12-01",
+    "type": "site",
+    "summary": "网站改为构建时生成的纯静态页面，部署到静态托管。读者反馈改用邮件发送：页面上的反馈框只生成一封邮件草稿，不再向网站提交内容，本站也不再保存 IP 哈希与浏览器标识；隐私政策与联系页的说明相应更新。旧地址的跳转与安全响应头改由托管平台按同样的规则处理。",
+    "affectedPaths": [
+      "/privacy/",
+      "/contact/"
+    ],
+    "indexNowSubmitted": false,
+    "indexNowSubmittedAt": null
+  },
+  {
     "id": "2026-12-01-about-author-tiziyun",
     "date": "2026-12-01",
     "type": "content",

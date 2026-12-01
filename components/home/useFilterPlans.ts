@@ -8,7 +8,7 @@ import { createJsonResource, type JsonResource, type LoadState } from "@/lib/sta
  * 地区、客户端、设备数量、「只看有实测」这些品牌层面的条件和不带套餐条件的排序都不需要套餐，服务端渲染与水合也不需要；
  * 只有读者表现出使用筛选器的意图（ensure），或选了月均预算、每月流量、每 GB 成本、购买周期时才请求，整页只请求一次。
  */
-export const FILTER_PLANS_URL = "/api/filter-plans/";
+export const FILTER_PLANS_URL = "/api/filter-plans.json";
 
 export interface FilterPlansPayload {
   /** 键为品牌 id，值为该品牌全部套餐 */

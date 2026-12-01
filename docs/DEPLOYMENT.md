@@ -1,5 +1,42 @@
 # 部署与维护文档
 
+## 0. 当前方案：Cloudflare Pages（纯静态，2026-12-01 起）
+
+网站现在是纯静态导出（`next.config.ts` 的 `output: "export"`），构建产物在 `out/` 目录，没有常驻的服务器程序。
+**下面第 1 节之后的 Node 服务器与 Docker 方案是改造之前的写法，已经不适用，留作参考。**
+
+Cloudflare Pages 的构建设置：
+
+| 项目 | 值 |
+|---|---|
+| 框架预设 | Next.js (Static HTML Export)，或选「无」 |
+| 构建命令 | `npm run build` |
+| 构建输出目录 | `out` |
+
+环境变量（生产环境）：
+
+| 名称 | 值 |
+|---|---|
+| `NODE_VERSION` | `22` |
+| `NEXT_PUBLIC_SITE_ENV` | `production` |
+| `NEXT_PUBLIC_SITE_URL` | `https://jichangbijiao.com` |
+| `INDEXNOW_KEY` | 本机 `.env.production.local` 里的那个值（生产构建缺少它会中止） |
+| `NEXT_PUBLIC_BING_SITE_VERIFICATION` | 可选，Bing 站长工具给的验证码 |
+
+构建时自动做的事（`package.json` 的 prebuild / postbuild）：
+
+- 校验内容，写出 IndexNow 密钥文件；
+- `scripts/write-static-hosting-files.ts` 写出 `public/_redirects`（旧地址的 301）与 `public/_headers`（安全头、CSP 仅报告、品牌图标缓存；`*.pages.dev` 预览域名一律 noindex）；
+- `scripts/postbuild-static.mjs` 把分享图复制为 `out/og.png`。
+
+与改造前的差别：
+
+- 读者反馈改用邮件（`components/feedback/FeedbackForm.tsx` 只生成邮件草稿），`/api/feedback/` 已删除；
+- `/api/indexnow/` 管理接口已删除，提交改在本机运行 `npm run indexnow`；
+- 比较工具与筛选器按需载入的数据改为静态文件 `/api/compare/<slug>/data.json` 与 `/api/filter-plans.json`。
+
+本地查看构建结果：`npm run build` 之后运行 `npm run preview`（`scripts/serve-out.mjs`，默认 3001 端口）。
+
 ## 1. 部署前准备
 
 1. 复制 `.env.example` 为 `.env.production.local`（含密钥，不要提交到版本库），或者在托管平台 / 构建环境设置同名环境变量：

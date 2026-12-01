@@ -5,7 +5,7 @@ import type { LoadState } from "@/lib/static-json";
 
 /**
  * 比较工具当前两个品牌的资料（审计 PF-01），供客户端组件使用。页面已经带来的品牌（preloaded，默认组合）直接用，不请求；
- * 其余的从 /api/compare/<slug>/?v=<version> 载入，每个品牌只请求一次，失败后可以重试。
+ * 其余的从 /api/compare/<slug>/data.json?v=<version> 载入，每个品牌只请求一次，失败后可以重试。
  * stateOf 对还没开始请求的品牌也返回「载入中」：effect 随后就会发出请求。
  * version 是服务端传来的数据版本号（getSiteStats().lastDataUpdate），保证页面与 JSON 来自同一次构建。
  */

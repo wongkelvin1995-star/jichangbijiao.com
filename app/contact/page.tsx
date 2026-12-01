@@ -25,7 +25,7 @@ export default function ContactPage() {
         breadcrumbs={[{ name: "联系方式", path: "/contact/" }]}
         kicker="Contact · 联系我们"
         title="联系方式"
-        description="反馈、纠错与举报可直接使用下方表单；资料提交与商务合作请使用邮箱。"
+        description="反馈、纠错、举报、资料提交与商务合作都用邮件联系；下方的反馈框可以帮你写好邮件。"
       />
       <div className="container-x grid gap-8 pb-8 lg:grid-cols-[1fr_1fr]">
         <div className="space-y-4">
@@ -55,10 +55,10 @@ export default function ContactPage() {
           <div className="card p-6 text-sm leading-6 text-muted">
             <h2 className="text-lg font-semibold text-text">处理流程</h2>
             <ol className="mt-2 space-y-1" style={{ listStyle: "decimal", paddingLeft: "1.25rem" }}>
-              <li>表单提交进入待审核队列（不自动公开）。</li>
+              <li>来信由编辑人工处理（不自动公开）。</li>
               <li>编辑核对来源；纠错采纳后更新数据并写入更新记录。</li>
-              {/* 只有品牌页展示审核通过的反馈（lib/feedback-display.ts，审计 SC-04）；本页的表单提交的反馈不展示 */}
-              <li>在品牌页提交的反馈，审核通过后在该品牌页的「读者反馈」区公开展示；在其他页面（包括本页）提交的反馈用于纠错和改进，不在页面上展示，采纳的纠错会写进更新记录。联系方式一律不公开。</li>
+              {/* 只有品牌页有「读者反馈」展示区（lib/feedback-display.ts，审计 SC-04）；公开展示需要来信人同意 */}
+              <li>来信默认不公开展示，采纳的纠错会写进更新记录；针对某个品牌的反馈，征得你同意后才会在该品牌页的「读者反馈」区展示。你的邮箱地址一律不公开。</li>
             </ol>
           </div>
         </div>

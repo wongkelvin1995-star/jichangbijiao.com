@@ -89,7 +89,7 @@ const PLAN_DATA_DETAIL = "按月付预算、套餐流量、每 GB 成本或购�
 
 /**
  * 首页智能筛选。品牌卡片要显示的字段由服务端传入（FilterBrandCard，审计 PF-01）；
- * 套餐资料只在读者表现出使用筛选器的意图、或选了套餐层面的条件时，才从 /api/filter-plans/ 载入（useFilterPlans）。
+ * 套餐资料只在读者表现出使用筛选器的意图、或选了套餐层面的条件时，才从 /api/filter-plans.json 载入（useFilterPlans）。
  * dataVersion 是服务端的数据版本号，写进请求地址，保证页面与 JSON 来自同一次构建。
  */
 export function FilterSystem({ brands, dataVersion }: { brands: FilterBrandCard[]; dataVersion: string }) {

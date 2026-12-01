@@ -20,8 +20,8 @@ import { buildBrandSummary, getBrandSummaries, type BrandSummary, type PlanView 
  *
  * 原来这几处都把全部品牌的完整 BrandSummary（含全部套餐）写进页面：首页约 690 KB、/compare/ 约 350 KB 的 RSC 数据。现在：
  *  - 首页筛选：每个品牌一张卡片要显示的字段（FilterBrandCard）；套餐只在套餐层面的条件生效时，
- *    才从构建时生成的 /api/filter-plans/ 载入（getFilterPlansPayload）。
- *  - /compare/ 与首页双品牌比较：一份品牌索引，加上默认组合两家的资料；其他品牌从 /api/compare/<slug>/ 按需载入。
+ *    才从构建时生成的 /api/filter-plans.json 载入（getFilterPlansPayload）。
+ *  - /compare/ 与首页双品牌比较：一份品牌索引，加上默认组合两家的资料；其他品牌从 /api/compare/<slug>/data.json 按需载入。
  *  - 首页价格表：服务端直接排好前 8 行，不再把 323 个套餐传给浏览器。
  * 每个字段都逐项照抄，数值不重新计算；与原来用完整数据算出的结果逐项相同，见 tests/home-compare-views.test.ts。
  */
@@ -78,7 +78,7 @@ export function toFilterPlan(p: PlanView): FilterPlan {
   };
 }
 
-/** /api/filter-plans/ 的内容：键为品牌 id，值为该品牌全部套餐（数据顺序不变）；没有套餐的品牌是空数组 */
+/** /api/filter-plans.json 的内容：键为品牌 id，值为该品牌全部套餐（数据顺序不变）；没有套餐的品牌是空数组 */
 export function getFilterPlansPayload(summaries: BrandSummary[] = getBrandSummaries()): { plans: Record<string, FilterPlan[]> } {
   return { plans: Object.fromEntries(summaries.map((b) => [b.id, b.plans.map(toFilterPlan)])) };
 }
@@ -184,7 +184,7 @@ export function toCompareBrand(b: BrandSummary): CompareBrand {
   };
 }
 
-/** /api/compare/<slug>/ 生成哪些地址：每个已发布品牌一个（与比较工具的品牌索引同一批） */
+/** /api/compare/<slug>/data.json 生成哪些地址：每个已发布品牌一个（与比较工具的品牌索引同一批） */
 export function getCompareBrandSlugs(): string[] {
   return getBrands().map((b) => b.slug);
 }

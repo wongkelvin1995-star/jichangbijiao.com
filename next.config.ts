@@ -1,5 +1,5 @@
 import type { NextConfig } from "next";
-import { PHASE_DEVELOPMENT_SERVER, PHASE_PRODUCTION_BUILD } from "next/constants";
+import { PHASE_PRODUCTION_BUILD } from "next/constants";
 
 import { buildLegacyRedirects, readLiveSlugs } from "./lib/legacy-redirects";
 
@@ -65,36 +65,39 @@ export const BRAND_ICON_CACHE_CONTROL = "public, max-age=604800, stale-while-rev
 
 export default function nextConfig(phase: string): NextConfig {
   if (phase === PHASE_PRODUCTION_BUILD) assertIndexNowKeyForBuild();
-  const isProductionSite = process.env.NEXT_PUBLIC_SITE_ENV === "production";
-  const dev = phase === PHASE_DEVELOPMENT_SERVER;
-
   return {
+    // 纯静态导出（2026-12-01，站长决定部署到 Cloudflare Pages）：构建产物是 out/ 目录里的静态文件，没有常驻的服务器程序。
+    // 旧路径的 301 与响应头不再由 Next 处理，改由 scripts/write-static-hosting-files.ts 在构建前写成
+    // public/_redirects 与 public/_headers（Cloudflare Pages 读取这两个文件），规则与原来相同。
+    output: "export",
     // 所有公开路径统一以 / 结尾，与 sitemap / canonical 保持一致
     trailingSlash: true,
     reactStrictMode: true,
     poweredByHeader: false,
-    images: {
-      formats: ["image/avif", "image/webp"],
-    },
-    // 读者反馈文件（含联系方式与 IP 哈希）不进任何路由的部署追踪（审计 SC-05）。
-    // 这一项只在 webpack 构建里生效（Next 16 的 Turbopack 构建不走这一步）；Turbopack 构建靠 lib/feedback-store.ts 路径上的 turbopackIgnore 注释。
-    outputFileTracingExcludes: { "/*": ["./data/submissions/**/*"] },
-    async redirects() {
-      // 旧路径与别名路径的 301：只写带斜杠的 source、终点必须是能打开的页面，规则与原因见 lib/legacy-redirects.ts（审计 TS-03）
-      return buildLegacyRedirects(readLiveSlugs());
-    },
-    async headers() {
-      const headers: { key: string; value: string }[] = [
-        ...SECURITY_HEADERS,
-        { key: "Content-Security-Policy-Report-Only", value: contentSecurityPolicy(dev) },
-      ];
-      if (!isProductionSite) {
-        headers.push({ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" });
-      }
-      return [
-        { source: "/:path*", headers },
-        { source: "/brand-icons/:path*", headers: [{ key: "Cache-Control", value: BRAND_ICON_CACHE_CONTROL }] },
-      ];
-    },
+    // 静态导出没有图片优化服务；品牌图标本来就是按尺寸预先生成的 WebP
+    images: { unoptimized: true },
   };
+}
+
+/** 旧路径与别名路径的 301（规则与原因见 lib/legacy-redirects.ts，审计 TS-03） */
+export function staticRedirects(): ReturnType<typeof buildLegacyRedirects> {
+  return buildLegacyRedirects(readLiveSlugs());
+}
+
+/**
+ * 静态托管的响应头规则，与原来 headers() 的内容相同：全站安全头与 CSP（仅报告），非生产环境加 noindex，品牌图标带缓存。
+ * @param isProductionSite NEXT_PUBLIC_SITE_ENV 是否为 production
+ */
+export function staticHeaderRules(isProductionSite: boolean): { source: string; headers: { key: string; value: string }[] }[] {
+  const headers: { key: string; value: string }[] = [
+    ...SECURITY_HEADERS,
+    { key: "Content-Security-Policy-Report-Only", value: contentSecurityPolicy(false) },
+  ];
+  if (!isProductionSite) headers.push({ key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" });
+  return [
+    { source: "/*", headers },
+    { source: "/brand-icons/*", headers: [{ key: "Cache-Control", value: BRAND_ICON_CACHE_CONTROL }] },
+    // 构建时生成的 JSON 数据不该被收录（原来由路由自己带这个头）
+    { source: "/api/*", headers: [{ key: "X-Robots-Tag", value: "noindex" }] },
+  ];
 }

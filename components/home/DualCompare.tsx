@@ -73,7 +73,7 @@ function BrandRecordLine({ x, kind }: { x: DualCompareView; kind: "latency" | "c
 
 /**
  * 首页双品牌比较（审计 PF-01）：页面只带品牌索引（index）和默认组合两家的表格内容（initial，服务端用
- * lib/home-compare-views.ts 的 getDualCompareProps 生成）；换到别的品牌时从 /api/compare/<slug>/ 载入，
+ * lib/home-compare-views.ts 的 getDualCompareProps 生成）；换到别的品牌时从 /api/compare/<slug>/data.json 载入，
  * 载入中或失败时显示 DataLoadState，不用旧值或估计值顶替。
  * initial 必须包含默认组合两家；传了 initialA / initialB 时，也要包含这两家。
  * dataVersion 是服务端的数据版本号，写进请求地址，保证页面与 JSON 来自同一次构建。

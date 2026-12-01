@@ -8,6 +8,9 @@ import { fieldTestSlug } from "@/lib/field-tests";
 import { getArticlePageLastModified, getArticlesIndexLastModified, getRecordPageDates, getStaticPageLastModified } from "@/lib/page-dates";
 import { absoluteUrl } from "@/lib/site";
 
+// 静态导出要求这类生成文件声明为构建时生成
+export const dynamic = "force-static";
+
 /**
  * Sitemap 规则：
  *  - 只包含已发布、可索引的正式页面；草稿、演示数据、筛选参数与即时生成的比较组合不进入。

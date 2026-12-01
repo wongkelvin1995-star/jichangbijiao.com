@@ -92,18 +92,28 @@ describe("/privacy/ 的文字与实现一致", () => {
     for (const e of LOCAL_STORAGE_ENTRIES) assert.ok(html.includes(`<code>${e.key}</code>`), `隐私政策没有列出 ${e.key}`);
   });
 
-  it("IP 哈希写的是 HMAC-SHA256，不再说「不可逆」（公开的默认盐可以枚举还原，审计 SC-03）", () => {
-    assert.ok(html.includes("HMAC-SHA256"));
+  it("纯静态站点：反馈用邮件发送，不再声称保存 IP 哈希或 User-Agent（2026-12-01 起没有接收表单的服务器）", () => {
+    assert.ok(html.includes("反馈、纠错与举报用邮件发送"));
+    assert.ok(html.includes("不向本站提交任何内容"));
+    assert.ok(!html.includes("HMAC"), "隐私政策还在说保存 IP 哈希");
+    assert.ok(!html.includes("IP 哈希"), "隐私政策还在说保存 IP 哈希");
     assert.ok(!html.includes("不可逆"));
   });
 
-  it("保存期限按提交日期计算，与 scripts/moderate.ts 的 purge 一致", () => {
-    assert.ok(html.includes("自提交之日起最多保存 180 天"));
+  it("反馈框只生成邮件草稿：组件里没有向本站发请求的代码", () => {
+    const form = SOURCES.find((f) => f.rel === "components/feedback/FeedbackForm.tsx");
+    assert.ok(form, "没有找到 components/feedback/FeedbackForm.tsx");
+    assert.ok(!/\bfetch\(/.test(form.text), "反馈框还在向服务器提交");
+    assert.ok(form.text.includes("mailto:"));
   });
 
-  it("展示规则：只有品牌页提交的反馈会公开展示", () => {
-    assert.ok(html.includes("在品牌页提交的反馈"));
-    assert.ok(html.includes("不在页面上展示"));
+  it("保存期限：来信处理完毕后最多保留 180 天", () => {
+    assert.ok(html.includes("处理完毕后最多保留 180 天"));
+  });
+
+  it("展示规则：来信默认不公开，征得同意后才在品牌页展示", () => {
+    assert.ok(html.includes("来信默认不公开展示"));
+    assert.ok(html.includes("征得你同意"));
   });
 });
 
@@ -134,11 +144,11 @@ describe("读者反馈在哪里公开展示", () => {
     }
   });
 
-  it("/contact/ 的处理流程：不再说所有反馈都公开展示，写明只有品牌页提交的反馈会展示", () => {
+  it("/contact/ 的处理流程：不再说所有反馈都公开展示，写明来信默认不公开、同意后才在品牌页展示", () => {
     const html = renderToStaticMarkup(createElement(ContactPage));
     assert.ok(!html.includes("审核通过的反馈以“读者反馈 · 已审核”公开展示"), "联系页还在说所有反馈都公开展示");
-    assert.ok(html.includes("在品牌页提交的反馈"), "联系页缺少只有品牌页展示反馈的说明");
-    assert.ok(html.includes("不在页面上展示"));
+    assert.ok(html.includes("来信默认不公开展示"), "联系页缺少来信默认不公开的说明");
+    assert.ok(html.includes("征得你同意"));
   });
 
   it("提交成功的提示：品牌页说会在本品牌页展示，其他页面说不在页面上展示，都带编号", () => {

@@ -41,3 +41,7 @@ WEBSITE_FULL_AUDIT.md
 # 品牌方与站长交来的原始截图（可能带出口 IP 等信息），只留在本地；结果已录入 data/
 scripts/imports/raw/_pasted-*/
 scripts/imports/raw/lingdongyun/
+
+# 静态托管的跳转与响应头文件由构建前脚本生成
+public/_redirects
+public/_headers

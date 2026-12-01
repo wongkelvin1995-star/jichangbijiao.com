@@ -15,7 +15,7 @@ export interface OgImage {
   type?: string;
 }
 
-export const DEFAULT_OG_IMAGE: OgImage = { url: `${SITE_URL}/opengraph-image/`, width: 1200, height: 630, alt: OG_IMAGE_ALT, type: "image/png" };
+export const DEFAULT_OG_IMAGE: OgImage = { url: `${SITE_URL}/og.png`, width: 1200, height: 630, alt: OG_IMAGE_ALT, type: "image/png" };
 
 /** Atom 订阅源（app/feed.xml/route.ts，审计 BG-10） */
 export const FEED_PATH = "/feed.xml";

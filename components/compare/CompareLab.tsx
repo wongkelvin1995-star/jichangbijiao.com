@@ -32,7 +32,7 @@ export type { ComparisonLink };
  *  - 在选择框里换成清单外的品牌、或整组换入最近比较记录：被换下的品牌留作候选，
  *    清单超过 COMPARE_MAX 个放不下时才移出，并在状态区写明移出了谁——不会悄悄丢掉。
  * 服务端渲染的是默认组合，没有 JavaScript 也能看到完整的比较内容。
- * 页面只带品牌索引和默认组合两家的资料（审计 PF-01）；其他品牌的资料从 /api/compare/<slug>/ 按需载入。
+ * 页面只带品牌索引和默认组合两家的资料（审计 PF-01）；其他品牌的资料从 /api/compare/<slug>/data.json 按需载入。
  */
 const HASH_EVENT = "compare-hash-change";
 

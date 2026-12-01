@@ -3,8 +3,8 @@
   "configurations": [
     {
       "name": "prod",
-      "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "start", "--", "-p", "3001"],
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["scripts/serve-out.mjs", "3001"],
       "port": 3001
     },
     {

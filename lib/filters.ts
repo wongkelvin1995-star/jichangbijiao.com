@@ -11,7 +11,7 @@ import type { BrandSummary, PlanView } from "./view-models";
  */
 
 /**
- * 筛选与排序实际读到的套餐字段（审计 PF-01）：首页按需从 /api/filter-plans/ 载入的就是这 11 个字段。
+ * 筛选与排序实际读到的套餐字段（审计 PF-01）：首页按需从 /api/filter-plans.json 载入的就是这 11 个字段。
  * PlanView 是它的超集，单元测试与其他调用方传 PlanView 也照常可用。
  */
 export type FilterPlan = Pick<

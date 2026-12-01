@@ -2,6 +2,9 @@ import { ImageResponse } from "next/og";
 
 import { OG_IMAGE_ALT } from "@/lib/seo";
 
+// 静态导出要求这类生成文件声明为构建时生成
+export const dynamic = "force-static";
+
 // 与页面 metadata 里 og:image:alt、twitter:image:alt 同一段中文说明（审计 TS-09）
 export const alt = OG_IMAGE_ALT;
 export const size = { width: 1200, height: 630 };
@@ -10,7 +13,7 @@ export const contentType = "image/png";
 /**
  * 默认 Open Graph 图片（构建时生成）。
  * 默认字体不含中文字形，因此仅使用英文与数字，避免渲染为方块；如需中文请替换为设计稿 PNG。
- * 各页面通过 lib/seo.ts 的 DEFAULT_OG_IMAGE 引用它的最终地址 /opengraph-image/（带宽高、类型与 alt）。
+ * 各页面通过 lib/seo.ts 的 DEFAULT_OG_IMAGE 引用它的最终地址 /og.png（带宽高、类型与 alt）。
  */
 export default function OpenGraphImage() {
   return new ImageResponse(

@@ -5,9 +5,8 @@
   "description": "机场比较 Airport Compare Lab — 简体中文机场/VPN 套餐、价格、节点测速比较平台",
   "scripts": {
     "dev": "next dev",
-    "prebuild": "npm run validate && node scripts/write-indexnow-key.mjs",
+    "prebuild": "npm run validate && node scripts/write-indexnow-key.mjs && tsx scripts/write-static-hosting-files.ts",
     "build": "next build",
-    "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "validate": "tsx scripts/validate-content.ts",
@@ -16,7 +15,9 @@
     "indexnow": "tsx scripts/indexnow.ts",
     "moderate": "tsx scripts/moderate.ts",
     "audit:missing": "tsx scripts/audit-missing.ts",
-    "changelog": "tsx scripts/changelog.ts"
+    "changelog": "tsx scripts/changelog.ts",
+    "preview": "node scripts/serve-out.mjs",
+    "postbuild": "node scripts/postbuild-static.mjs"
   },
   "dependencies": {
     "@next/env": "16.4.6",

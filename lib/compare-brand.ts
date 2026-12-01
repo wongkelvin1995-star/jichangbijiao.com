@@ -3,8 +3,8 @@
  *
  * /compare/ 与首页「双品牌比较」原来把全部品牌的完整 BrandSummary 写进页面（约 290 KB）。现在：
  *  - 页面只带一份品牌索引（选择器用）和默认组合两家的资料，服务端照常渲染默认组合的完整比较；
- *  - 换成别的品牌时，按需请求构建时生成的静态 JSON /api/compare/<slug>/（由 lib/home-compare-views.ts 生成，
- *    app/api/compare/[slug]/route.ts 输出），请求地址带数据版本号 ?v=，页面与 JSON 不会混用两次构建的数据。
+ *  - 换成别的品牌时，按需请求构建时生成的静态 JSON /api/compare/<slug>/data.json（由 lib/home-compare-views.ts 生成，
+ *    app/api/compare/[slug]/data.json/route.ts 输出），请求地址带数据版本号 ?v=，页面与 JSON 不会混用两次构建的数据。
  * 这里的类型都是 BrandSummary / PlanView 的子集，只保留比较工具真正读到的字段；
  * lib/compare-insights.ts 与 components/compare/* 按这些类型取数，传入完整的 BrandSummary 也照常可用。
  * 纯模块：客户端组件与测试都可以直接使用（view-models 只引入类型，编译后不会加载）。
@@ -234,7 +234,7 @@ export function toDualCompareView(x: CompareBrand): DualCompareView {
  * ?v= 是服务端传来的数据版本号，只用来区分两次构建的数据，路由本身不读它。
  */
 export function compareBrandUrl(slug: string, version: string): string {
-  return `/api/compare/${encodeURIComponent(slug)}/?v=${encodeURIComponent(version)}`;
+  return `/api/compare/${encodeURIComponent(slug)}/data.json?v=${encodeURIComponent(version)}`;
 }
 
 /** 校验返回的 JSON：slug 要对得上，主要字段的类型要对，否则按载入失败处理 */

@@ -65,10 +65,10 @@ describe("buildMetadata", () => {
   it("默认分享图：最终地址带斜杠，1200×630、PNG，alt 与 Twitter 的 alt 都是中文说明（审计 TS-09）", () => {
     const m = buildMetadata({ title: "t", description: "d", path: "/x/" });
     const og = m.openGraph as { images: Record<string, unknown>[] };
-    assert.deepEqual(og.images, [{ url: `${SITE_URL}/opengraph-image/`, width: 1200, height: 630, alt: OG_IMAGE_ALT, type: "image/png" }]);
+    assert.deepEqual(og.images, [{ url: `${SITE_URL}/og.png`, width: 1200, height: 630, alt: OG_IMAGE_ALT, type: "image/png" }]);
     const tw = m.twitter as { images: Record<string, unknown>[] };
-    assert.deepEqual(tw.images, [{ url: `${SITE_URL}/opengraph-image/`, alt: OG_IMAGE_ALT }]);
-    assert.equal(DEFAULT_OG_IMAGE.url, `${SITE_URL}/opengraph-image/`);
+    assert.deepEqual(tw.images, [{ url: `${SITE_URL}/og.png`, alt: OG_IMAGE_ALT }]);
+    assert.equal(DEFAULT_OG_IMAGE.url, `${SITE_URL}/og.png`);
     assert.match(OG_IMAGE_ALT, /[一-鿿]/);
   });
 

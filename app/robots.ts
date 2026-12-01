@@ -2,6 +2,9 @@ import type { MetadataRoute } from "next";
 
 import { IS_PRODUCTION_SITE, SITE_URL } from "@/lib/site";
 
+// 静态导出要求这类生成文件声明为构建时生成
+export const dynamic = "force-static";
+
 export default function robots(): MetadataRoute.Robots {
   // 开发/预览环境：禁止一切抓取，避免被收录
   if (!IS_PRODUCTION_SITE) {

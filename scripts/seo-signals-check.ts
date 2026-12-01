@@ -7,7 +7,7 @@
  *  - JSON-LD 的 dateModified（有 Article 看 Article，没有就看 WebPage；页面上其他节点的 dateModified 也要一致）等于 lastmod，缺少算未通过；
  *  - 整页 JSON-LD 最多一个 datePublished（品牌页正好一个），每个 datePublished 不早于最早一条更新记录（首版上线日）；
  *  - article:modified_time 有的话等于 lastmod；
- *  - og:image 指向 /opengraph-image/，带 og:image:width、og:image:height、og:image:alt 与 twitter:image:alt；
+ *  - og:image 指向 /og.png，带 og:image:width、og:image:height、og:image:alt 与 twitter:image:alt；
  *  - <head> 里有指向 /feed.xml 的 application/atom+xml 链接；
  *  - 指南与对比文章页有 <time dateTime="首发日期"> 与 <time dateTime="lastmod">，并链接到 /about/；
  *  - 记录页有 <time dateTime="WebPage 的 datePublished">（本站收录日期）。
@@ -208,7 +208,7 @@ async function checkPage(p: string, lastmod: string) {
   if (ogModified !== undefined) record(p, "article:modified_time 等于 lastmod", ogModified.slice(0, 10) === lastmod, `${ogModified}，lastmod ${lastmod}`);
   const ogImage = meta.get("og:image") ?? "";
   const missingOg = ["og:image:width", "og:image:height", "og:image:alt", "twitter:image:alt"].filter((k) => !meta.get(k));
-  record(p, "og:image 指向 /opengraph-image/ 并带宽高与 alt", ogImage.endsWith("/opengraph-image/") && missingOg.length === 0, `${ogImage || "缺失"}${missingOg.length ? `；缺少 ${missingOg.join("、")}` : ""}`);
+  record(p, "og:image 指向 /og.png 并带宽高与 alt", ogImage.endsWith("/og.png") && missingOg.length === 0, `${ogImage || "缺失"}${missingOg.length ? `；缺少 ${missingOg.join("、")}` : ""}`);
 
   // 5. 订阅源链接
   record(p, "<head> 有 Atom 订阅源链接", hasFeedLink(html), hasFeedLink(html) ? "" : "没有 type=application/atom+xml 指向 /feed.xml 的 link");
@@ -252,7 +252,7 @@ async function main() {
 
   // ---------- 图标、分享图与订阅源 ----------
   const assets: { path: string; type: RegExp }[] = [
-    { path: "/opengraph-image/", type: /^image\/png/ },
+    { path: "/og.png", type: /^image\/png/ },
     { path: "/favicon.ico", type: /icon/ },
     { path: "/apple-icon.png", type: /^image\/png/ },
     { path: "/logo.png", type: /^image\/png/ },

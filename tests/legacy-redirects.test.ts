@@ -127,13 +127,8 @@ describe("next.config.ts", () => {
     assert.equal((await redirects()).length, rules.length);
   });
 
-  it("redirects() 返回的就是 buildLegacyRedirects(readLiveSlugs())（用运行阶段的配置，构建阶段在没有 IndexNow 密钥时会中止）", async () => {
-    const mod = (await import("../next.config")) as { default: unknown };
-    const exported = mod.default as
-      | { redirects?: () => Promise<LegacyRedirect[]> }
-      | ((phase: string, ctx: { defaultConfig: object }) => Promise<{ redirects?: () => Promise<LegacyRedirect[]> }> | { redirects?: () => Promise<LegacyRedirect[]> });
-    const config = typeof exported === "function" ? await exported(PHASE_PRODUCTION_SERVER, { defaultConfig: {} }) : exported;
-    assert.ok(config.redirects, "next.config.ts 没有 redirects()");
-    assert.deepEqual(await config.redirects(), buildLegacyRedirects(readLiveSlugs()));
+  it("静态导出后写进 public/_redirects 的规则就是 buildLegacyRedirects(readLiveSlugs())", async () => {
+    const mod = (await import("../next.config")) as { staticRedirects: () => LegacyRedirect[] };
+    assert.deepEqual(mod.staticRedirects(), buildLegacyRedirects(readLiveSlugs()));
   });
 });

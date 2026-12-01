@@ -63,7 +63,7 @@ function ArrowIcon() {
 }
 
 export default function ComparePage() {
-  // 比较工具只带品牌索引和默认组合两家的资料（审计 PF-01），其他品牌按需从 /api/compare/<slug>/ 载入
+  // 比较工具只带品牌索引和默认组合两家的资料（审计 PF-01），其他品牌按需从 /api/compare/<slug>/data.json 载入
   const { index, initialBrands } = getCompareLabProps();
   const stats = getSiteStats();
   const entries = getAllComparisonEntries();
