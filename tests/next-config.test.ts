@@ -8,10 +8,20 @@
  * 运行：npx tsx --test tests/next-config.test.ts
  */
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import { describe, it } from "node:test";
 import { PHASE_PRODUCTION_BUILD, PHASE_PRODUCTION_SERVER } from "next/constants";
 
-import nextConfig, { assertIndexNowKeyForBuild, BRAND_ICON_CACHE_CONTROL, contentSecurityPolicy, staticHeaderRules } from "../next.config";
+import nextConfig, {
+  assertIndexNowKeyForBuild,
+  BRAND_ICON_CACHE_CONTROL,
+  contentSecurityPolicy,
+  resolveSiteEnv,
+  staticHeaderRules,
+  writeStaticHostingFiles,
+} from "../next.config";
 
 const FAKE_KEY = "fixture-key-0001abcd";
 
@@ -70,6 +80,39 @@ describe("缓存与部署追踪（审计 PF-06、SC-05）", () => {
   });
 });
 
+describe("站点环境：Cloudflare 没设 NEXT_PUBLIC_SITE_ENV 时不能整站 noindex（2026-12-05 P0 抓取故障）", () => {
+  const env = (vars: Record<string, string>) => vars as unknown as NodeJS.ProcessEnv;
+
+  it("显式写的值优先，不算推断", () => {
+    assert.deepEqual(resolveSiteEnv(env({ NEXT_PUBLIC_SITE_ENV: "staging", CF_PAGES: "1", CF_PAGES_BRANCH: "main" })), { value: "staging", inferred: false });
+  });
+
+  it("Cloudflare Pages 的生产分支 main 推断为 production，其他分支为 preview", () => {
+    assert.deepEqual(resolveSiteEnv(env({ CF_PAGES: "1", CF_PAGES_BRANCH: "main" })), { value: "production", inferred: true });
+    assert.deepEqual(resolveSiteEnv(env({ CF_PAGES: "1", CF_PAGES_BRANCH: "feature-x" })), { value: "preview", inferred: true });
+  });
+
+  it("本机没写变量：不推断（按 development 处理）", () => {
+    assert.deepEqual(resolveSiteEnv(env({})), { value: undefined, inferred: false });
+  });
+
+  it("生产环境的 _headers 不带全站 noindex，预览域名 *.pages.dev 带", () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "static-hosting-"));
+    try {
+      writeStaticHostingFiles(dir, true, env({}));
+      const headers = fs.readFileSync(path.join(dir, "_headers"), "utf8");
+      const site = headers.split("\n\n").find((b) => b.startsWith("/*\n")) ?? "";
+      assert.ok(site.includes("X-Content-Type-Options: nosniff"));
+      assert.ok(!site.includes("X-Robots-Tag"), site);
+      assert.ok(headers.includes("https://:project.pages.dev/*\n  X-Robots-Tag: noindex"));
+      assert.ok(fs.readFileSync(path.join(dir, "_redirects"), "utf8").includes("/airports/ /brands/ 301"));
+      assert.ok(!fs.readdirSync(dir).some((f) => f.endsWith(".txt")), "没有密钥时不该写密钥文件");
+    } finally {
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  });
+});
+
 describe("生产构建缺少 IndexNow 密钥时中止（站长 2026-11-26 决定 8）", () => {
   /** 现编的环境变量（只有用例关心的几项；Next 的类型要求 NODE_ENV，这里用不到） */
   const env = (vars: Record<string, string>) => vars as unknown as NodeJS.ProcessEnv;
@@ -95,15 +138,13 @@ describe("生产构建缺少 IndexNow 密钥时中止（站长 2026-11-26 决定
     assert.doesNotThrow(() => assertIndexNowKeyForBuild(env({})));
   });
 
-  it("nextConfig(PHASE_PRODUCTION_BUILD)：生产环境没有密钥时抛错；运行阶段不检查", () => {
+  it("nextConfig(PHASE_PRODUCTION_BUILD)：显式写了生产环境却没有密钥时抛错（在写任何文件之前）；运行阶段不检查", () => {
     const saved = { env: process.env.NEXT_PUBLIC_SITE_ENV, key: process.env.INDEXNOW_KEY };
     try {
       process.env.NEXT_PUBLIC_SITE_ENV = "production";
       delete process.env.INDEXNOW_KEY;
       assert.throws(() => nextConfig(PHASE_PRODUCTION_BUILD), /构建中止/);
       assert.doesNotThrow(() => nextConfig(PHASE_PRODUCTION_SERVER));
-      process.env.INDEXNOW_KEY = FAKE_KEY;
-      assert.doesNotThrow(() => nextConfig(PHASE_PRODUCTION_BUILD));
     } finally {
       if (saved.env === undefined) delete process.env.NEXT_PUBLIC_SITE_ENV;
       else process.env.NEXT_PUBLIC_SITE_ENV = saved.env;

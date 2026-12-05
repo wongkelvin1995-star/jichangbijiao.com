@@ -1,21 +1,18 @@
 import { ImageResponse } from "next/og";
 
-import { OG_IMAGE_ALT } from "@/lib/seo";
-
-// 静态导出要求这类生成文件声明为构建时生成
+// 构建时生成，导出为 out/og.png
 export const dynamic = "force-static";
 
-// 与页面 metadata 里 og:image:alt、twitter:image:alt 同一段中文说明（审计 TS-09）
-export const alt = OG_IMAGE_ALT;
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+const size = { width: 1200, height: 630 };
 
 /**
- * 默认 Open Graph 图片（构建时生成）。
+ * 默认 Open Graph 图片（构建时生成，地址 /og.png）。
+ * 2026-12-05 起是路由文件而不是 opengraph-image 文件约定：后者导出的文件没有扩展名，静态托管不会当成图片发出去，
+ * 原来靠 npm 的 postbuild 复制成 og.png，但托管平台直接运行 next build 时 postbuild 不运行，线上 /og.png 是 404。
  * 默认字体不含中文字形，因此仅使用英文与数字，避免渲染为方块；如需中文请替换为设计稿 PNG。
- * 各页面通过 lib/seo.ts 的 DEFAULT_OG_IMAGE 引用它的最终地址 /og.png（带宽高、类型与 alt）。
+ * 各页面通过 lib/seo.ts 的 DEFAULT_OG_IMAGE 引用它（带宽高、类型与 alt：OG_IMAGE_ALT）。
  */
-export default function OpenGraphImage() {
+export function GET() {
   return new ImageResponse(
     (
       <div

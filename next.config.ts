@@ -1,3 +1,6 @@
+import fs from "node:fs";
+import path from "node:path";
+
 import type { NextConfig } from "next";
 import { PHASE_PRODUCTION_BUILD } from "next/constants";
 
@@ -63,13 +66,67 @@ export function contentSecurityPolicy(dev: boolean): string {
 /** 品牌图标的缓存（审计 PF-06）：文件名不带版本号，缓存 7 天；过期后 1 天内先用旧图、后台再取新图 */
 export const BRAND_ICON_CACHE_CONTROL = "public, max-age=604800, stale-while-revalidate=86400";
 
+/**
+ * 站点环境（决定能不能被收录）：
+ *  - 写了 NEXT_PUBLIC_SITE_ENV 就用它；
+ *  - 没写、但在 Cloudflare Pages 上构建（CF_PAGES=1）：生产分支 main 记为 production，其他分支记为 preview；
+ *  - 都没有：undefined（lib/site.ts 按 development 处理，全站 noindex）。
+ * 2026-12-05 起：线上曾经因为 Cloudflare 没设这个变量，整站输出了 Disallow: / 与 noindex（P0 抓取故障）。
+ * inferred 为 true 表示这个值是推出来的，不是显式写的。
+ */
+export function resolveSiteEnv(env: NodeJS.ProcessEnv = process.env): { value: string | undefined; inferred: boolean } {
+  // Next 会多次加载配置：第一次推断出的值写回了环境变量，并用 SITE_ENV_INFERRED 标记，后面几次照样算作推断
+  if (env.NEXT_PUBLIC_SITE_ENV) return { value: env.NEXT_PUBLIC_SITE_ENV, inferred: env.SITE_ENV_INFERRED === "1" };
+  if (env.CF_PAGES === "1") return { value: env.CF_PAGES_BRANCH === "main" ? "production" : "preview", inferred: true };
+  return { value: undefined, inferred: false };
+}
+
+/**
+ * 写出静态托管用的 public/_redirects 与 public/_headers（Cloudflare Pages 读取），以及 IndexNow 密钥文件。
+ * 在 next build 的配置阶段做，而不是靠 npm 的 prebuild：托管平台的构建命令如果是 npx next build，prebuild 不会运行
+ * （2026-12-05 线上就是这样，_redirects、_headers、密钥文件都没有生成）。Next 在导出的最后把 public/ 复制进 out/。
+ * 日志不输出密钥本身。
+ */
+export function writeStaticHostingFiles(publicDir: string, isProductionSite: boolean, env: NodeJS.ProcessEnv = process.env): void {
+  fs.mkdirSync(publicDir, { recursive: true });
+  const redirects = staticRedirects();
+  const redirectLines = redirects.map((r) => `${r.source} ${r.destination} ${"statusCode" in r && r.statusCode ? r.statusCode : 301}`);
+  fs.writeFileSync(path.join(publicDir, "_redirects"), `${redirectLines.join("\n")}\n`, "utf8");
+
+  const headerBlocks = staticHeaderRules(isProductionSite).map((rule) => [rule.source, ...rule.headers.map((h) => `  ${h.key}: ${h.value}`)].join("\n"));
+  // *.pages.dev 的预览域名一律 noindex，正式域名不受影响
+  headerBlocks.push(["https://:project.pages.dev/*", "  X-Robots-Tag: noindex"].join("\n"));
+  fs.writeFileSync(path.join(publicDir, "_headers"), `${headerBlocks.join("\n\n")}\n`, "utf8");
+
+  const key = env.INDEXNOW_KEY ?? "";
+  const keyNote = INDEXNOW_KEY_PATTERN.test(key) ? "已写出 IndexNow 密钥文件" : "没有 INDEXNOW_KEY，未写密钥文件";
+  if (INDEXNOW_KEY_PATTERN.test(key)) fs.writeFileSync(path.join(publicDir, `${key}.txt`), key, "utf8");
+  console.log(`[static] ${isProductionSite ? "生产环境（允许收录）" : "非生产环境（全站 noindex）"}：_redirects ${redirects.length} 条，_headers ${headerBlocks.length} 组；${keyNote}`);
+}
+
 export default function nextConfig(phase: string): NextConfig {
-  if (phase === PHASE_PRODUCTION_BUILD) assertIndexNowKeyForBuild();
+  const siteEnv = resolveSiteEnv();
+  // 推出来的值写回环境变量：lib/site.ts 与构建期间的其他代码读到的都是同一个值
+  if (siteEnv.value) process.env.NEXT_PUBLIC_SITE_ENV = siteEnv.value;
+  if (siteEnv.inferred) process.env.SITE_ENV_INFERRED = "1";
+  if (phase === PHASE_PRODUCTION_BUILD) {
+    if (siteEnv.inferred) {
+      // 在 Cloudflare 上推断为生产环境时，缺少密钥只警告不中止：中止会让线上停留在上一次（可能有问题的）部署
+      if (siteEnv.value === "production" && !INDEXNOW_KEY_PATTERN.test(process.env.INDEXNOW_KEY ?? "")) {
+        console.warn("[indexnow] 警告：Cloudflare 构建环境没有 INDEXNOW_KEY，本次不生成密钥文件，IndexNow 提交会校验失败。请在 Cloudflare Pages 的环境变量里补上。");
+      }
+    } else {
+      assertIndexNowKeyForBuild();
+    }
+    writeStaticHostingFiles(path.join(process.cwd(), "public"), siteEnv.value === "production");
+  }
   return {
     // 纯静态导出（2026-12-01，站长决定部署到 Cloudflare Pages）：构建产物是 out/ 目录里的静态文件，没有常驻的服务器程序。
-    // 旧路径的 301 与响应头不再由 Next 处理，改由 scripts/write-static-hosting-files.ts 在构建前写成
+    // 旧路径的 301 与响应头不再由 Next 处理，改由上面的 writeStaticHostingFiles 在构建时写成
     // public/_redirects 与 public/_headers（Cloudflare Pages 读取这两个文件），规则与原来相同。
     output: "export",
+    // 把站点环境编进代码：构建用的子进程与客户端代码读到的都是这个值
+    env: siteEnv.value ? { NEXT_PUBLIC_SITE_ENV: siteEnv.value } : {},
     // 所有公开路径统一以 / 结尾，与 sitemap / canonical 保持一致
     trailingSlash: true,
     reactStrictMode: true,

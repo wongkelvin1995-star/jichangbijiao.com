@@ -26,8 +26,10 @@ Cloudflare Pages 的构建设置：
 构建时自动做的事（`package.json` 的 prebuild / postbuild）：
 
 - 校验内容，写出 IndexNow 密钥文件；
-- `scripts/write-static-hosting-files.ts` 写出 `public/_redirects`（旧地址的 301）与 `public/_headers`（安全头、CSP 仅报告、品牌图标缓存；`*.pages.dev` 预览域名一律 noindex）；
-- `scripts/postbuild-static.mjs` 把分享图复制为 `out/og.png`。
+- `next.config.ts` 在构建的配置阶段写出 `public/_redirects`（旧地址的 301）、`public/_headers`（安全头、CSP 仅报告、品牌图标缓存；`*.pages.dev` 预览域名一律 noindex）与 IndexNow 密钥文件。不依赖 npm 的 prebuild，所以构建命令写 `npx next build`（Cloudflare 预设）也一样；
+- 分享图由 `app/og.png/route.tsx` 直接导出为 `out/og.png`。
+
+站点环境（2026-12-05 起，P0 抓取故障之后）：没有设 `NEXT_PUBLIC_SITE_ENV` 时，在 Cloudflare Pages 上按分支判断——生产分支 `main` 视为 `production`（允许收录），其他分支视为 `preview`（全站 noindex、robots 禁止抓取）。显式设置的值优先。在 Cloudflare 上推断为生产环境却缺少 `INDEXNOW_KEY` 时只警告、不中止构建（中止会让线上停在上一次的部署），但密钥文件不会生成，IndexNow 提交会校验失败，仍然要在 Cloudflare 补上这个变量。
 
 与改造前的差别：
 
