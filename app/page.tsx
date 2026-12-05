@@ -27,7 +27,7 @@ import { FaqList } from "@/components/ui/FaqList";
 import { getFeaturedGuides, getGuidesByCategory, getPublishedGuides } from "@/lib/articles";
 import { getPublishedComparisonEntries } from "@/lib/comparisons";
 import { getComparisons, getSiteStats } from "@/lib/data";
-import { HOME_FAQ } from "@/lib/faq";
+import { homeFaqGroups } from "@/lib/faq";
 import { buildBrandBoard, summarizeBoard } from "@/lib/home-brand-board";
 import { getDualCompareProps, getFilterBrandCards, selectHomePricePreview } from "@/lib/home-compare-views";
 import { BRAND_HIGHLIGHTS, GUIDE_BLOCKS, GUIDE_LEAD, USER_TIERS } from "@/lib/home-guide-content";
@@ -92,13 +92,29 @@ export default function HomePage() {
     totalBrands: realBrands.length,
   };
 
+  // 首页 FAQ 里的数字：全部由数据现算
+  const periodicPlans = verifiedPlans.filter((p) => p.tier === "period");
+  const packLimits = verifiedPlans
+    .filter((p) => p.billingCycle === "one_time" && typeof p.deviceLimit === "number")
+    .map((p) => p.deviceLimit as number);
+  const faqGroups = homeFaqGroups({
+    brandCount: realBrands.length,
+    planCount: verifiedPlans.length,
+    periodicPlanCount: periodicPlans.length,
+    periodicUnlimitedCount: periodicPlans.filter((p) => p.deviceLimit === "unlimited").length,
+    limitedPackRange: packLimits.length ? { min: Math.min(...packLimits), max: Math.max(...packLimits) } : null,
+    guideCount: publishedGuides.length,
+    comparisonCount: comparisonEntries.length,
+  });
+  const faqItems = faqGroups.flatMap((g) => g.items);
+
   return (
     <>
       <JsonLd
         data={[
           // dateModified 与 sitemap lastmod 用同一个函数（审计 TS-05、TS-10）；dataVersion 仍按资料更新日期
           webPageJsonLd({ title: HOME.title, description: HOME.description, path: "/", modifiedTime: getStaticPageLastModified("/") }),
-          faqJsonLd(HOME_FAQ),
+          faqJsonLd(faqItems),
         ]}
       />
 
@@ -340,10 +356,25 @@ export default function HomePage() {
       </Section>
 
       {/* 11 FAQ 与读者反馈 */}
-      <Section id="faq" kicker="11 · FAQ 与读者反馈" title="常见问题" description="关于数据来源、价格口径、评分与纠错反馈的常见疑问。">
-        <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr]">
-          <FaqList items={HOME_FAQ} openFirst />
-          <FeedbackForm targetType="site" targetId="home" targetLabel="首页" compact />
+      <Section
+        id="faq"
+        kicker="11 · FAQ 与读者反馈"
+        title="常见问题"
+        description={`关于机场推荐、价格、流量、线路、客户端、测速与纠错的 ${faqItems.length} 个常见问题，全部展开。`}
+      >
+        <div className="grid gap-10">
+          {faqGroups.map((group) => (
+            <div key={group.title}>
+              <h3 className="mb-4 text-lg font-semibold text-text">
+                {group.title}
+                <span className="tnum ml-2 text-sm font-normal text-muted">{group.items.length} 个问题</span>
+              </h3>
+              <FaqList items={group.items} openAll className="grid items-start gap-3 lg:grid-cols-2" />
+            </div>
+          ))}
+          <div className="max-w-2xl">
+            <FeedbackForm targetType="site" targetId="home" targetLabel="首页" compact />
+          </div>
         </div>
       </Section>
     </>

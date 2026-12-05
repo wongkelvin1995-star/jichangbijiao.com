@@ -62,7 +62,10 @@ const { getBrandById, getBrandBySlug, getChangeLog, getFieldTestsByBrand, getRea
 const { fieldTestName, fieldTestPageTitle, fieldTestSlug } = localRequire("../lib/field-tests") as typeof FieldTestsModule;
 const { createPageLabeler } = localRequire("../lib/page-labels") as typeof PageLabelsModule;
 const { brandStaticParams, comparisonStaticParams, guideStaticParams, recordStaticParams } = localRequire("../lib/static-params") as typeof StaticParamsModule;
-const { COMPARE_FAQ, HOME_FAQ } = localRequire("../lib/faq") as typeof FaqModule;
+const { COMPARE_FAQ, homeFaq, homeFaqGroups } = localRequire("../lib/faq") as typeof FaqModule;
+/** 首页 FAQ 用的数字是首页现算后传进去的；这里用一组示例数字，只检查文字与条数 */
+const FAQ_FACTS = { brandCount: 19, planCount: 352, periodicPlanCount: 283, periodicUnlimitedCount: 283, limitedPackRange: { min: 1, max: 3 }, guideCount: 21, comparisonCount: 6 };
+const HOME_FAQ = homeFaq(FAQ_FACTS);
 const { REVIEW_TARGETS_SHOWN_PUBLICLY } = localRequire("../lib/feedback-display") as typeof FeedbackDisplayModule;
 const { GLOSSARY } = localRequire("../lib/glossary") as typeof GlossaryModule;
 const { getBrandSummaries, getCompatRows } = localRequire("../lib/view-models") as typeof ViewModelsModule;
@@ -492,7 +495,7 @@ describe("标题层级、Title 写法与几处说明文字（审计 TS-06、UI-1
   it("首页不再写「完整输出在 HTML 中」这类说明，改成写给读者的话", () => {
     assert.doesNotMatch(src.home, /输出在(?:页面 )?HTML 中/, "首页还有写给搜索引擎的说明");
     assert.ok(src.home.includes("按读者最常遇到的问题整理，每篇都标注最近更新日期。"));
-    assert.ok(src.home.includes('description="关于数据来源、价格口径、评分与纠错反馈的常见疑问。"'));
+    assert.ok(src.home.includes("关于机场推荐、价格、流量、线路、客户端、测速与纠错的 ${faqItems.length} 个常见问题，全部展开。"));
   });
 
   it("首页知识库模块的说明以「机场是什么」开头，与知识库的第一个术语一致", () => {
@@ -500,12 +503,21 @@ describe("标题层级、Title 写法与几处说明文字（审计 TS-06、UI-1
     assert.equal(GLOSSARY[0]?.term, "机场");
   });
 
-  it("首页问答只说品牌页的反馈会公开展示，与 lib/feedback-display.ts 一致", () => {
+  it("首页问答的反馈说明与纯静态站点一致：用邮件发送、默认不公开（2026-12-01 起）", () => {
     const answer = HOME_FAQ.find((f) => f.q === "我可以提交纠错或反馈吗？")?.a ?? "";
-    assert.ok(answer.includes("在品牌页提交的反馈，审核通过后会在该品牌页的「读者反馈」区公开展示"));
-    assert.ok(answer.includes("其他页面的反馈用于纠错和改进，采纳的纠错会写进更新记录"));
-    assert.ok(!answer.includes("审核通过的内容会标注为"));
+    assert.ok(answer.includes("在你的邮件程序里生成一封邮件"), answer);
+    assert.ok(answer.includes("默认不公开展示"), answer);
+    assert.ok(!answer.includes("审核通过后会在该品牌页"), "首页问答还在说提交后会公开展示");
     assert.deepEqual([...REVIEW_TARGETS_SHOWN_PUBLICLY], ["brand"]);
+  });
+
+  it("首页 FAQ 共 58 条、问题不重复，首页全部展开（2026-12-05 站长要求）", () => {
+    assert.equal(HOME_FAQ.length, 58);
+    assert.equal(new Set(HOME_FAQ.map((f) => f.q)).size, 58, "有重复的问题");
+    assert.equal(homeFaqGroups(FAQ_FACTS).reduce((n, g) => n + g.items.length, 0), 58);
+    assert.ok(src.home.includes("openAll"), "首页 FAQ 没有全部展开");
+    // 回答里的数字来自传入的数据，不写死
+    assert.ok(HOME_FAQ.some((f) => f.a.includes("收录 19 家机场品牌、352 个已核实的套餐")));
   });
 
   it("/speedtests/ 导语的外部记录按提供方与类型现算，不再笼统写「品牌方或第三方提供的测速数据」", () => {
