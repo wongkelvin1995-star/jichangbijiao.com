@@ -13,20 +13,31 @@ console.log(`[indexnow] 环境变量：${describeLoadedEnv(loaded)}`);
 const publicDir = path.join(process.cwd(), "public");
 fs.mkdirSync(publicDir, { recursive: true });
 
-// 清理之前生成的密钥文件：只删 public/ 根目录下「内容与文件名（去掉 .txt）完全相同」的 .txt，这正是本脚本写出的格式；
-// security.txt 之类手工放进来的文件内容不同，不会被误删（审计 BG-11）
-for (const file of fs.readdirSync(publicDir)) {
+const key = process.env.INDEXNOW_KEY;
+
+/** public/ 根目录下本脚本格式的密钥文件：文件名（去掉 .txt）与内容完全相同；security.txt 之类手工放进来的文件不算（审计 BG-11） */
+const keyFiles = fs.readdirSync(publicDir).filter((file) => {
   const match = /^([a-zA-Z0-9-]{8,128})\.txt$/.exec(file);
-  if (!match) continue;
-  const full = path.join(publicDir, file);
+  if (!match) return false;
   try {
-    if (fs.statSync(full).isFile() && fs.readFileSync(full, "utf8").trim() === match[1]) fs.unlinkSync(full);
+    const full = path.join(publicDir, file);
+    return fs.statSync(full).isFile() && fs.readFileSync(full, "utf8").trim() === match[1];
   } catch {
-    // 读不到就不删
+    return false;
   }
+});
+
+// 2026-12-05 起密钥文件已提交进仓库（Cloudflare 的构建读不到 INDEXNOW_KEY，站长决定）：
+// 没有设置密钥时保留仓库里的文件，不删；设置了新密钥时才清掉旧的、写新的
+if (!key && keyFiles.length) {
+  console.log("[indexnow] 未设置 INDEXNOW_KEY，使用仓库里已有的密钥文件。");
+  process.exit(0);
+}
+for (const file of keyFiles) {
+  if (key && file === `${key}.txt`) continue;
+  fs.unlinkSync(path.join(publicDir, file));
 }
 
-const key = process.env.INDEXNOW_KEY;
 if (!key) {
   if (process.env.NEXT_PUBLIC_SITE_ENV === "production") {
     console.error(

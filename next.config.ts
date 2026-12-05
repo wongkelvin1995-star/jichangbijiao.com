@@ -87,6 +87,23 @@ export function resolveSiteEnv(env: NodeJS.ProcessEnv = process.env): { value: s
  * （2026-12-05 线上就是这样，_redirects、_headers、密钥文件都没有生成）。Next 在导出的最后把 public/ 复制进 out/。
  * 日志不输出密钥本身。
  */
+/**
+ * public/ 里已有的 IndexNow 密钥文件（文件名去掉 .txt 与内容完全相同）。
+ * 2026-12-05 起密钥文件提交进了仓库：Cloudflare 的构建读不到 INDEXNOW_KEY（站长决定）。密钥按 IndexNow 的规则本来就公开在网站上。
+ */
+export function committedKeyFiles(publicDir: string): string[] {
+  if (!fs.existsSync(publicDir)) return [];
+  return fs.readdirSync(publicDir).filter((file) => {
+    const match = /^([a-zA-Z0-9-]{8,128})\.txt$/.exec(file);
+    if (!match) return false;
+    try {
+      return fs.readFileSync(path.join(publicDir, file), "utf8").trim() === match[1];
+    } catch {
+      return false;
+    }
+  });
+}
+
 export function writeStaticHostingFiles(publicDir: string, isProductionSite: boolean, env: NodeJS.ProcessEnv = process.env): void {
   fs.mkdirSync(publicDir, { recursive: true });
   const redirects = staticRedirects();
@@ -99,7 +116,12 @@ export function writeStaticHostingFiles(publicDir: string, isProductionSite: boo
   fs.writeFileSync(path.join(publicDir, "_headers"), `${headerBlocks.join("\n\n")}\n`, "utf8");
 
   const key = env.INDEXNOW_KEY ?? "";
-  const keyNote = INDEXNOW_KEY_PATTERN.test(key) ? "已写出 IndexNow 密钥文件" : "没有 INDEXNOW_KEY，未写密钥文件";
+  const committed = committedKeyFiles(publicDir).length > 0;
+  const keyNote = INDEXNOW_KEY_PATTERN.test(key)
+    ? "已写出 IndexNow 密钥文件"
+    : committed
+      ? "没有 INDEXNOW_KEY，使用仓库里的 IndexNow 密钥文件"
+      : "没有 INDEXNOW_KEY，未写密钥文件";
   if (INDEXNOW_KEY_PATTERN.test(key)) fs.writeFileSync(path.join(publicDir, `${key}.txt`), key, "utf8");
   console.log(`[static] ${isProductionSite ? "生产环境（允许收录）" : "非生产环境（全站 noindex）"}：_redirects ${redirects.length} 条，_headers ${headerBlocks.length} 组；${keyNote}`);
 }
@@ -112,7 +134,11 @@ export default function nextConfig(phase: string): NextConfig {
   if (phase === PHASE_PRODUCTION_BUILD) {
     if (siteEnv.inferred) {
       // 在 Cloudflare 上推断为生产环境时，缺少密钥只警告不中止：中止会让线上停留在上一次（可能有问题的）部署
-      if (siteEnv.value === "production" && !INDEXNOW_KEY_PATTERN.test(process.env.INDEXNOW_KEY ?? "")) {
+      if (
+        siteEnv.value === "production" &&
+        !INDEXNOW_KEY_PATTERN.test(process.env.INDEXNOW_KEY ?? "") &&
+        committedKeyFiles(path.join(process.cwd(), "public")).length === 0
+      ) {
         console.warn("[indexnow] 警告：Cloudflare 构建环境没有 INDEXNOW_KEY，本次不生成密钥文件，IndexNow 提交会校验失败。请在 Cloudflare Pages 的环境变量里补上。");
       }
     } else {
