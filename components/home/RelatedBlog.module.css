@@ -1,0 +1,35 @@
+/* 首页「延伸阅读」模块：字体与字号按 2026-12-06 的规范（只作用于这个模块，不改全站字体） */
+.wrap {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", system-ui, sans-serif;
+}
+
+.heading {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.desc,
+.note {
+  font-size: 14px;
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 640px) {
+  .heading {
+    font-size: 20px;
+  }
+  .title {
+    font-size: 18px;
+  }
+  .desc {
+    font-size: 15px;
+  }
+}

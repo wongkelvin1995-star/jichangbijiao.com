@@ -27,6 +27,7 @@ import { FaqList } from "@/components/ui/FaqList";
 import { getFeaturedGuides, getGuidesByCategory, getPublishedGuides } from "@/lib/articles";
 import { getPublishedComparisonEntries } from "@/lib/comparisons";
 import { getComparisons, getSiteStats } from "@/lib/data";
+import { RelatedBlog } from "@/components/home/RelatedBlog";
 import { homeFaqGroups } from "@/lib/faq";
 import { buildBrandBoard, summarizeBoard } from "@/lib/home-brand-board";
 import { getDualCompareProps, getFilterBrandCards, selectHomePricePreview } from "@/lib/home-compare-views";
@@ -377,6 +378,9 @@ export default function HomePage() {
           </div>
         </div>
       </Section>
+
+      {/* 12 延伸阅读：同一站长运营的关联博客，全站只此一处 */}
+      <RelatedBlog />
     </>
   );
 }

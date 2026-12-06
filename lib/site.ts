@@ -25,6 +25,17 @@ export function canShowDrafts(): boolean {
 }
 
 export const CONTACT_EMAIL = "wongkelvin1995@gmail.com";
+
+/**
+ * 关联博客（2026-12-06 站长要求）：同一站长运营的机场实测博客。
+ * 只在首页正文结束后放一个链接（components/home/RelatedBlog.tsx），不做全站互链；rel 带 nofollow。
+ */
+export const RELATED_BLOG = {
+  name: "机场实测",
+  nameEn: "Airport Benchmark",
+  url: "https://jichangshice.com.cn/",
+  rel: "nofollow noopener",
+} as const;
 export const PUBLISHER = {
   name: SITE_NAME,
   alternateName: SITE_NAME_EN,
