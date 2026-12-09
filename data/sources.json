@@ -259,5 +259,41 @@
     "capturedAt": "2026-12-01",
     "note": "成立时间、协议、节点数量与地区分布、设备数、限速、客户端与订阅方式；购买链接更新。",
     "evidencePath": null
+  },
+  {
+    "id": "src-third-party-clients-2026-12-09",
+    "type": "editorial",
+    "title": "第三方客户端与订阅链接获取方式更新（2026-12-09 站长告知）",
+    "url": null,
+    "capturedAt": "2026-12-09",
+    "note": "站长告知：这 18 个品牌可导入 Clash、小火箭（Shadowrocket）等第三方客户端。购买套餐后联系客服即可开通的：暮光加速、微风网络、飞猫云、大佬云、无忧连接、唯兔云、灵猫、星岛梦、光速云、有一说一；订阅链接不在用户中心直接显示、需联系客服获取的：隐形人、FLYV 飞V、浪网、Firefly、全球云、跨界、闪跃、Sogo云。灵动云：所有套餐都可联系客服获取订阅链接，此前资料写的是符合条件的高流量套餐。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-feimaoyun-pricing-screenshots-2026-12-09",
+    "type": "screenshot",
+    "title": "飞猫云官网套餐页价格（2026-12-09）",
+    "url": null,
+    "capturedAt": "2026-12-09",
+    "note": "四档周期套餐的月付、季付、半年付、年付价格，以及学生版、不限时套餐与定制套餐价格。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-firefly-nova-prices-2026-12-09",
+    "type": "editorial",
+    "title": "Firefly Nova 套餐价格更正（2026-12-09 站长告知）",
+    "url": null,
+    "capturedAt": "2026-12-09",
+    "note": "Nova 季付 ¥400、年付 ¥1360。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-u1s1-nodes-2026-12-09",
+    "type": "screenshot",
+    "title": "有一说一节点地区分布（2026-12-09 站长提供截图）",
+    "url": null,
+    "capturedAt": "2026-12-09",
+    "note": "7 个地区共 66 个节点：香港 20、美国 14、日本 14、新加坡 10、台湾 5、马来西亚 2、俄罗斯 1。",
+    "evidencePath": null
   }
 ]

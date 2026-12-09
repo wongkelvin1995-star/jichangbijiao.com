@@ -46,7 +46,7 @@ const DIMENSIONS: Dimension[] = [
   {
     n: "05",
     title: "客户端兼容",
-    body: "Windows、macOS、Android、iOS、Linux 的支持情况，以及能不能拿到订阅链接导入 Clash、Mihomo 这类第三方客户端——有的品牌根本不发放订阅链接。",
+    body: "Windows、macOS、Android、iOS、Linux 的支持情况，以及能不能拿到订阅链接导入 Clash、Mihomo 这类第三方客户端——有的品牌要先联系客服才能拿到订阅链接。",
   },
   {
     n: "06",
@@ -118,7 +118,7 @@ export function CompareValue() {
             </h3>
             <p className="mt-2 text-sm leading-7 text-slate-300">
               机场套餐不是越便宜越好，也不是流量越多越值。两个品牌同样给每月 100 GB，可能一个不限设备、另一个一次性流量包限
-              1 到 3 台；可能一个发放订阅链接、另一个只允许用官方客户端。只有把这些条件放在同一套口径下对照，
+              1 到 3 台；可能一个直接发放订阅链接、另一个要先联系客服申请。只有把这些条件放在同一套口径下对照，
               才能看出套餐的真实使用价值，而不是被低价、大流量或节点数量的宣传带着走。
             </p>
             <p className="mt-2 text-sm leading-7 text-slate-300">

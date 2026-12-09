@@ -127,9 +127,9 @@ describe("时效：记录满 90 天的日期，只和传入的日期比较", () 
 });
 
 describe("recordRegionDiff：记录里的地区与品牌资料列出的地区", () => {
-  it("有一说一：记录里有马来西亚、俄罗斯，资料列出的欧洲在记录里没有节点", () => {
+  it("有一说一：品牌资料按 7 个地区更新（2026-12-09）后，记录里的地区与资料一致", () => {
     const diff = recordRegionDiff(regionsPresent(nodesOf("ft-u1s1-node-batch-2026-04-04")), regionsOfBrand("u1s1"));
-    assert.deepEqual(diff, { onlyInRecord: ["MY", "RU"], onlyInProfile: ["EU"] });
+    assert.deepEqual(diff, { onlyInRecord: [], onlyInProfile: [] });
   });
 
   it("唯兔云：记录里有巴西，资料列出的泰国、菲律宾、印度在记录里没有节点（按站内地区顺序）", () => {
@@ -170,10 +170,10 @@ describe("RecordContextNotes 的输出", () => {
     for (const label of Object.values(TIME_OF_DAY_LABEL)) assert.ok(!html.includes(label), label);
   });
 
-  it("RecordRegionDiffNote：有一说一列出两边的差别", () => {
-    const html = render(createElement(RecordRegionDiffNote, { nodes: nodesOf("ft-u1s1-node-batch-2026-04-04"), profileRegions: regionsOfBrand("u1s1") }));
-    assert.match(html, /记录里有、品牌资料地区列表里没有：马来西亚、俄罗斯；/);
-    assert.match(html, /资料列出、记录里没有节点：欧洲；/);
+  it("RecordRegionDiffNote：唯兔云列出两边的差别", () => {
+    const html = render(createElement(RecordRegionDiffNote, { nodes: nodesOf("ft-weituyun-node-batch-2026-05-02"), profileRegions: regionsOfBrand("weituyun") }));
+    assert.match(html, /记录里有、品牌资料地区列表里没有：巴西；/);
+    assert.match(html, /资料列出、记录里没有节点：菲律宾、泰国、印度；/);
     assert.match(html, /差别的原因待核实/);
   });
 

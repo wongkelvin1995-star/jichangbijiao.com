@@ -50,7 +50,7 @@
         "Clash",
         "Mihomo"
       ],
-      "note": "官方客户端支持 Windows、macOS、Android、iOS，账号登录即可连接；符合条件的高流量套餐可向客服领取订阅链接，用于兼容的第三方客户端（Clash、Mihomo 等）。",
+      "note": "官方客户端支持 Windows、macOS、Android、iOS，账号登录即可连接；订阅链接不在用户中心直接显示，所有套餐都可联系客服获取，用于兼容的第三方客户端（Clash、Mihomo 等）。",
       "subscriptionPolicy": "on_request"
     },
     "support": {
@@ -74,7 +74,7 @@
         "IEPL 专线，覆盖香港、日本、台湾、新加坡、美国",
         "官方客户端上手简单，减少手动导入订阅与配置规则",
         "套餐灵活：月付 ¥20 起，年付小包 ¥99，另有一次性流量包",
-        "符合条件的高流量套餐可申请订阅链接用于第三方客户端",
+        "所有套餐都可联系客服获取订阅链接用于第三方客户端",
         "官方客服可协助安装、节点切换、DNS、TUN、iOS 客户端等问题"
       ],
       "audiences": [
@@ -116,11 +116,12 @@
     "sourceIds": [
       "src-lingdongyun-material-2026-11-12",
       "src-lingdongyun-line-2026-11-16",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-12-01",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-09",
     "displayOrder": 1
   },
   {
@@ -165,9 +166,12 @@
         "ios": true,
         "android": true
       },
-      "subscriptionFormats": [],
-      "note": "以官方客户端为主，账号登录即可连接；官方不推荐使用订阅链接与第三方客户端（Clash、小火箭等）",
-      "subscriptionPolicy": "not_recommended"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "note": "以官方客户端为主，账号登录即可连接；需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，购买套餐后联系客服开通。",
+      "subscriptionPolicy": "on_request"
     },
     "support": {
       "channels": [
@@ -224,11 +228,12 @@
     "assessments": null,
     "sourceIds": [
       "src-muguang-jiasu-material-2026-11-12",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-12",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-09",
     "displayOrder": 2
   },
   {
@@ -242,7 +247,7 @@
     ],
     "status": "published",
     "dataStatus": "verified",
-    "summary": "主打全 IPLC 专线与大流量套餐的机场，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 53 个节点，不限设备（所有设备共享流量）、不限速，周期套餐月付 ¥25 起（200 GB）。2026 年 10 月起新订单仅支持官方客户端。",
+    "summary": "主打全 IPLC 专线与大流量套餐的机场，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 53 个节点，不限设备（所有设备共享流量）、不限速，周期套餐月付 ¥25 起（200 GB）。以官方客户端为主，第三方客户端需购买后联系客服开通。",
     "officialUrl": "https://edp01.breezenetaff.com/#/?code=x2GbcDWz",
     "purchaseUrl": "https://edp01.breezenetaff.com/#/?code=x2GbcDWz",
     "purchaseLinkType": "affiliate",
@@ -277,9 +282,12 @@
         "android": true,
         "ios": true
       },
-      "subscriptionFormats": [],
-      "note": "不提供订阅链接：2026 年 10 月起新订单只能使用官方客户端（老用户原有订阅不受影响），不支持导入 Clash、小火箭等。系统要求 Windows 10+、macOS 10.15+、Android 5.0+、iOS 15+（iOS 通过 Nextin 登录）。",
-      "subscriptionPolicy": "not_provided"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "note": "以官方客户端为主；需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，购买套餐后联系客服开通。系统要求 Windows 10+、macOS 10.15+、Android 5.0+、iOS 15+（iOS 通过 Nextin 登录）。",
+      "subscriptionPolicy": "on_request"
     },
     "support": {
       "channels": [
@@ -338,11 +346,12 @@
     "sourceIds": [
       "src-breezenet-material-2026-11-12",
       "src-affiliate-links-2026-11-16",
-      "src-affiliate-links-2026-12-01"
+      "src-affiliate-links-2026-12-01",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-12",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-09",
     "displayOrder": 3
   },
   {
@@ -405,8 +414,8 @@
         "Clash",
         "Shadowrocket"
       ],
-      "note": "官方客户端支持 Windows、macOS、Android、iOS；支持导入 Clash、小火箭等第三方客户端，但官方不推荐使用订阅链接。",
-      "subscriptionPolicy": "not_recommended"
+      "note": "官方客户端支持 Windows、macOS、Android、iOS；需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，购买套餐后联系客服开通。",
+      "subscriptionPolicy": "on_request"
     },
     "support": {
       "channels": [
@@ -463,11 +472,12 @@
     "assessments": null,
     "sourceIds": [
       "src-feimaoyun-material-2026-11-12",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-12",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-09",
     "displayOrder": 4
   },
   {
@@ -517,10 +527,11 @@
         "ios": true
       },
       "subscriptionFormats": [
-        "Clash"
+        "Clash",
+        "Shadowrocket"
       ],
-      "note": "官方客户端（Windows、macOS、Android），iOS 通过 Nextin 登录；可导入 Clash，但官方不推荐使用订阅链接",
-      "subscriptionPolicy": "not_recommended"
+      "note": "官方客户端（Windows、macOS、Android），iOS 通过 Nextin 登录；需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，购买套餐后联系客服开通",
+      "subscriptionPolicy": "on_request"
     },
     "support": {
       "channels": [
@@ -569,11 +580,12 @@
     "assessments": null,
     "sourceIds": [
       "src-dalaoyun-material-2026-11-12",
-      "src-affiliate-links-2026-11-26"
+      "src-affiliate-links-2026-11-26",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-12",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-09",
     "displayOrder": 5
   },
   {
@@ -587,7 +599,7 @@
     ],
     "status": "published",
     "dataStatus": "verified",
-    "summary": "主打企业级 IEPL 专线、VLESS 协议与三网优化的机场，节点覆盖香港、台湾、日本、新加坡、美国等地区（资料称 60+ 节点），不限设备，周期套餐月付 ¥30 起（150 GB）；目前仅提供官方客户端，暂不支持订阅。",
+    "summary": "主打企业级 IEPL 专线、VLESS 协议与三网优化的机场，节点覆盖香港、台湾、日本、新加坡、美国等地区（资料称 60+ 节点），不限设备，周期套餐月付 ¥30 起（150 GB）；以官方客户端为主，订阅链接需联系客服获取。",
     "officialUrl": "https://varnexa.wavenetaff.com/#/?code=Ba50rgh4",
     "purchaseUrl": "https://varnexa.wavenetaff.com/#/?code=Ba50rgh4",
     "purchaseLinkType": "affiliate",
@@ -618,9 +630,12 @@
         "android": true,
         "ios": true
       },
-      "subscriptionFormats": [],
-      "note": "官方客户端支持 Windows、macOS、Android、iOS，按页面指引一键登录；暂不支持订阅链接。",
-      "subscriptionPolicy": "not_provided"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "note": "官方客户端支持 Windows、macOS、Android、iOS，按页面指引一键登录；订阅链接不在用户中心直接显示，需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，联系客服获取订阅链接。",
+      "subscriptionPolicy": "on_request"
     },
     "support": {
       "channels": [
@@ -678,11 +693,12 @@
     "assessments": null,
     "sourceIds": [
       "src-wavenet-material-2026-11-12",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-12",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-09",
     "nodeCountPlus": true,
     "displayOrder": 7
   },
@@ -698,7 +714,7 @@
     ],
     "status": "published",
     "dataStatus": "verified",
-    "summary": "主打专线线路与官方客户端、不对外发放订阅链接的机场，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 60 个节点（港台 IEPL，日新 IPLC/IEPL，美国 BGP 直连优化），常规套餐全节点 1x 倍率、不限设备，周期套餐月付 ¥25 起（150 GB）。",
+    "summary": "主打专线线路与官方客户端的机场（订阅链接需联系客服获取），覆盖香港、台湾、日本、新加坡、美国 5 个地区共 60 个节点（港台 IEPL，日新 IPLC/IEPL，美国 BGP 直连优化），常规套餐全节点 1x 倍率、不限设备，周期套餐月付 ¥25 起（150 GB）。",
     "officialUrl": "https://flyv.site",
     "purchaseUrl": "https://varnexa.flyvaff.com/#/?code=Z81EaZSQ",
     "purchaseLinkType": "affiliate",
@@ -737,9 +753,12 @@
         "router": null,
         "tv": null
       },
-      "subscriptionFormats": [],
-      "note": "官方客户端内置分流规则，账号登录即用；不对外发放订阅链接，不支持 Clash、小火箭等；电视盒子、软路由等设备需先咨询客服",
-      "subscriptionPolicy": "not_provided"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "note": "官方客户端内置分流规则，账号登录即用；订阅链接不在用户中心直接显示，需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，联系客服获取订阅链接；电视盒子、软路由等设备需先咨询客服",
+      "subscriptionPolicy": "on_request"
     },
     "support": {
       "channels": [
@@ -755,11 +774,11 @@
       "USDT"
     ],
     "officialClaims": {
-      "positioning": "主打专线线路和官方客户端，登录即用，不对外发放订阅链接，保护用户隐私和线路稳定",
+      "positioning": "主打专线线路和官方客户端，登录即用；如需导入 Clash 等第三方客户端，可联系客服获取订阅链接",
       "highlights": [
         "港台日新专线接入",
         "官方客户端登录即用，分流规则内置",
-        "不对外发放订阅链接",
+        "如需第三方客户端，可联系客服获取订阅链接",
         "原生 IP",
         "独享黄金专线适合 TikTok、跨境电商"
       ],
@@ -792,11 +811,12 @@
     "assessments": null,
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-12",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-09",
     "displayOrder": 6
   },
   {
@@ -853,8 +873,8 @@
         "Clash",
         "Shadowrocket"
       ],
-      "note": "以官方客户端为主；官方不推荐使用订阅链接与第三方客户端（Clash、小火箭等）。周期套餐不限设备，一次性流量包限 1 / 2 / 3 台。",
-      "subscriptionPolicy": "not_recommended"
+      "note": "以官方客户端为主；订阅链接不在用户中心直接显示，需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，联系客服获取订阅链接。周期套餐不限设备，一次性流量包限 1 / 2 / 3 台。",
+      "subscriptionPolicy": "on_request"
     },
     "support": {
       "channels": [
@@ -910,11 +930,12 @@
     "assessments": null,
     "sourceIds": [
       "src-yinxingren-material-2026-11-12",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-12",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-09",
     "displayOrder": 8
   },
   {
@@ -963,9 +984,12 @@
         "ios": true,
         "android": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_provided",
-      "note": "2026 年 10 月起新订单只能使用官方客户端，不提供订阅链接（老用户原有订阅不受影响），不支持导入 Clash、小火箭等。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "以官方客户端为主；需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，购买套餐后联系客服开通。"
     },
     "support": {
       "channels": [
@@ -1017,11 +1041,12 @@
     "assessments": null,
     "sourceIds": [
       "src-wuyou-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "firefly",
@@ -1067,9 +1092,12 @@
         "ios": true,
         "android": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_provided",
-      "note": "2026 年 10 月起新订单只能使用官方客户端，不提供订阅链接，不支持导入 Clash、小火箭等；系统要求 Windows 10+、macOS 10.15+、Android 5.0+、iOS 12.0+。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "以官方客户端为主；订阅链接不在用户中心直接显示，需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，联系客服获取订阅链接；系统要求 Windows 10+、macOS 10.15+、Android 5.0+、iOS 12.0+。"
     },
     "support": {
       "channels": [
@@ -1122,11 +1150,12 @@
     "sourceIds": [
       "src-firefly-material-2026-11-13",
       "src-affiliate-links-2026-11-16",
-      "src-affiliate-links-2026-12-01"
+      "src-affiliate-links-2026-12-01",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-12-01"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "weituyun",
@@ -1141,7 +1170,7 @@
     ],
     "status": "published",
     "dataStatus": "verified",
-    "summary": "低价入门、多地区节点的专线机场，全 IPLC 专线（年付加强专线为 IEPL，另有备用直连节点），全节点 1x 倍率、不限设备，共 65 个节点，周期套餐月付 ¥19.9 起（150 GB）；统一使用官方客户端，不提供订阅链接。",
+    "summary": "低价入门、多地区节点的专线机场，全 IPLC 专线（年付加强专线为 IEPL，另有备用直连节点），全节点 1x 倍率、不限设备，共 65 个节点，周期套餐月付 ¥19.9 起（150 GB）；以官方客户端为主，第三方客户端需购买后联系客服开通。",
     "officialUrl": "https://fast.v2yunvipaff.com/#/?code=5K47xDoS",
     "purchaseUrl": "https://fast.v2yunvipaff.com/#/?code=5K47xDoS",
     "purchaseLinkType": "affiliate",
@@ -1189,9 +1218,12 @@
         "ios": true,
         "android": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_provided",
-      "note": "已不再提供订阅链接，统一使用官方客户端，账号登录即可连接。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "以官方客户端为主，账号登录即可连接；需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，购买套餐后联系客服开通。"
     },
     "support": {
       "channels": [
@@ -1245,11 +1277,12 @@
     "assessments": null,
     "sourceIds": [
       "src-weituyun-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "lingmao",
@@ -1295,9 +1328,12 @@
         "ios": true,
         "android": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_provided",
-      "note": "2026 年 10 月起新订单只能使用官方客户端，不提供订阅链接，不支持导入 Clash、小火箭等。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "以官方客户端为主；需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，购买套餐后联系客服开通。"
     },
     "support": {
       "channels": [
@@ -1350,11 +1386,12 @@
     "assessments": null,
     "sourceIds": [
       "src-lingmao-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "quanqiuyun",
@@ -1408,9 +1445,12 @@
         "android": true,
         "router": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_recommended",
-      "note": "官方客户端账号登录即可连接；官方不推荐使用订阅链接与第三方客户端（Clash、小火箭等）。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "官方客户端账号登录即可连接；订阅链接不在用户中心直接显示，需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，联系客服获取订阅链接。"
     },
     "support": {
       "channels": [
@@ -1464,11 +1504,12 @@
     "assessments": null,
     "sourceIds": [
       "src-quanqiuyun-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "kuajie",
@@ -1515,9 +1556,12 @@
         "ios": true,
         "android": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_recommended",
-      "note": "官方客户端账号登录即可连接；官方不推荐使用订阅链接与第三方客户端。系统要求 Windows 10+、macOS 10.15+、iOS 12.0+、Android 5.0+。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "官方客户端账号登录即可连接；订阅链接不在用户中心直接显示，需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，联系客服获取订阅链接。系统要求 Windows 10+、macOS 10.15+、iOS 12.0+、Android 5.0+。"
     },
     "support": {
       "channels": [
@@ -1570,11 +1614,12 @@
     "assessments": null,
     "sourceIds": [
       "src-kuajie-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "shanyue",
@@ -1620,9 +1665,12 @@
         "android": true,
         "linux": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_recommended",
-      "note": "官方客户端账号登录即可连接；官方不推荐使用订阅链接与第三方客户端。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "官方客户端账号登录即可连接；订阅链接不在用户中心直接显示，需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，联系客服获取订阅链接。"
     },
     "support": {
       "channels": [
@@ -1674,11 +1722,12 @@
     "assessments": null,
     "sourceIds": [
       "src-shanyue-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "sogoyun",
@@ -1692,7 +1741,7 @@
     ],
     "status": "published",
     "dataStatus": "verified",
-    "summary": "IEPL 专线 + 三网 BGP 优化的机场，全节点 1x 倍率、不限设备，节点位于香港、台湾、日本、新加坡、美国共 55 个（其他地区需联系客服增加），周期套餐月付 ¥25 起（150 GB），另有 ¥98/年小包与 4 档不限时流量包；只能使用自研官方客户端。",
+    "summary": "IEPL 专线 + 三网 BGP 优化的机场，全节点 1x 倍率、不限设备，节点位于香港、台湾、日本、新加坡、美国共 55 个（其他地区需联系客服增加），周期套餐月付 ¥25 起（150 GB），另有 ¥98/年小包与 4 档不限时流量包；以自研官方客户端为主，订阅链接需联系客服获取。",
     "officialUrl": "https://wzjc.sogoyunaff.cc/#/?code=NVvbkIIM",
     "purchaseUrl": "https://wzjc.sogoyunaff.cc/#/?code=NVvbkIIM",
     "purchaseLinkType": "affiliate",
@@ -1733,9 +1782,12 @@
         "android": true,
         "router": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_provided",
-      "note": "不提供订阅链接，只能使用自研官方客户端，不支持导入 Clash、小火箭等；支持主流软路由。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "以自研官方客户端为主；订阅链接不在用户中心直接显示，需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，联系客服获取订阅链接；支持主流软路由。"
     },
     "support": {
       "channels": [
@@ -1789,11 +1841,12 @@
     "assessments": null,
     "sourceIds": [
       "src-sogoyun-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "xingdaomeng",
@@ -1850,9 +1903,12 @@
         "ios": true,
         "android": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_recommended",
-      "note": "官方客户端账号登录即可连接；官方不推荐使用订阅链接与第三方客户端。电脑、手机、路由器可同时在线。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "官方客户端账号登录即可连接；需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，购买套餐后联系客服开通。电脑、手机、路由器可同时在线。"
     },
     "support": {
       "channels": [
@@ -1911,11 +1967,12 @@
     },
     "assessments": null,
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "guangsuyun",
@@ -1974,9 +2031,12 @@
         "android": true,
         "linux": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_recommended",
-      "note": "官方客户端账号登录即可连接；官方不推荐使用订阅链接与第三方客户端。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "官方客户端账号登录即可连接；需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，购买套餐后联系客服开通。"
     },
     "support": {
       "channels": [
@@ -2033,11 +2093,12 @@
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
       "src-guangsuyun-pricing-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "u1s1",
@@ -2050,7 +2111,7 @@
     ],
     "status": "published",
     "dataStatus": "verified",
-    "summary": "大流量档位的专线机场，BGP 三网智能优化 + IEPL 专线出口，不限设备，节点在香港、台湾、日本、新加坡、美国和欧洲（英国、德国、法国），共 50+ 个，周期套餐月付 ¥20 起（120 GB），最高每月 1500 GB，另有 ¥96/年小包与按需定制包。",
+    "summary": "大流量档位的专线机场，BGP 三网智能优化 + IEPL 专线出口，不限设备，节点在香港、台湾、日本、新加坡、美国、马来西亚、俄罗斯，共 66 个，周期套餐月付 ¥20 起（120 GB），最高每月 1500 GB，另有 ¥96/年小包与按需定制包。",
     "officialUrl": "https://pkdj7.vipaff.cc/#/?code=YChFoeTg",
     "purchaseUrl": "https://pkdj7.vipaff.cc/#/?code=YChFoeTg",
     "purchaseLinkType": "affiliate",
@@ -2072,11 +2133,20 @@
       "JP",
       "SG",
       "US",
-      "EU"
+      "MY",
+      "RU"
     ],
-    "nodeCount": 50,
-    "nodeCountPlus": true,
-    "nodesByRegion": null,
+    "nodeCount": 66,
+    "nodesByRegion": {
+      "HK": 20,
+      "TW": 5,
+      "JP": 14,
+      "SG": 10,
+      "US": 14,
+      "MY": 2,
+      "RU": 1
+    },
+    "nodeCountPlus": false,
     "deviceLimit": "unlimited",
     "clients": {
       "platforms": {
@@ -2086,9 +2156,12 @@
         "android": true,
         "router": true
       },
-      "subscriptionFormats": [],
-      "subscriptionPolicy": "not_recommended",
-      "note": "官方客户端账号登录即可连接；官方不推荐使用订阅链接与第三方客户端。"
+      "subscriptionFormats": [
+        "Clash",
+        "Shadowrocket"
+      ],
+      "subscriptionPolicy": "on_request",
+      "note": "官方客户端账号登录即可连接；需要用 Clash、小火箭（Shadowrocket）等第三方客户端的，购买套餐后联系客服开通。"
     },
     "support": {
       "channels": [
@@ -2141,11 +2214,13 @@
     "assessments": null,
     "sourceIds": [
       "src-u1s1-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09",
+      "src-u1s1-nodes-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-09"
   },
   {
     "id": "tiziyun",
