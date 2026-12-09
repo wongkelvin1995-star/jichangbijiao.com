@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-09-feimaoyun-yuzhou-prices",
+    "date": "2026-12-09",
+    "type": "data",
+    "summary": "飞猫云宇宙版长周期价格按官网套餐页截图（2026-12-09）更正：季付 ¥405 改为 ¥400，半年付 ¥765 改为 ¥750，年付 ¥1440 改为 ¥1360；其余 16 条飞猫云套餐价格与截图一致，核验日期更新为 2026-12-09。品牌档案与「灵动云 VS 飞猫云」里依赖旧年付价的说法同步改写：宇宙版年付每 GB 约 ¥0.113，与银河版年付相同。",
+    "affectedPaths": [
+      "/brands/feimaoyun/",
+      "/pricing/",
+      "/compare/",
+      "/articles/lingdongyun-vs-feimaoyun/",
+      "/guides/monthly-vs-annual-plans/",
+      "/guides/traffic-and-device-limits/",
+      "/guides/plan-price-comparison-method/",
+      "/guides/scenario-low-budget/",
+      "/guides/scenario-4k-streaming/",
+      "/guides/cost-per-gb-analysis/"
+    ],
+    "indexNowSubmitted": false,
+    "indexNowSubmittedAt": null
+  },
+  {
     "id": "2026-12-09-third-party-clients-on-request",
     "date": "2026-12-09",
     "type": "data",

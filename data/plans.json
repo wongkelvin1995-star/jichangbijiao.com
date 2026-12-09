@@ -1392,9 +1392,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "星耀版",
     "billingCycle": "monthly",
@@ -1413,9 +1414,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "星耀版",
     "billingCycle": "quarterly",
@@ -1434,9 +1436,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "星耀版",
     "billingCycle": "semiannual",
@@ -1455,9 +1458,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "星耀版",
     "billingCycle": "annual",
@@ -1476,9 +1480,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "星环版",
     "billingCycle": "monthly",
@@ -1497,9 +1502,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "星环版",
     "billingCycle": "quarterly",
@@ -1518,9 +1524,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "星环版",
     "billingCycle": "semiannual",
@@ -1539,9 +1546,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "星环版",
     "billingCycle": "annual",
@@ -1560,9 +1568,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "银河版",
     "billingCycle": "monthly",
@@ -1581,9 +1590,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "银河版",
     "billingCycle": "quarterly",
@@ -1602,9 +1612,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "银河版",
     "billingCycle": "semiannual",
@@ -1623,9 +1634,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "银河版",
     "billingCycle": "annual",
@@ -1644,9 +1656,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "宇宙版",
     "billingCycle": "monthly",
@@ -1665,13 +1678,14 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
     "name": "宇宙版",
     "billingCycle": "quarterly",
-    "price": 405,
+    "price": 400,
     "trafficGB": 1000,
     "trafficPeriod": "monthly",
     "deviceLimit": "unlimited",
@@ -1686,13 +1700,14 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
     "name": "宇宙版",
     "billingCycle": "semiannual",
-    "price": 765,
+    "price": 750,
     "trafficGB": 1000,
     "trafficPeriod": "monthly",
     "deviceLimit": "unlimited",
@@ -1707,13 +1722,14 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
     "name": "宇宙版",
     "billingCycle": "annual",
-    "price": 1440,
+    "price": 1360,
     "trafficGB": 1000,
     "trafficPeriod": "monthly",
     "deviceLimit": "unlimited",
@@ -1728,9 +1744,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "学生版",
     "billingCycle": "annual",
@@ -1749,9 +1766,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "不限时套餐",
     "billingCycle": "one_time",
@@ -1770,9 +1788,10 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-feimaoyun-pricing-screenshots-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "updatedAt": "2026-11-12",
     "name": "定制套餐",
     "billingCycle": "monthly",
