@@ -50,7 +50,7 @@
         "Clash",
         "Mihomo"
       ],
-      "note": "官方客户端支持 Windows、macOS、Android、iOS，账号登录即可连接；符合条件的高流量套餐可向客服领取订阅链接，用于兼容的第三方客户端（Clash、Mihomo 等）。",
+      "note": "官方客户端支持 Windows、macOS、Android、iOS，账号登录即可连接；订阅链接不在用户中心直接显示，所有套餐都可联系客服获取，用于兼容的第三方客户端（Clash、Mihomo 等）。",
       "subscriptionPolicy": "on_request"
     },
     "support": {
@@ -74,7 +74,7 @@
         "IEPL 专线，覆盖香港、日本、台湾、新加坡、美国",
         "官方客户端上手简单，减少手动导入订阅与配置规则",
         "套餐灵活：月付 ¥20 起，年付小包 ¥99，另有一次性流量包",
-        "符合条件的高流量套餐可申请订阅链接用于第三方客户端",
+        "所有套餐都可联系客服获取订阅链接用于第三方客户端",
         "官方客服可协助安装、节点切换、DNS、TUN、iOS 客户端等问题"
       ],
       "audiences": [
@@ -116,11 +116,12 @@
     "sourceIds": [
       "src-lingdongyun-material-2026-11-12",
       "src-lingdongyun-line-2026-11-16",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-third-party-clients-2026-12-09"
     ],
     "verifiedAt": "2026-12-01",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-09",
     "displayOrder": 1
   },
   {
