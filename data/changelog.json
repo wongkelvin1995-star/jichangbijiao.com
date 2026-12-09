@@ -1,5 +1,31 @@
 [
   {
+    "id": "2026-12-09-firefly-nova-prices-u1s1-nodes",
+    "date": "2026-12-09",
+    "type": "data",
+    "summary": "Firefly Nova 套餐价格按站长告知更正：季付 ¥405 改为 ¥400，年付 ¥1440 改为 ¥1360；品牌档案里依赖旧年付价的说法同步改写（Nova 年付每 GB 约 ¥0.1133，与 Blaze 年付相同）。有一说一的节点地区按站长提供的截图更新：7 个地区共 66 个节点（香港 20、美国 14、日本 14、新加坡 10、台湾 5、马来西亚 2、俄罗斯 1），不再列欧洲。",
+    "affectedPaths": [
+      "/brands/firefly/",
+      "/brands/u1s1/",
+      "/brands/",
+      "/pricing/",
+      "/compare/",
+      "/guides/monthly-vs-annual-plans/",
+      "/guides/traffic-and-device-limits/",
+      "/guides/plan-price-comparison-method/",
+      "/guides/scenario-low-budget/",
+      "/guides/scenario-4k-streaming/",
+      "/guides/cost-per-gb-analysis/",
+      "/guides/scenario-remote-work/",
+      "/guides/scenario-ai-tools/",
+      "/guides/scenario-low-latency/",
+      "/guides/steam-fps-gaming-latency/",
+      "/guides/iepl-iplc-bgp-direct-lines/"
+    ],
+    "indexNowSubmitted": false,
+    "indexNowSubmittedAt": null
+  },
+  {
     "id": "2026-12-09-feimaoyun-yuzhou-prices",
     "date": "2026-12-09",
     "type": "data",

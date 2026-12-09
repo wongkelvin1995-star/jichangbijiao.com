@@ -2111,7 +2111,7 @@
     ],
     "status": "published",
     "dataStatus": "verified",
-    "summary": "大流量档位的专线机场，BGP 三网智能优化 + IEPL 专线出口，不限设备，节点在香港、台湾、日本、新加坡、美国和欧洲（英国、德国、法国），共 50+ 个，周期套餐月付 ¥20 起（120 GB），最高每月 1500 GB，另有 ¥96/年小包与按需定制包。",
+    "summary": "大流量档位的专线机场，BGP 三网智能优化 + IEPL 专线出口，不限设备，节点在香港、台湾、日本、新加坡、美国、马来西亚、俄罗斯，共 66 个，周期套餐月付 ¥20 起（120 GB），最高每月 1500 GB，另有 ¥96/年小包与按需定制包。",
     "officialUrl": "https://pkdj7.vipaff.cc/#/?code=YChFoeTg",
     "purchaseUrl": "https://pkdj7.vipaff.cc/#/?code=YChFoeTg",
     "purchaseLinkType": "affiliate",
@@ -2133,11 +2133,20 @@
       "JP",
       "SG",
       "US",
-      "EU"
+      "MY",
+      "RU"
     ],
-    "nodeCount": 50,
-    "nodeCountPlus": true,
-    "nodesByRegion": null,
+    "nodeCount": 66,
+    "nodesByRegion": {
+      "HK": 20,
+      "TW": 5,
+      "JP": 14,
+      "SG": 10,
+      "US": 14,
+      "MY": 2,
+      "RU": 1
+    },
+    "nodeCountPlus": false,
     "deviceLimit": "unlimited",
     "clients": {
       "platforms": {
@@ -2206,7 +2215,8 @@
     "sourceIds": [
       "src-u1s1-material-2026-11-13",
       "src-affiliate-links-2026-11-16",
-      "src-third-party-clients-2026-12-09"
+      "src-third-party-clients-2026-12-09",
+      "src-u1s1-nodes-2026-12-09"
     ],
     "verifiedAt": "2026-11-13",
     "createdAt": "2026-11-13",

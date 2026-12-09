@@ -277,5 +277,23 @@
     "capturedAt": "2026-12-09",
     "note": "四档周期套餐的月付、季付、半年付、年付价格，以及学生版、不限时套餐与定制套餐价格。",
     "evidencePath": null
+  },
+  {
+    "id": "src-firefly-nova-prices-2026-12-09",
+    "type": "editorial",
+    "title": "Firefly Nova 套餐价格更正（2026-12-09 站长告知）",
+    "url": null,
+    "capturedAt": "2026-12-09",
+    "note": "Nova 季付 ¥400、年付 ¥1360。",
+    "evidencePath": null
+  },
+  {
+    "id": "src-u1s1-nodes-2026-12-09",
+    "type": "screenshot",
+    "title": "有一说一节点地区分布（2026-12-09 站长提供截图）",
+    "url": null,
+    "capturedAt": "2026-12-09",
+    "note": "7 个地区共 66 个节点：香港 20、美国 14、日本 14、新加坡 10、台湾 5、马来西亚 2、俄罗斯 1。",
+    "evidencePath": null
   }
 ]

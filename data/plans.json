@@ -3910,13 +3910,14 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-firefly-nova-prices-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
     "name": "Nova",
     "billingCycle": "quarterly",
-    "price": 405,
+    "price": 400,
     "trafficGB": 1000,
     "trafficPeriod": "monthly",
     "deviceLimit": "unlimited",
@@ -3931,13 +3932,14 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-firefly-nova-prices-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-09",
     "name": "Nova",
     "billingCycle": "annual",
-    "price": 1440,
+    "price": 1360,
     "trafficGB": 1000,
     "trafficPeriod": "monthly",
     "deviceLimit": "unlimited",

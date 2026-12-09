@@ -208,12 +208,21 @@ describe("记录页（FieldTestDetail）：meta description 与页面上的「�
     assert.equal(render(t, "2026-11-26"), render(t, "2026-11-26"));
   });
 
-  it("地区对照：有一说一的记录里有俄罗斯、马来西亚，资料列出的欧洲在记录里没有", () => {
-    const t = PUBLISHED.find((x) => x.id === "ft-u1s1-node-batch-2026-04-04");
+  it("地区对照：唯兔云的记录里有巴西，资料列出的菲律宾、泰国、印度在记录里没有", () => {
+    const t = PUBLISHED.find((x) => x.id === "ft-weituyun-node-batch-2026-05-02");
     assert.ok(t);
     const html = render(t);
     assert.ok(html.includes("记录与品牌资料的地区对照"), html);
-    assert.ok(html.includes("资料列出、记录里没有节点：欧洲"), html);
+    assert.ok(html.includes("记录里有、品牌资料地区列表里没有：巴西"), html);
+    assert.ok(html.includes("资料列出、记录里没有节点：菲律宾、泰国、印度"), html);
+  });
+
+  it("地区对照：有一说一的品牌资料按 7 个地区更新（2026-12-09）后，记录页写两边一致", () => {
+    const t = PUBLISHED.find((x) => x.id === "ft-u1s1-node-batch-2026-04-04");
+    assert.ok(t);
+    const html = render(t);
+    assert.ok(html.includes("记录里的地区与品牌资料列出的地区一致。"), html);
+    assert.ok(!html.includes("记录与品牌资料的地区对照"), html);
   });
 
   it("批量测速的表下说明：平均速度不算速度为 0 的节点，TLS RTT 照常计入（审计 CC-20）", () => {
