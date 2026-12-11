@@ -73,7 +73,8 @@ describe("externalRecordLinks（lib/record-links.ts）", () => {
         assert.ok(r.name.startsWith(b.name), `${r.id}：名称要以品牌名开头（${r.name}）`);
         assert.ok(r.when, `${r.id} 没有测试时间`);
         assert.equal(r.linkText, `${r.name}（${r.when}）`);
-        assert.match(r.when, /^\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2})?$/);
+        // 只知道日期范围的记录写成「2026-11-29 至 12-05」（2026-12-11 起）
+        assert.match(r.when, /^\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2}| 至 (?:\d{4}-)?\d{2}-\d{2})?$/);
         targets.set(r.linkText, (targets.get(r.linkText) ?? new Set()).add(r.href));
       }
     }
@@ -178,7 +179,8 @@ describe("BrandCompareTable：本站测速与品牌方记录分开两行（审�
   });
 
   it("没有品牌方记录的品牌写「0 份」；页面没有传记录时整行显示「暂无可核实数据」", () => {
-    const none = render("flyv", "yinxingren");
+    // FLYV、隐形人 2026-12-11 起有品牌方记录，换成仍没有品牌方记录的两家
+    const none = render("wavenet", "quanqiuyun");
     for (const cell of row(none, "品牌方提供的测速与检测")) assert.equal(cell.text, "0 份");
     for (const cell of row(render("weituyun", "lingmao", false), "品牌方提供的测速与检测")) {
       assert.equal(cell.text, NO_DATA_LABEL);

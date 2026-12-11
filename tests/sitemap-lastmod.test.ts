@@ -244,7 +244,8 @@ describe("记录页渲染出的日期与标题", () => {
       const webPage = jsonLd(html, "WebPage");
       assert.equal(webPage?.dateModified, lastmodOf(r.path), r.path);
       assert.equal(webPage?.datePublished, r.publishedAt, r.path);
-      assert.ok(text(html).includes(formatDateTime(r.testedAt)), `${r.path} 页面上没有显示测试时间`);
+      // 有时间段或日期范围的记录写日期加时段（2026-12-11 起），页面上至少要有测试日期
+      assert.ok(text(html).includes(formatDateTime(r.testedAt)) || text(html).includes(r.testedAt.slice(0, 10)), `${r.path} 页面上没有显示测试时间`);
       // 本站自己的速度测试没有单独的收录日期，不显示这一行
       if (r.kind === "field") assert.ok(html.includes(`<time dateTime="${r.publishedAt}"`), `${r.path} 页面上没有用 <time> 写出本站收录日期`);
     }

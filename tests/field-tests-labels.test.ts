@@ -26,6 +26,8 @@ import {
   fieldTestWhen,
   unlockScope,
   type FieldTestNamed,
+  testedDateText,
+  testedPeriodText,
 } from "../lib/field-tests";
 import { FIELD_TEST_KIND_LABEL, formatDateTime, UNLOCK_SCOPE_LABEL } from "../lib/format";
 import { fieldTestSchema } from "../lib/schemas";
@@ -279,7 +281,8 @@ describe("已公开的记录（data/field-tests.json）", () => {
       assert.equal(webPage?.datePublished, publishedAt, p.test.id);
       assert.notEqual(webPage?.datePublished, p.test.testedAt.slice(0, 10), p.test.id);
       const shown = html.match(/<dt[^>]*>测试时间<\/dt><dd[^>]*>([\s\S]*?)<\/dd>/)?.[1];
-      assert.equal(text(shown ?? ""), `${formatDateTime(p.test.testedAt)}（北京时间）`, p.test.id);
+      // 有时间段或日期范围的记录写成「2026-11-29，北京时间 20:00–21:00」（2026-12-11 起）
+      assert.equal(text(shown ?? ""), testedPeriodText(p.test) ?? `${formatDateTime(p.test.testedAt)}（北京时间）`, p.test.id);
       // 页面上的收录与更新日期都在 <time> 里，与结构化数据一致
       assert.ok(html.includes(`本站收录：<time dateTime="${publishedAt}">${publishedAt}</time>`), p.test.id);
       assert.ok(html.includes(`；页面更新：<time dateTime="${MODIFIED_AT}">${MODIFIED_AT}</time>`), p.test.id);
@@ -305,7 +308,7 @@ describe("已公开的记录（data/field-tests.json）", () => {
       const link = html.match(/<a [^>]*href="\/speedtests\/[^"]+"[^>]*>([\s\S]*?)<\/a>/)?.[1];
       assert.ok(link, p.test.id);
       const srOnly = text(link.match(/<span class="sr-only">([\s\S]*?)<\/span>/)?.[1] ?? "");
-      assert.equal(srOnly, `：${fieldTestName(p.test, p.name)}（${p.test.testedAt?.slice(0, 10)}）`, p.test.id);
+      assert.equal(srOnly, `：${fieldTestName(p.test, p.name)}（${testedDateText(p.test)}）`, p.test.id);
       names.push(text(link));
     }
     assert.equal(new Set(names).size, names.length);

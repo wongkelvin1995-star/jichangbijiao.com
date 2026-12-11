@@ -9,7 +9,7 @@ import { NodePerformanceLab } from "@/components/speed/NodePerformanceLab";
 import { ExampleBadge } from "@/components/ui/StatusBadge";
 import { articleUrl, getGuideBySlug, getGuides } from "@/lib/articles";
 import { getBrandIcon, getBrands, getFieldTestsByBrand } from "@/lib/data";
-import { fieldTestName, fieldTestSlug } from "@/lib/field-tests";
+import { fieldTestName, fieldTestSlug, testedDateText } from "@/lib/field-tests";
 import { FIELD_TEST_KIND_LABEL, NO_DATA_LABEL, TEST_CONDUCTOR_LABEL } from "@/lib/format";
 import { SITE_RECORD_FIELDS, SITE_RECORD_REQUIREMENTS } from "@/lib/metric-guides";
 import { getStaticPageLastModified } from "@/lib/page-dates";
@@ -45,7 +45,7 @@ function externalProvider(tests: FieldTest[]): { title: string; desc: string } |
 }
 
 /** 算作测速的记录类型；其余类型（解锁、连通性、出口 IP）是检测，不叫测速 */
-const SPEED_KINDS: readonly FieldTestKind[] = ["node_latency", "node_batch"];
+const SPEED_KINDS: readonly FieldTestKind[] = ["node_latency", "node_batch", "region_latency", "speed_test"];
 
 /**
  * 外部记录按类型分开数（审计 E-R3）：测速记录与各类检测记录各写各的份数，不把解锁检测也算进“测速数据”。
@@ -172,8 +172,10 @@ function FieldTestIndex({ items, anchor, external }: { items: BrandFieldTests[];
                     </span>
                     {/* 测试时间按北京时间书写，日期直接取字符串前 10 位，避免受服务器时区影响 */}
                     <span className="tnum mt-0.5 block text-xs leading-5 text-muted">
-                      测试日期：{t.testedAt ? t.testedAt.slice(0, 10) : <span className="no-data">{NO_DATA_LABEL}</span>}
+                      测试日期：{t.testedAt ? testedDateText(t) : <span className="no-data">{NO_DATA_LABEL}</span>}
                       {"nodes" in t ? ` · ${t.nodes.length} 个节点` : null}
+                      {t.kind === "region_latency" ? ` · ${t.regions.reduce((n, r) => n + r.nodes, 0)} 个节点` : null}
+                      {t.kind === "speed_test" ? ` · ${t.servers.length} 个测速服务器` : null}
                     </span>
                     <span className={`block text-xs leading-5 ${external ? "text-warning/90" : "text-accent"}`}>{TEST_CONDUCTOR_LABEL[t.conductedBy]}</span>
                   </span>

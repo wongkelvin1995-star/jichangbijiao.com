@@ -242,6 +242,8 @@ const evidenceItemSchema = z.object({
   type: z.enum(["screenshot", "log", "csv", "video"]),
   path: z.string().nullable().optional(),
   note: z.string().nullable().optional(),
+  width: z.number().int().positive().nullable().optional(),
+  height: z.number().int().positive().nullable().optional(),
 });
 
 /** 速度测试以外的实测记录的共同字段（见 lib/types.ts 的 FieldTest） */
@@ -250,6 +252,12 @@ const fieldTestBase = {
   brandId: idSchema,
   conductedBy: z.enum(["site", "brand", "third_party"]),
   testedAt: isoDateTime.nullable(),
+  testedDateTo: isoDate.nullable().optional(),
+  testedTimeTo: z
+    .string()
+    .regex(/^\d{2}:\d{2}$/, "testedTimeTo 写成 HH:mm")
+    .nullable()
+    .optional(),
   /** 本站收录（首次公开）日期，见 lib/types.ts 的 FieldTestBase.publishedAt（审计 TS-05） */
   publishedAt: isoDate.nullable().optional(),
   testTool: z.string().min(1),
@@ -323,8 +331,67 @@ export const fieldTestSchema = z
       ipType: z.string().nullable().optional(),
       purity: z.string().nullable().optional(),
     }),
+    z.object({
+      ...fieldTestBase,
+      kind: z.literal("region_latency"),
+      regions: z
+        .array(
+          z.object({
+            region: regionSchema,
+            nodes: z.number().int().positive(),
+            responded: z.number().int().nonnegative(),
+            avgMs: ms,
+            minMs: ms,
+            maxMs: ms,
+          }),
+        )
+        .min(1),
+      timeoutNodes: z.array(z.string().min(1)),
+      sampleNodes: z.array(z.object({ region: regionSchema, name: z.string().min(1), latencyMs: ms })).optional(),
+    }),
+    z.object({
+      ...fieldTestBase,
+      kind: z.literal("speed_test"),
+      servers: z
+        .array(
+          z.object({
+            region: regionSchema,
+            location: z.string().min(1),
+            testedAt: isoDateTime.nullable(),
+            downloadMbps: z.number().nonnegative().nullable(),
+            uploadMbps: z.number().nonnegative().nullable(),
+            latencyMs: ms,
+            jitterMs: ms,
+            lossPct: z.number().min(0).max(100).nullable(),
+          }),
+        )
+        .min(1),
+    }),
   ])
   .superRefine((t, ctx) => {
+    // 地区延迟汇总：读数要自洽（有读数的节点不多于节点数；最低 ≤ 平均 ≤ 最高；超时节点数与各地区相加一致）
+    if (t.kind === "region_latency") {
+      t.regions.forEach((r, i) => {
+        if (r.responded > r.nodes) ctx.addIssue({ code: "custom", message: `实测记录 ${t.id} 的 ${r.region} 有读数的节点多于节点数`, path: ["regions", i] });
+        if (r.responded === 0 && (r.avgMs !== null || r.minMs !== null || r.maxMs !== null)) {
+          ctx.addIssue({ code: "custom", message: `实测记录 ${t.id} 的 ${r.region} 全部超时，却有延迟读数`, path: ["regions", i] });
+        }
+        if (r.minMs !== null && r.maxMs !== null && r.avgMs !== null && !(r.minMs <= r.avgMs && r.avgMs <= r.maxMs)) {
+          ctx.addIssue({ code: "custom", message: `实测记录 ${t.id} 的 ${r.region} 平均延迟不在最低与最高之间`, path: ["regions", i] });
+        }
+      });
+      const timeouts = t.regions.reduce((n, r) => n + (r.nodes - r.responded), 0);
+      if (timeouts !== t.timeoutNodes.length) {
+        ctx.addIssue({ code: "custom", message: `实测记录 ${t.id} 的超时节点名单（${t.timeoutNodes.length} 个）与各地区相加（${timeouts} 个）不一致`, path: ["timeoutNodes"] });
+      }
+    }
+    // 日期范围：结束日不能早于开始日；收录日期不能早于范围的最后一天
+    if (t.testedDateTo && t.testedAt && t.testedDateTo < t.testedAt.slice(0, 10)) {
+      ctx.addIssue({ code: "custom", message: `实测记录 ${t.id} 的 testedDateTo 早于 testedAt`, path: ["testedDateTo"] });
+    }
+    if (t.testedDateTo && t.publishedAt && t.publishedAt < t.testedDateTo) {
+      ctx.addIssue({ code: "custom", message: `实测记录 ${t.id} 的收录日期早于测试日期范围的最后一天`, path: ["publishedAt"] });
+    }
     if (t.kind === "node_unlock") {
       t.nodes.forEach((n, i) => {
         if (n.results.length !== t.services.length) {

@@ -5,15 +5,27 @@ import {
   fieldTestName,
   fieldTestSlug,
   formatSpeed,
+  regionsPresent,
   summarizeBatchByRegion,
   summarizeLatencyByRegion,
   summarizeUnlockByRegion,
+  testedDateText,
+  testedPeriodText,
   toMbps,
   type Stat,
 } from "@/lib/field-tests";
 import { EVIDENCE_TYPE_LABEL, formatDateTime, formatNumber, SERVICE_CATEGORY_LABEL, TEST_CONDUCTOR_LABEL } from "@/lib/format";
 import { regionLabel } from "@/lib/regions";
-import type { ConnectivityTest, ExitIpTest, FieldTest, NodeBatchTest, NodeLatencyTest, NodeUnlockTest } from "@/lib/types";
+import type {
+  ConnectivityTest,
+  ExitIpTest,
+  FieldTest,
+  NodeBatchTest,
+  NodeLatencyTest,
+  NodeUnlockTest,
+  RegionLatencyTest,
+  SpeedTestRecord,
+} from "@/lib/types";
 
 import { ExampleBadge } from "../ui/StatusBadge";
 
@@ -204,6 +216,73 @@ function ExitIpBody({ test }: { test: ExitIpTest }) {
   );
 }
 
+/** 地区延迟汇总：各地区一行，读数按图上照录 */
+function RegionLatencyBody({ test }: { test: RegionLatencyTest }) {
+  const rows = regionsPresent(test.regions).map((code) => test.regions.find((r) => r.region === code)!);
+  return (
+    <>
+      <div className="table-wrap mt-4">
+        <table className="data-table">
+          <caption className="sr-only">各地区节点延迟汇总</caption>
+          <thead>
+            <tr>
+              <th scope="col">地区</th>
+              <th scope="col" className="num">节点数</th>
+              <th scope="col" className="num">平均延迟</th>
+              <th scope="col" className="num">最低–最高</th>
+              <th scope="col" className="num">超时</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.region}>
+                <td className="font-semibold text-text">{regionLabel(r.region)}</td>
+                <td className="num">{r.nodes}</td>
+                <td className="num">{ms(r.avgMs)}</td>
+                <td className="num">{r.minMs !== null && r.maxMs !== null ? `${r.minMs}–${r.maxMs} ms` : NO_READING}</td>
+                <td className={`num ${r.nodes - r.responded ? "text-warning" : ""}`}>{r.nodes - r.responded}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      {test.timeoutNodes.length ? <p className="mt-2 text-xs leading-5 text-warning">超时：{test.timeoutNodes.join("、")}</p> : null}
+    </>
+  );
+}
+
+/** 测速网站测试：每个测速服务器一行 */
+function SpeedTestBody({ test }: { test: SpeedTestRecord }) {
+  const mbps = (v: number | null) => (v === null ? NO_READING : `${formatNumber(v, Number.isInteger(v) ? 0 : 1)}`);
+  return (
+    <div className="table-wrap mt-4">
+      <table className="data-table">
+        <caption className="sr-only">各测速服务器的下载、上传与延迟</caption>
+        <thead>
+          <tr>
+            <th scope="col">地区</th>
+            <th scope="col" className="num">下载 Mbps</th>
+            <th scope="col" className="num">上传 Mbps</th>
+            <th scope="col" className="num">延迟</th>
+            <th scope="col" className="num">丢包</th>
+          </tr>
+        </thead>
+        <tbody>
+          {test.servers.map((s) => (
+            <tr key={`${s.region}-${s.location}`}>
+              <td className="font-semibold text-text">{regionLabel(s.region)}</td>
+              <td className="num">{mbps(s.downloadMbps)}</td>
+              <td className="num">{mbps(s.uploadMbps)}</td>
+              <td className="num">{ms(s.latencyMs)}</td>
+              <td className={`num ${s.lossPct === null ? "no-data" : ""}`}>{s.lossPct === null ? "未测出" : `${s.lossPct}%`}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 /**
  * 一条实测记录的卡片：头部是记录名称与测试方，随后是测试条件，主体按记录类型渲染。
  * 记录名称与记录页同源（fieldTestLabel）：解锁检测按实际检测的服务命名。
@@ -228,7 +307,7 @@ export function FieldTestCard({ test, brandName }: { test: FieldTest; brandName:
         <span className={test.conductedBy === "site" ? "badge-success" : "badge-warning"}>{TEST_CONDUCTOR_LABEL[test.conductedBy]}</span>
       </div>
       <dl className="mt-3 grid gap-x-6 gap-y-1.5 text-xs leading-5 sm:grid-cols-2">
-        <Meta label="测试时间">{test.testedAt ? `${formatDateTime(test.testedAt)}（北京时间）` : NO_READING}</Meta>
+        <Meta label="测试时间">{test.testedAt ? (testedPeriodText(test) ?? `${formatDateTime(test.testedAt)}（北京时间）`) : NO_READING}</Meta>
         <Meta label="工具">{test.testTool}</Meta>
         <Meta label="测试网络">{test.testNetwork ?? NO_READING}</Meta>
         {test.clientApp || test.protocol ? <Meta label="客户端与协议">{[test.clientApp, test.protocol].filter(Boolean).join(" · ")}</Meta> : null}
@@ -240,12 +319,14 @@ export function FieldTestCard({ test, brandName }: { test: FieldTest; brandName:
       {test.kind === "node_unlock" ? <NodeUnlockBody test={test} /> : null}
       {test.kind === "connectivity" ? <ConnectivityBody test={test} /> : null}
       {test.kind === "exit_ip" ? <ExitIpBody test={test} /> : null}
+      {test.kind === "region_latency" ? <RegionLatencyBody test={test} /> : null}
+      {test.kind === "speed_test" ? <SpeedTestBody test={test} /> : null}
       {test.notes ? <p className="mt-3 text-xs leading-5 text-muted">{test.notes}</p> : null}
       {test.status === "published" ? (
         <p className="mt-4">
           <Link href={`/speedtests/${fieldTestSlug(test.id)}/`} prefetch={false} className="link-inline text-sm">
-            {"nodes" in test ? "查看逐节点读数与完整记录" : "查看完整记录"}
-            <span className="sr-only">{`：${fieldTestName(test, brandName)}${test.testedAt ? `（${test.testedAt.slice(0, 10)}）` : ""}`}</span>
+            {"nodes" in test ? "查看逐节点读数与完整记录" : test.evidence.some((e) => e.path?.startsWith("/evidence/")) ? "查看测速图与完整记录" : "查看完整记录"}
+            <span className="sr-only">{`：${fieldTestName(test, brandName)}${test.testedAt ? `（${testedDateText(test)}）` : ""}`}</span>
           </Link>
         </p>
       ) : null}

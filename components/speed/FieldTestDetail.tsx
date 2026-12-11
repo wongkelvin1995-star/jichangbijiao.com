@@ -17,7 +17,9 @@ import {
   fieldTestWhen,
   formatSpeed,
   isUnlocked,
+  regionsPresent,
   summarizeBatchByRegion,
+  testedPeriodText,
   summarizeLatencyByRegion,
   summarizeUnlockByRegion,
   toMbps,
@@ -36,6 +38,8 @@ import type {
   NodeLatencyTest,
   NodeUnlockTest,
   RegionCode,
+  RegionLatencyTest,
+  SpeedTestRecord,
   TestConductor,
 } from "@/lib/types";
 
@@ -67,7 +71,13 @@ function joinCn(prefix: string, s: string): string {
 }
 
 function nodeCountOf(test: FieldTest): number | null {
+  if (test.kind === "region_latency") return test.regions.reduce((n, r) => n + r.nodes, 0);
   return "nodes" in test ? test.nodes.length : null;
+}
+
+/** 站内保存的凭证图片（public/evidence/ 下），记录页直接显示 */
+function evidenceImages(test: FieldTest) {
+  return test.evidence.filter((e) => e.path && /^\/evidence\/.+\.(webp|png|jpe?g)$/i.test(e.path));
 }
 
 /** 线路带宽（Gbps）：从测试线路文字里读出来，读不出返回 null */
@@ -484,11 +494,139 @@ function ExitIpBody({ test }: { test: ExitIpTest }) {
   );
 }
 
+function RegionLatencyBody({ test }: { test: RegionLatencyTest }) {
+  const rows = regionsPresent(test.regions).map((code) => test.regions.find((r) => r.region === code)!);
+  const caption = `数据来源：${TEST_CONDUCTOR_LABEL[test.conductedBy]}。图上只给出各地区的平均、最低与最高延迟，没有逐节点读数。`;
+  const data: RegionBarDatum[] = rows.map((r) => ({ label: regionLabel(r.region), value: r.avgMs, detail: `${r.nodes} 个节点` }));
+  return (
+    <>
+      <RegionBars title="各地区平均延迟（ms）" unit="ms" data={data} caption={caption} />
+
+      <h3 className="mt-8 text-base font-semibold text-text">各地区汇总</h3>
+      <div className="table-wrap mt-3">
+        <table className="data-table">
+          <caption className="sr-only">各地区节点延迟汇总</caption>
+          <thead>
+            <tr>
+              <th scope="col">地区</th>
+              <th scope="col" className="num">
+                节点数
+              </th>
+              <th scope="col" className="num">
+                有读数
+              </th>
+              <th scope="col" className="num">
+                平均延迟
+              </th>
+              <th scope="col" className="num">
+                最低
+              </th>
+              <th scope="col" className="num">
+                最高
+              </th>
+              <th scope="col" className="num">
+                超时
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.region}>
+                <td className="font-semibold text-text">{regionLabel(r.region)}</td>
+                <td className="num">{r.nodes}</td>
+                <td className="num">{r.responded}</td>
+                <td className="num font-semibold">{ms(r.avgMs)}</td>
+                <td className="num">{ms(r.minMs)}</td>
+                <td className="num">{ms(r.maxMs)}</td>
+                <td className={`num ${r.nodes - r.responded ? "text-warning" : ""}`}>{r.nodes - r.responded}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <ScrollHint />
+      {test.timeoutNodes.length ? <p className="mt-2 text-sm leading-6 text-warning">超时的节点：{test.timeoutNodes.join("、")}。</p> : null}
+      {test.sampleNodes?.length ? (
+        <>
+          <h3 className="mt-8 text-base font-semibold text-text">图上列出的部分节点</h3>
+          <p className="mt-1 text-xs leading-5 text-muted">只是图上举例的 {test.sampleNodes.length} 个节点，不是全部节点。</p>
+          <ul className="mt-3 grid grid-cols-2 gap-x-6 gap-y-1 text-sm sm:grid-cols-3 lg:grid-cols-4">
+            {test.sampleNodes.map((n) => (
+              <li key={n.name} className="flex items-center justify-between gap-3 border-b border-border/50 py-1.5">
+                <span className="min-w-0 truncate text-slate-200">{n.name}</span>
+                <span className="tnum shrink-0 text-muted">{ms(n.latencyMs)}</span>
+              </li>
+            ))}
+          </ul>
+        </>
+      ) : null}
+    </>
+  );
+}
+
+function SpeedTestBody({ test }: { test: SpeedTestRecord }) {
+  const mbps = (v: number | null) => (v === null ? NO_READING : `${formatNumber(v, Number.isInteger(v) ? 0 : 1)} Mbps`);
+  const pct = (v: number | null) => (v === null ? "未测出" : `${formatNumber(v, Number.isInteger(v) ? 0 : 1)}%`);
+  const caption = `数据来源：${TEST_CONDUCTOR_LABEL[test.conductedBy]}。速度为测速网站给出的读数。`;
+  const down: RegionBarDatum[] = test.servers.map((s) => ({ label: regionLabel(s.region), value: s.downloadMbps, detail: s.location }));
+  return (
+    <>
+      <RegionBars title="各测速服务器下载速度（Mbps）" unit="Mbps" data={down} caption={caption} />
+      <div className="table-wrap mt-6">
+        <table className="data-table">
+          <caption className="sr-only">各测速服务器的下载、上传、延迟、抖动与丢包</caption>
+          <thead>
+            <tr>
+              <th scope="col">地区</th>
+              <th scope="col">服务器</th>
+              <th scope="col" className="num">
+                下载
+              </th>
+              <th scope="col" className="num">
+                上传
+              </th>
+              <th scope="col" className="num">
+                延迟
+              </th>
+              <th scope="col" className="num">
+                抖动
+              </th>
+              <th scope="col" className="num">
+                丢包
+              </th>
+              <th scope="col" className="num">
+                时间
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {test.servers.map((s) => (
+              <tr key={`${s.region}-${s.location}`}>
+                <td className="font-semibold text-text">{regionLabel(s.region)}</td>
+                <td className="text-slate-200">{s.location}</td>
+                <td className="num font-semibold">{mbps(s.downloadMbps)}</td>
+                <td className="num">{mbps(s.uploadMbps)}</td>
+                <td className="num">{ms(s.latencyMs)}</td>
+                <td className="num">{ms(s.jitterMs)}</td>
+                <td className={`num ${s.lossPct === null ? "no-data" : ""}`}>{pct(s.lossPct)}</td>
+                <td className="num text-muted">{s.testedAt?.match(/T(\d{2}:\d{2})/)?.[1] ?? NO_READING}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <ScrollHint />
+    </>
+  );
+}
+
 function TestData({ test }: { test: FieldTest }) {
   if (test.kind === "node_batch") return <NodeBatchBody test={test} />;
   if (test.kind === "node_latency") return <NodeLatencyBody test={test} />;
   if (test.kind === "node_unlock") return <NodeUnlockBody test={test} />;
   if (test.kind === "connectivity") return <ConnectivityBody test={test} />;
+  if (test.kind === "region_latency") return <RegionLatencyBody test={test} />;
+  if (test.kind === "speed_test") return <SpeedTestBody test={test} />;
   return <ExitIpBody test={test} />;
 }
 
@@ -504,6 +642,8 @@ const READING_NOTE: Record<FieldTestKind, string> = {
   node_latency: "延迟是客户端对节点做一次测试的往返时间，超时记为无读数；延迟低不代表速度快。",
   connectivity: "能打开不等于地区解锁，客户端的分流规则也可能让部分网站直连、不经过节点。",
   exit_ip: "出口位置、ASN 与所属网络都是检测工具的读数，位置来自 IP 库，不一定是服务器的物理位置。",
+  region_latency: "这类记录只有各地区的平均、最低与最高延迟，是客户端延迟测试的汇总，不等于下载速度，也不说明长期在线率；超时节点不计入平均值。",
+  speed_test: "测速网站的读数反映测试那一刻、经那个节点到测速服务器的速度，受测试者自己的宽带上限影响；延迟是到测速服务器的往返时间。",
 };
 
 // ---------- 页面 ----------
@@ -580,7 +720,7 @@ export function FieldTestDetail({ test, brand, publishedAt, modifiedAt, icon = n
         title={heading}
         description={
           <>
-            {date ? `${formatDateTime(test.testedAt)}（北京时间）` : "测试时间未公开"} ·{" "}
+            {date ? (testedPeriodText(test) ?? `${formatDateTime(test.testedAt)}（北京时间）`) : "测试时间未公开"} ·{" "}
             <span className={isSite ? "text-success" : "text-warning"}>{TEST_CONDUCTOR_LABEL[test.conductedBy]}</span>
             {test.isExample ? (
               <>
@@ -648,17 +788,19 @@ export function FieldTestDetail({ test, brand, publishedAt, modifiedAt, icon = n
         <section aria-labelledby="summary">
           <SectionTitle id="summary">测试条件</SectionTitle>
           <dl className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            <SummaryCard label="测试时间" value={date ? `${formatDateTime(test.testedAt)}（北京时间）` : null} />
+            <SummaryCard label="测试时间" value={date ? (testedPeriodText(test) ?? `${formatDateTime(test.testedAt)}（北京时间）`) : null} />
             <SummaryCard label="工具" value={test.testTool} />
             <SummaryCard label={lineLabel} value={test.testNetwork} />
             <SummaryCard label="客户端与协议" value={[test.clientApp, test.protocol].filter(Boolean).join(" · ") || null} />
             {nodeCount !== null ? <SummaryCard label="节点数" value={`${nodeCount} 个`} numeric /> : null}
+            {test.kind === "speed_test" ? <SummaryCard label="测速服务器" value={`${test.servers.length} 个`} numeric /> : null}
             {test.kind === "connectivity" && test.via ? <SummaryCard label="检测出口" value={test.via} /> : null}
             <SummaryCard label="凭证" value={evidence || null} />
           </dl>
           {test.notes ? <p className="mt-3 text-sm leading-6 text-muted">{test.notes}</p> : null}
           {/* 地区对照：记录里的节点地区与品牌资料列出的地区（审计 CC-20） */}
           {"nodes" in test ? <RecordRegionDiffNote nodes={test.nodes} profileRegions={brand.regions ?? null} /> : null}
+          {test.kind === "region_latency" ? <RecordRegionDiffNote nodes={test.regions} profileRegions={brand.regions ?? null} /> : null}
         </section>
 
         <section aria-labelledby="data" className="min-w-0">
@@ -667,6 +809,31 @@ export function FieldTestDetail({ test, brand, publishedAt, modifiedAt, icon = n
             <TestData test={test} />
           </div>
         </section>
+
+        {/* 品牌方交来的汇总图：放在数据表之后，图下写明来源与本站做过的裁剪（2026-12-11） */}
+        {evidenceImages(test).length ? (
+          <section aria-labelledby="evidence-image" className="min-w-0">
+            <SectionTitle id="evidence-image">{isSite ? "测试截图" : `${CONDUCTOR_WHO[test.conductedBy]}提供的测速图`}</SectionTitle>
+            {evidenceImages(test).map((e) => (
+              <figure key={e.path} className="mt-4 max-w-3xl">
+                {/* 静态导出没有图片优化服务，直接用 img；给出宽高，加载前预留位置 */}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={e.path!}
+                  alt={`${fieldTestName(test, brand.name)}（${TEST_CONDUCTOR_LABEL[test.conductedBy]}）`}
+                  width={e.width ?? undefined}
+                  height={e.height ?? undefined}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-auto w-full rounded-[var(--radius-card)] border border-border"
+                />
+                <figcaption className="mt-2 text-xs leading-5 text-muted">
+                  {TEST_CONDUCTOR_LABEL[test.conductedBy]}。{e.note ?? ""}
+                </figcaption>
+              </figure>
+            ))}
+          </section>
+        ) : null}
 
         {/* 读数说明：一句读法加指南与方法页链接；方法页的链接文字用它的 H1，实测暂停期间不叫「测试方法」（审计 TS-12、KW-09） */}
         <section aria-labelledby="how-to-read">

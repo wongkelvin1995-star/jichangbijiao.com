@@ -17,6 +17,8 @@ export const FIELD_TEST_KIND_LABEL: Record<FieldTestKind, string> = {
   node_unlock: "节点解锁检测",
   connectivity: "常用服务连通性",
   exit_ip: "出口 IP 检测",
+  region_latency: "节点延迟汇总",
+  speed_test: "测速网站测试",
 };
 
 /** 解锁检测按实际检测的服务类别命名，两类都测了才写「流媒体与 AI」；类别怎么判断见 lib/field-tests.ts 的 unlockScope */

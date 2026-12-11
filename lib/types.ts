@@ -342,8 +342,12 @@ export interface Plan {
 
 export interface SpeedTestEvidence {
   type: "screenshot" | "log" | "csv" | "video";
+  /** 站内图片地址（/evidence/...）时，记录页会显示这张图；其他值只作记录 */
   path?: string | null;
   note?: string | null;
+  /** 图片的像素尺寸，显示时预留位置用 */
+  width?: number | null;
+  height?: number | null;
 }
 
 export interface SpeedTest {
@@ -392,9 +396,11 @@ export type TestConductor = "site" | "brand" | "third_party";
  *  node_unlock  节点流媒体 / AI 解锁检测（逐节点）
  *  connectivity 常用服务连通性（网站能否打开，不等于解锁）
  *  exit_ip      出口 IP 检测（位置、ASN、IP 属性标签）
+ *  region_latency 地区延迟汇总（只有各地区的节点数、平均 / 最低 / 最高延迟与超时节点，没有逐节点读数；2026-12-11 起）
+ *  speed_test   测速网站测试（Cloudflare Speed Test 等：逐个测速服务器的下载、上传、延迟、抖动与丢包；2026-12-11 起）
  * 这些记录目前都不参与评分。
  */
-export type FieldTestKind = "node_latency" | "node_batch" | "node_unlock" | "connectivity" | "exit_ip";
+export type FieldTestKind = "node_latency" | "node_batch" | "node_unlock" | "connectivity" | "exit_ip" | "region_latency" | "speed_test";
 
 interface FieldTestBase {
   id: string;
@@ -402,6 +408,13 @@ interface FieldTestBase {
   conductedBy: TestConductor;
   /** 测试时间（ISO，含时区）；草稿可为空，公开时必填 */
   testedAt: string | null;
+  /**
+   * 测试日期只知道一个范围时（品牌方只说了「11 月 29 日到 12 月 5 日之间」）：testedAt 写范围的第一天，这里写最后一天（YYYY-MM-DD）。
+   * 页面上写成「2026-11-29 至 12-05 之间」，不写成某一天；记录的新旧按 testedAt（较早的那天）算，偏保守。
+   */
+  testedDateTo?: string | null;
+  /** 测试持续到几点（HH:mm，北京时间），例如图上写「01:00 - 02:00」时 testedAt 的时刻写 01:00，这里写 02:00 */
+  testedTimeTo?: string | null;
   /**
    * 本站收录（首次公开）这份记录的日期，YYYY-MM-DD（北京时间），由导入脚本按收录它的更新记录写入。
    * 记录页 WebPage 的 datePublished 与 lastmod 的起点用它；testedAt 只作为页面上的「测试时间」（审计 TS-05）。
@@ -496,7 +509,49 @@ export interface ExitIpTest extends FieldTestBase {
   purity?: string | null;
 }
 
-export type FieldTest = NodeLatencyTest | NodeBatchTest | NodeUnlockTest | ConnectivityTest | ExitIpTest;
+/** 地区延迟汇总的一行：按图上的写法照录，不从别处推算 */
+export interface RegionLatencyRow {
+  region: RegionCode;
+  /** 这个地区的节点数 */
+  nodes: number;
+  /** 有延迟读数的节点数；其余为超时 */
+  responded: number;
+  /** 平均 / 最低 / 最高延迟（ms），只算有读数的节点；全部超时时为 null */
+  avgMs: number | null;
+  minMs: number | null;
+  maxMs: number | null;
+}
+
+export interface RegionLatencyTest extends FieldTestBase {
+  kind: "region_latency";
+  regions: RegionLatencyRow[];
+  /** 超时节点的名称，按图上的写法 */
+  timeoutNodes: string[];
+  /** 图上另外列出的个别节点读数（例如「低延迟节点参考」），只是举例，不是全部节点 */
+  sampleNodes?: NodeLatencyReading[];
+}
+
+/** 测速网站对一个服务器的测试结果 */
+export interface SpeedTestServer {
+  region: RegionCode;
+  /** 测速服务器所在地，按工具的写法，例如「Singapore」「Salt Lake City」 */
+  location: string;
+  /** 这一项的测试时间（ISO，含时区）；没有单独写明时为 null */
+  testedAt: string | null;
+  downloadMbps: number | null;
+  uploadMbps: number | null;
+  latencyMs: number | null;
+  jitterMs: number | null;
+  /** 丢包率（%）；工具没有测出时为 null */
+  lossPct: number | null;
+}
+
+export interface SpeedTestRecord extends FieldTestBase {
+  kind: "speed_test";
+  servers: SpeedTestServer[];
+}
+
+export type FieldTest = NodeLatencyTest | NodeBatchTest | NodeUnlockTest | ConnectivityTest | ExitIpTest | RegionLatencyTest | SpeedTestRecord;
 
 export interface Comparison {
   id: string;

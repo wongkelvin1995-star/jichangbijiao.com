@@ -28,7 +28,7 @@ import plansJson from "../data/plans.json";
 import { AFFILIATE_REL, officialIsAffiliate, purchaseDiffersFromOfficial } from "../lib/affiliate";
 import { deviceLimitSummary, regionCountNote } from "../lib/brand-display";
 import { airportSuffix, brandAirportName, joinCjk } from "../lib/cjk-spacing";
-import { fieldTestName, fieldTestSlug } from "../lib/field-tests";
+import { fieldTestName, fieldTestSlug, testedDateText } from "../lib/field-tests";
 import { NO_DATA_LABEL } from "../lib/format";
 import { fieldTestSchema } from "../lib/schemas";
 import { FIELD_TEST_POLICY } from "../lib/scoring";
@@ -338,8 +338,10 @@ describe("测速卡片 FieldTestCard：品牌页只放分地区汇总（审计 C
       assert.ok(!html.includes("<details"), t.id);
       // 脱离 Next 渲染时 Link 会去掉结尾的 /（构建时按 trailingSlash 配置补上），这里两种都认
       assert.match(html, new RegExp(`href="/speedtests/${fieldTestSlug(t.id)}/?"`), t.id);
-      assert.ok(html.includes("nodes" in t ? "查看逐节点读数与完整记录" : "查看完整记录"), t.id);
-      assert.ok(html.includes(`：${fieldTestName(t, name)}（${t.testedAt?.slice(0, 10)}）`), t.id);
+      const hasImage = t.evidence.some((e) => e.path?.startsWith("/evidence/"));
+      assert.ok(html.includes("nodes" in t ? "查看逐节点读数与完整记录" : hasImage ? "查看测速图与完整记录" : "查看完整记录"), t.id);
+      // 日期：只有一天时写那一天，只知道范围时写范围（2026-12-11 起）
+      assert.ok(html.includes(`：${fieldTestName(t, name)}（${testedDateText(t)}）`), t.id);
     }
   });
 });

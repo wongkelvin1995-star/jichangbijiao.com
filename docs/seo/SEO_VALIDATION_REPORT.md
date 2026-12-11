@@ -1,7 +1,7 @@
 # SEO_VALIDATION_REPORT — 自动验收结果
 
 - 生成：2026-12-11，`node scripts/seo-validate.mjs`（读构建产物 out/，不联网）
-- 页面：89 个 HTML，其中可收录 87 个；sitemap 87 个网址
+- 页面：95 个 HTML，其中可收录 93 个；sitemap 93 个网址
 - 结果：21 / 21 项通过
 
 | 分组 | 检查项 | 结果 |

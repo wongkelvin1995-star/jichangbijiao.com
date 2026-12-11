@@ -8426,7 +8426,7 @@
     "brandId": "lingdongyun",
     "kind": "node_latency",
     "conductedBy": "brand",
-    "testedAt": "2026-11-29",
+    "testedAt": "2026-11-29T20:00:00+08:00",
     "publishedAt": "2026-12-01",
     "testTool": "灵动云官方客户端内置延迟测试",
     "testNetwork": "广东广州，中国电信家庭宽带（光纤），品牌方填报",
@@ -8737,12 +8737,15 @@
     "evidence": [
       {
         "type": "screenshot",
-        "path": null,
-        "note": "灵动云提供的汇总图（按客户端截图重新排版），原始截图未提供"
+        "path": "/evidence/field-tests/lingdongyun-node-latency-2026-11-29.webp",
+        "note": "灵动云提供的汇总图（按官方客户端截图重新排版，不是原始截图）。本站裁去了图上的「时段使用匹配与适合购买人群建议」（品牌方的评价），并去掉了图上的外站标识；测量数字未改动。",
+        "width": 1874,
+        "height": 1590
       }
     ],
-    "notes": "图上注明：已去除重复截图、自动选择、故障转移和 DIRECT，只统计可读延迟的实际节点。客户端延迟不等于下载速度、长期可用率或真实跨境往返延迟；测试方法与环境本站没有独立核实。图上只有日期，没有具体时间。",
-    "status": "published"
+    "notes": "图上注明：已去除重复截图、自动选择、故障转移和 DIRECT，只统计可读延迟的实际节点。客户端延迟不等于下载速度、长期可用率或真实跨境往返延迟；测试方法与环境本站没有独立核实。测试时段北京时间 20:00–21:00 由站长 2026-12-11 确认（最初转交的图只写了日期）。",
+    "status": "published",
+    "testedTimeTo": "21:00"
   },
   {
     "id": "ft-lingdongyun-connectivity-2026-11-30",
@@ -8868,6 +8871,588 @@
       }
     ],
     "notes": "只代表这一次、经新加坡出口能否连通，不代表每个节点、每个时段、每个账号都可用，也不等于能使用付费功能。图上没有逐项延迟。同一张图里的宽带速度读数与品牌方评价没有收录。",
+    "status": "published"
+  },
+  {
+    "id": "ft-muguang-jiasu-region-latency-2026-11-29-12-05",
+    "brandId": "muguang-jiasu",
+    "kind": "region_latency",
+    "conductedBy": "brand",
+    "testedAt": "2026-11-29T01:00:00+08:00",
+    "testedDateTo": "2026-12-05",
+    "testedTimeTo": "02:00",
+    "publishedAt": "2026-12-11",
+    "testTool": "客户端节点延迟测试（图上未写明工具名称）",
+    "testNetwork": "中国大陆家庭宽带（具体地区、运营商与带宽未提供），品牌方填报",
+    "clientApp": null,
+    "protocol": null,
+    "regions": [
+      {
+        "region": "JP",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 44.5,
+        "minMs": 42,
+        "maxMs": 50
+      },
+      {
+        "region": "TW",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 61.2,
+        "minMs": 59,
+        "maxMs": 63
+      },
+      {
+        "region": "HK",
+        "nodes": 20,
+        "responded": 20,
+        "avgMs": 70.8,
+        "minMs": 68,
+        "maxMs": 87
+      },
+      {
+        "region": "SG",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 80.4,
+        "minMs": 77,
+        "maxMs": 85
+      },
+      {
+        "region": "US",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 103.1,
+        "minMs": 97,
+        "maxMs": 110
+      }
+    ],
+    "timeoutNodes": [],
+    "sampleNodes": [
+      {
+        "region": "JP",
+        "name": "日本01",
+        "latencyMs": 42
+      },
+      {
+        "region": "JP",
+        "name": "日本06",
+        "latencyMs": 42
+      },
+      {
+        "region": "JP",
+        "name": "日本08",
+        "latencyMs": 42
+      },
+      {
+        "region": "JP",
+        "name": "日本09",
+        "latencyMs": 42
+      },
+      {
+        "region": "JP",
+        "name": "日本04",
+        "latencyMs": 45
+      },
+      {
+        "region": "JP",
+        "name": "日本05",
+        "latencyMs": 45
+      },
+      {
+        "region": "JP",
+        "name": "日本07",
+        "latencyMs": 45
+      },
+      {
+        "region": "JP",
+        "name": "日本02",
+        "latencyMs": 46
+      },
+      {
+        "region": "US",
+        "name": "美国03",
+        "latencyMs": 110
+      },
+      {
+        "region": "US",
+        "name": "美国07",
+        "latencyMs": 107
+      },
+      {
+        "region": "US",
+        "name": "美国10",
+        "latencyMs": 105
+      },
+      {
+        "region": "US",
+        "name": "美国04",
+        "latencyMs": 104
+      },
+      {
+        "region": "US",
+        "name": "美国08",
+        "latencyMs": 104
+      }
+    ],
+    "notes": "图上写明测试时段为北京时间 01:00–02:00；测试日期品牌方只说明在 2026-11-29 至 2026-12-05 之间。延迟为客户端测试读数，不等于下载速度、长期在线率或真实跨境往返延迟；平均延迟只统计有读数的节点。图上另有自动选择、故障转移与 DIRECT 三项读数，不是节点，没有收录。",
+    "status": "published",
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": "/evidence/field-tests/muguang-jiasu-region-latency-2026-11-29-12-05.webp",
+        "note": "品牌方提供的汇总图，按原套餐的测试截图重新整理，不是原始截图。本站裁去了图上的「时段使用匹配与适合购买人群建议」（品牌方的评价），并去掉了图上的外站标识；测量数字与图上的说明未改动。",
+        "width": 1327,
+        "height": 1596
+      }
+    ]
+  },
+  {
+    "id": "ft-yinxingren-region-latency-2026-11-29-12-05",
+    "brandId": "yinxingren",
+    "kind": "region_latency",
+    "conductedBy": "brand",
+    "testedAt": "2026-11-29T07:00:00+08:00",
+    "testedDateTo": "2026-12-05",
+    "testedTimeTo": "08:00",
+    "publishedAt": "2026-12-11",
+    "testTool": "客户端节点延迟测试（图上未写明工具名称）",
+    "testNetwork": "中国大陆家庭宽带（具体地区、运营商与带宽未提供），品牌方填报",
+    "clientApp": null,
+    "protocol": "VLESS（图上标注）",
+    "regions": [
+      {
+        "region": "JP",
+        "nodes": 10,
+        "responded": 8,
+        "avgMs": 54.1,
+        "minMs": 53,
+        "maxMs": 55
+      },
+      {
+        "region": "HK",
+        "nodes": 20,
+        "responded": 20,
+        "avgMs": 66,
+        "minMs": 65,
+        "maxMs": 68
+      },
+      {
+        "region": "TW",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 70.1,
+        "minMs": 67,
+        "maxMs": 78
+      },
+      {
+        "region": "SG",
+        "nodes": 10,
+        "responded": 9,
+        "avgMs": 73.4,
+        "minMs": 72,
+        "maxMs": 75
+      },
+      {
+        "region": "US",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 110.6,
+        "minMs": 109,
+        "maxMs": 114
+      }
+    ],
+    "timeoutNodes": [
+      "日本04",
+      "日本05",
+      "新加坡08"
+    ],
+    "notes": "图上写明测试时段为北京时间 07:00–08:00；测试日期品牌方只说明在 2026-11-29 至 2026-12-05 之间。延迟为客户端测试读数，不等于下载速度、长期在线率或真实跨境往返延迟；平均延迟只统计有读数的节点。图上另有自动选择、故障转移与 DIRECT 三项读数，不是节点，没有收录。图上注明：节点名称带 IEPL 字样不代表线路经过独立核验。",
+    "status": "published",
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": "/evidence/field-tests/yinxingren-region-latency-2026-11-29-12-05.webp",
+        "note": "品牌方提供的汇总图，按原套餐的测试截图重新整理，不是原始截图。本站裁去了图上的「时段使用匹配与适合购买人群建议」（品牌方的评价），并去掉了图上的外站标识；测量数字与图上的说明未改动。",
+        "width": 1331,
+        "height": 1570
+      }
+    ]
+  },
+  {
+    "id": "ft-feimaoyun-region-latency-2026-11-29-12-05",
+    "brandId": "feimaoyun",
+    "kind": "region_latency",
+    "conductedBy": "brand",
+    "testedAt": "2026-11-29T11:00:00+08:00",
+    "testedDateTo": "2026-12-05",
+    "testedTimeTo": "12:00",
+    "publishedAt": "2026-12-11",
+    "testTool": "客户端节点延迟测试（图上未写明工具名称）",
+    "testNetwork": "中国大陆家庭宽带（具体地区、运营商与带宽未提供），品牌方填报",
+    "clientApp": null,
+    "protocol": "VLESS（图上标注）",
+    "regions": [
+      {
+        "region": "JP",
+        "nodes": 5,
+        "responded": 4,
+        "avgMs": 44,
+        "minMs": 43,
+        "maxMs": 46
+      },
+      {
+        "region": "TW",
+        "nodes": 3,
+        "responded": 3,
+        "avgMs": 57.3,
+        "minMs": 57,
+        "maxMs": 58
+      },
+      {
+        "region": "HK",
+        "nodes": 1,
+        "responded": 1,
+        "avgMs": 70,
+        "minMs": 70,
+        "maxMs": 70
+      },
+      {
+        "region": "SG",
+        "nodes": 5,
+        "responded": 5,
+        "avgMs": 79.6,
+        "minMs": 77,
+        "maxMs": 81
+      },
+      {
+        "region": "US",
+        "nodes": 5,
+        "responded": 5,
+        "avgMs": 99.8,
+        "minMs": 98,
+        "maxMs": 102
+      }
+    ],
+    "timeoutNodes": [
+      "日本高级-IEPL03"
+    ],
+    "notes": "图上写明测试时段为北京时间 11:00–12:00；测试日期品牌方只说明在 2026-11-29 至 2026-12-05 之间。延迟为客户端测试读数，不等于下载速度、长期在线率或真实跨境往返延迟；平均延迟只统计有读数的节点。图上另有自动选择、故障转移与 DIRECT 三项读数，不是节点，没有收录。图上注明：节点名称带 IEPL 字样不代表线路经过独立核验。",
+    "status": "published",
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": "/evidence/field-tests/feimaoyun-region-latency-2026-11-29-12-05.webp",
+        "note": "品牌方提供的汇总图，按原套餐的测试截图重新整理，不是原始截图。本站裁去了图上的「时段使用匹配与适合购买人群建议」（品牌方的评价），并去掉了图上的外站标识；测量数字与图上的说明未改动。",
+        "width": 1398,
+        "height": 1547
+      }
+    ]
+  },
+  {
+    "id": "ft-tiziyun-region-latency-2026-11-29-12-05",
+    "brandId": "tiziyun",
+    "kind": "region_latency",
+    "conductedBy": "brand",
+    "testedAt": "2026-11-29T14:00:00+08:00",
+    "testedDateTo": "2026-12-05",
+    "testedTimeTo": "15:00",
+    "publishedAt": "2026-12-11",
+    "testTool": "客户端节点延迟测试（图上未写明工具名称）",
+    "testNetwork": "中国大陆家庭宽带（具体地区、运营商与带宽未提供），品牌方填报",
+    "clientApp": null,
+    "protocol": null,
+    "regions": [
+      {
+        "region": "TW",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 60.1,
+        "minMs": 57,
+        "maxMs": 66
+      },
+      {
+        "region": "SG",
+        "nodes": 8,
+        "responded": 8,
+        "avgMs": 78.9,
+        "minMs": 75,
+        "maxMs": 82
+      },
+      {
+        "region": "HK",
+        "nodes": 20,
+        "responded": 20,
+        "avgMs": 84.8,
+        "minMs": 68,
+        "maxMs": 207
+      },
+      {
+        "region": "US",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 100,
+        "minMs": 97,
+        "maxMs": 105
+      },
+      {
+        "region": "JP",
+        "nodes": 1,
+        "responded": 0,
+        "avgMs": null,
+        "minMs": null,
+        "maxMs": null
+      }
+    ],
+    "timeoutNodes": [
+      "日本01"
+    ],
+    "sampleNodes": [
+      {
+        "region": "TW",
+        "name": "台湾09",
+        "latencyMs": 57
+      },
+      {
+        "region": "TW",
+        "name": "台湾01",
+        "latencyMs": 58
+      },
+      {
+        "region": "TW",
+        "name": "台湾08",
+        "latencyMs": 58
+      },
+      {
+        "region": "TW",
+        "name": "台湾04",
+        "latencyMs": 59
+      },
+      {
+        "region": "TW",
+        "name": "台湾05",
+        "latencyMs": 59
+      },
+      {
+        "region": "TW",
+        "name": "台湾07",
+        "latencyMs": 59
+      },
+      {
+        "region": "HK",
+        "name": "香港04",
+        "latencyMs": 203
+      },
+      {
+        "region": "HK",
+        "name": "香港20",
+        "latencyMs": 207
+      }
+    ],
+    "notes": "图上写明测试时段为北京时间 14:00–15:00；测试日期品牌方只说明在 2026-11-29 至 2026-12-05 之间。延迟为客户端测试读数，不等于下载速度、长期在线率或真实跨境往返延迟；平均延迟只统计有读数的节点。图上另有自动选择、故障转移与 DIRECT 三项读数，不是节点，没有收录。图上只统计截图里名称与结果都能识别的 49 个节点（未展示的新加坡01、06 不计入）。这个分布与品牌档案的节点资料（2026-12-01，香港 13、台湾 10、日本 10、新加坡 10、美国 7）不同，品牌档案仍按 2026-12-01 的资料。",
+    "status": "published",
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": "/evidence/field-tests/tiziyun-region-latency-2026-11-29-12-05.webp",
+        "note": "品牌方提供的汇总图，按原套餐的测试截图重新整理，不是原始截图。本站裁去了图上的「时段使用匹配与适合购买人群建议」（品牌方的评价），并去掉了图上的外站标识；测量数字与图上的说明未改动。",
+        "width": 1333,
+        "height": 1592
+      }
+    ]
+  },
+  {
+    "id": "ft-flyv-region-latency-2026-11-29-12-05",
+    "brandId": "flyv",
+    "kind": "region_latency",
+    "conductedBy": "brand",
+    "testedAt": "2026-11-29T17:00:00+08:00",
+    "testedDateTo": "2026-12-05",
+    "testedTimeTo": "18:00",
+    "publishedAt": "2026-12-11",
+    "testTool": "客户端节点延迟测试（图上未写明工具名称）",
+    "testNetwork": "中国大陆家庭宽带（具体地区、运营商与带宽未提供），品牌方填报",
+    "clientApp": null,
+    "protocol": null,
+    "regions": [
+      {
+        "region": "SG",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 11.3,
+        "minMs": 9,
+        "maxMs": 15
+      },
+      {
+        "region": "HK",
+        "nodes": 20,
+        "responded": 20,
+        "avgMs": 25.4,
+        "minMs": 23,
+        "maxMs": 34
+      },
+      {
+        "region": "TW",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 35.3,
+        "minMs": 31,
+        "maxMs": 38
+      },
+      {
+        "region": "JP",
+        "nodes": 10,
+        "responded": 10,
+        "avgMs": 46.8,
+        "minMs": 45,
+        "maxMs": 52
+      },
+      {
+        "region": "US",
+        "nodes": 10,
+        "responded": 9,
+        "avgMs": 99.7,
+        "minMs": 97,
+        "maxMs": 104
+      }
+    ],
+    "timeoutNodes": [
+      "美国04"
+    ],
+    "sampleNodes": [
+      {
+        "region": "SG",
+        "name": "新加坡07",
+        "latencyMs": 9
+      },
+      {
+        "region": "SG",
+        "name": "新加坡08",
+        "latencyMs": 9
+      },
+      {
+        "region": "SG",
+        "name": "新加坡04",
+        "latencyMs": 10
+      },
+      {
+        "region": "SG",
+        "name": "新加坡09",
+        "latencyMs": 10
+      },
+      {
+        "region": "SG",
+        "name": "新加坡03",
+        "latencyMs": 11
+      },
+      {
+        "region": "SG",
+        "name": "新加坡05",
+        "latencyMs": 11
+      },
+      {
+        "region": "US",
+        "name": "美国05",
+        "latencyMs": 104
+      },
+      {
+        "region": "US",
+        "name": "美国08",
+        "latencyMs": 103
+      },
+      {
+        "region": "US",
+        "name": "美国09",
+        "latencyMs": 101
+      },
+      {
+        "region": "US",
+        "name": "美国06",
+        "latencyMs": 100
+      },
+      {
+        "region": "US",
+        "name": "美国07",
+        "latencyMs": 99
+      }
+    ],
+    "notes": "图上写明测试时段为北京时间 17:00–18:00；测试日期品牌方只说明在 2026-11-29 至 2026-12-05 之间。延迟为客户端测试读数，不等于下载速度、长期在线率或真实跨境往返延迟；平均延迟只统计有读数的节点。图上另有自动选择、故障转移与 DIRECT 三项读数，不是节点，没有收录。",
+    "status": "published",
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": "/evidence/field-tests/flyv-region-latency-2026-11-29-12-05.webp",
+        "note": "品牌方提供的汇总图，按原套餐的测试截图重新整理，不是原始截图。本站裁去了图上的「时段使用匹配与适合购买人群建议」（品牌方的评价），并去掉了图上的外站标识；测量数字与图上的说明未改动。",
+        "width": 1326,
+        "height": 1535
+      }
+    ]
+  },
+  {
+    "id": "ft-lingdongyun-speed-test-2026-11-30",
+    "brandId": "lingdongyun",
+    "kind": "speed_test",
+    "conductedBy": "brand",
+    "testedAt": "2026-11-30T01:08:44+08:00",
+    "testedTimeTo": "01:15",
+    "publishedAt": "2026-12-11",
+    "testTool": "Cloudflare Speed Test",
+    "testNetwork": "广东广州，中国电信家庭宽带（光纤），品牌方填报",
+    "clientApp": null,
+    "protocol": null,
+    "servers": [
+      {
+        "region": "SG",
+        "location": "Singapore",
+        "testedAt": "2026-11-30T01:08:44+08:00",
+        "downloadMbps": 104,
+        "uploadMbps": 50.9,
+        "latencyMs": 23.2,
+        "jitterMs": 3.84,
+        "lossPct": 0
+      },
+      {
+        "region": "JP",
+        "location": "Tokyo",
+        "testedAt": "2026-11-30T01:10:56+08:00",
+        "downloadMbps": 81.4,
+        "uploadMbps": 43.4,
+        "latencyMs": 96,
+        "jitterMs": 11.8,
+        "lossPct": 0
+      },
+      {
+        "region": "US",
+        "location": "Salt Lake City",
+        "testedAt": "2026-11-30T01:13:24+08:00",
+        "downloadMbps": 57.5,
+        "uploadMbps": 47.5,
+        "latencyMs": 203,
+        "jitterMs": 8.94,
+        "lossPct": 0
+      },
+      {
+        "region": "HK",
+        "location": "Hong Kong",
+        "testedAt": "2026-11-30T01:15:25+08:00",
+        "downloadMbps": 94.7,
+        "uploadMbps": 50.4,
+        "latencyMs": 54.8,
+        "jitterMs": 6.58,
+        "lossPct": null
+      }
+    ],
+    "evidence": [
+      {
+        "type": "screenshot",
+        "path": "/evidence/field-tests/lingdongyun-speed-test-2026-11-30.webp",
+        "note": "品牌方提供的 Cloudflare Speed Test 汇总图（重新排版，不是原始截图）。本站遮去了图上的星级评分与「综合最优」「亚太稳定」「高速近节点」「极速响应」等评价标签；测量数字未改动。",
+        "width": 1851,
+        "height": 2000
+      }
+    ],
+    "notes": "下载与上传是测速网站给出的第 90 百分位读数，连接方式 IPv4；香港节点的丢包率没有测出。读数受测试者宽带上限与测试时刻影响，只代表这一次。测试日期与测试网络按灵动云 2026-12-01 的填报；同一天的另一张宽带测速图测试条件不同，没有收录。",
     "status": "published"
   }
 ]

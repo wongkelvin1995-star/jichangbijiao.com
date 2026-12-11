@@ -4,10 +4,10 @@
  * 不引用别的记录，不写解读、不下结论、不推荐；品牌方或第三方提供的记录，页面上另有「品牌方提供 · 本站未复测」的标注。
  * 纯函数，服务端组件与测试都可以直接使用。
  */
-import { formatSpeed, isUnlocked, regionsPresent, roundHalfUp, stat, summarizeBatchByRegion } from "./field-tests";
+import { formatSpeed, isUnlocked, regionsPresent, roundHalfUp, stat, summarizeBatchByRegion, testedDateText, type TestedTimeFields } from "./field-tests";
 import { RECORD_TIME_SLOT_TEXT, recordBeijingTime, recordTimeSlot } from "./record-context";
 import { regionLabel } from "./regions";
-import type { FieldTest, NodeBatchTest, NodeUnlockTest, RegionCode } from "./types";
+import type { FieldTest, NodeBatchTest, NodeUnlockTest, RegionCode, RegionLatencyTest, SpeedTestRecord } from "./types";
 
 /** 列出节点名时最多写几个，其余写「等 N 个」 */
 const MAX_NAMES = 3;
@@ -31,8 +31,9 @@ function ms(v: number): string {
   return `${Number.isInteger(v) ? v : roundHalfUp(v, 1)} ms`;
 }
 
-/** 测试日期（北京时间）；没有测试时间时写「日期未公开」 */
-function dateOf(testedAt: string | null): string {
+/** 测试日期（北京时间）；只知道范围时写范围；没有测试时间时写「日期未公开」 */
+function dateOf(testedAt: string | null, t?: TestedTimeFields): string {
+  if (t?.testedDateTo) return testedDateText(t) ?? "日期未公开";
   return recordBeijingTime(testedAt)?.date ?? "日期未公开";
 }
 
@@ -44,12 +45,71 @@ function distribution(nodes: readonly { region: RegionCode }[]): string {
 }
 
 /** 测试时间与时段：日期与时刻按北京时间（lib/record-context.ts 的 recordBeijingTime），时段按 /methodology/#timing 的三类 */
-function timeSentence(testedAt: string | null): string {
+function timeSentence(testedAt: string | null, t?: TestedTimeFields): string {
   const when = recordBeijingTime(testedAt);
   if (!when) return "测试时间未公开。";
   const slot = recordTimeSlot(testedAt);
-  if (!when.time || !slot) return `测于 ${when.date}，记录里没有具体时刻。`;
-  return `测于 ${when.date} ${when.time}（北京时间），按本站的时段划分属于${RECORD_TIME_SLOT_TEXT[slot]}。`;
+  const range = t?.testedDateTo && t.testedDateTo !== when.date;
+  const date = range ? `${testedDateText(t!)}的某一天（具体日期未提供）` : when.date;
+  if (!when.time || !slot) return `测于 ${date}，记录里没有具体时刻。`;
+  // 时间段（例如 20:00–21:00）按开始时刻归入时段；图上写的一小时都在同一个时段里
+  const time = t?.testedTimeTo ? `${when.time}–${t.testedTimeTo}` : when.time;
+  return range
+    ? `测于 ${date}，北京时间 ${time}，按本站的时段划分属于${RECORD_TIME_SLOT_TEXT[slot]}。`
+    : `测于 ${date} ${time}（北京时间），按本站的时段划分属于${RECORD_TIME_SLOT_TEXT[slot]}。`;
+}
+
+function regionLatencySummary(t: RegionLatencyTest): RecordSummary {
+  const total = t.regions.reduce((n, r) => n + r.nodes, 0);
+  const responded = t.regions.reduce((n, r) => n + r.responded, 0);
+  const ordered = regionsPresent(t.regions).map((code) => t.regions.find((r) => r.region === code)!);
+  const s = [`这份记录共 ${total} 个节点，分布在 ${ordered.length} 个地区：${ordered.map((r) => `${regionLabel(r.region)} ${r.nodes}`).join("、")}。`];
+  const withAvg = ordered.filter((r) => r.avgMs !== null);
+  if (withAvg.length) {
+    const lo = extreme(withAvg, (r) => r.avgMs!, (r) => regionLabel(r.region), "min");
+    const hi = extreme(withAvg, (r) => r.avgMs!, (r) => regionLabel(r.region), "max");
+    const mins = ordered.filter((r) => r.minMs !== null).map((r) => r.minMs!);
+    const maxs = ordered.filter((r) => r.maxMs !== null).map((r) => r.maxMs!);
+    s.push(
+      `有读数的 ${responded} 个节点里，地区平均延迟最低的是${lo.labels} ${ms(lo.value)}，最高的是${hi.labels} ${ms(hi.value)}；单个节点的延迟在 ${ms(Math.min(...mins))} 到 ${ms(Math.max(...maxs))} 之间。`,
+    );
+  }
+  s.push(t.timeoutNodes.length ? `超时的节点 ${t.timeoutNodes.length} 个：${quoteNames(t.timeoutNodes)}。` : "没有超时的节点。");
+  s.push(timeSentence(t.testedAt, t));
+  return { sentences: s, brief: `${dateOf(t.testedAt, t)} 测 ${total} 个节点的延迟${t.timeoutNodes.length ? `，${t.timeoutNodes.length} 个超时` : ""}` };
+}
+
+function speedTestSummary(t: SpeedTestRecord): RecordSummary {
+  const label = (x: SpeedTestRecord["servers"][number]) => `${regionLabel(x.region)}（${x.location}）`;
+  const s = [`这份记录用 ${t.testTool} 测了 ${t.servers.length} 个测速服务器：${t.servers.map(label).join("、")}。`];
+  const mbps = (v: number) => `${Number.isInteger(v) ? v : roundHalfUp(v, 1)} Mbps`;
+  const down = t.servers.filter((x) => x.downloadMbps !== null);
+  const up = t.servers.filter((x) => x.uploadMbps !== null);
+  const lat = t.servers.filter((x) => x.latencyMs !== null);
+  const reg = (x: SpeedTestRecord["servers"][number]) => regionLabel(x.region);
+  if (down.length) {
+    const hi = extreme(down, (x) => x.downloadMbps!, reg, "max");
+    const lo = extreme(down, (x) => x.downloadMbps!, reg, "min");
+    s.push(`下载速度最高是${hi.labels} ${mbps(hi.value)}，最低是${lo.labels} ${mbps(lo.value)}。`);
+  }
+  if (up.length) {
+    const hi = extreme(up, (x) => x.uploadMbps!, reg, "max");
+    const lo = extreme(up, (x) => x.uploadMbps!, reg, "min");
+    s.push(`上传速度最高是${hi.labels} ${mbps(hi.value)}，最低是${lo.labels} ${mbps(lo.value)}。`);
+  }
+  if (lat.length) {
+    const lo = extreme(lat, (x) => x.latencyMs!, reg, "min");
+    const hi = extreme(lat, (x) => x.latencyMs!, reg, "max");
+    s.push(`延迟最低是${lo.labels} ${ms(lo.value)}，最高是${hi.labels} ${ms(hi.value)}。`);
+  }
+  const zeroLoss = t.servers.filter((x) => x.lossPct === 0).map(reg);
+  const noLoss = t.servers.filter((x) => x.lossPct === null).map(reg);
+  const lossy = t.servers.filter((x) => x.lossPct !== null && x.lossPct > 0).map((x) => `${reg(x)} ${x.lossPct}%`);
+  const lossParts = [zeroLoss.length ? `${zeroLoss.join("、")}为 0%` : "", lossy.join("、"), noLoss.length ? `${noLoss.join("、")}没有测出` : ""].filter(Boolean);
+  if (lossParts.length) s.push(`丢包率：${lossParts.join("，")}。`);
+  s.push(timeSentence(t.testedAt, t));
+  const brief = `${dateOf(t.testedAt, t)} 测 ${t.servers.length} 个服务器${down.length ? `，下载 ${mbps(Math.min(...down.map((x) => x.downloadMbps!)))} 至 ${mbps(Math.max(...down.map((x) => x.downloadMbps!)))}` : ""}`;
+  return { sentences: s, brief };
 }
 
 /** 取最大或最小的值，并列的地区都列出来 */
@@ -170,9 +230,13 @@ export function buildRecordSummary(test: FieldTest): RecordSummary {
       const timeouts = test.nodes.filter((x) => x.latencyMs === null).length;
       const s = [`这份记录${distribution(test.nodes)}。`];
       if (all) s.push(`有读数的 ${all.count} 个节点延迟在 ${ms(all.min)} 到 ${ms(all.max)} 之间，中位数 ${ms(all.median)}。`);
-      s.push(timeouts ? `超时或没有读数的节点 ${timeouts} 个。` : "没有超时的节点。", timeSentence(test.testedAt));
-      return { sentences: s, brief: `${dateOf(test.testedAt)} 测 ${test.nodes.length} 个节点的延迟` };
+      s.push(timeouts ? `超时或没有读数的节点 ${timeouts} 个。` : "没有超时的节点。", timeSentence(test.testedAt, test));
+      return { sentences: s, brief: `${dateOf(test.testedAt, test)} 测 ${test.nodes.length} 个节点的延迟` };
     }
+    case "region_latency":
+      return regionLatencySummary(test);
+    case "speed_test":
+      return speedTestSummary(test);
     case "connectivity": {
       const okCount = test.services.filter((x) => x.reachable).length;
       const failed = test.services.filter((x) => !x.reachable).map((x) => x.name);

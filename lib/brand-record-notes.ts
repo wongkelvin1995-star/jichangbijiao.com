@@ -6,7 +6,7 @@
  * 只读记录里已有的数字（节点数、延迟范围与中位数、可以打开的服务数），不下结论；
  * 这些记录本站没有复测，页面上照样标注「品牌方提供 · 本站未复测」，也不参与评分。
  */
-import { fieldTestSlug } from "./field-tests";
+import { fieldTestSlug, testedDateText } from "./field-tests";
 import type { FieldTest } from "./types";
 
 export interface BrandRecordNote {
@@ -34,14 +34,27 @@ export function brandRecordNotes(tests: FieldTest[]): BrandRecordNote[] {
   const notes: BrandRecordNote[] = [];
   const own = tests.filter((t) => t.conductedBy === "brand" && t.testedAt);
 
-  const latency = own.find((t) => t.kind === "node_latency");
+  // 逐节点的延迟记录与只有地区汇总的延迟记录（2026-12-11 起），取最新的一条
+  const latency = own.find((t) => t.kind === "node_latency" || t.kind === "region_latency");
   if (latency && latency.kind === "node_latency") {
     const readings = latency.nodes.map((n) => n.latencyMs).filter((v): v is number => typeof v === "number");
     if (readings.length) {
       notes.push({
         kind: "latency",
-        date: latency.testedAt!.slice(0, 10),
+        date: testedDateText(latency) ?? latency.testedAt!.slice(0, 10),
         text: `客户端延迟：${latency.nodes.length} 个节点，${Math.min(...readings)}–${Math.max(...readings)} ms，中位数 ${median(readings)} ms`,
+        href: `/speedtests/${fieldTestSlug(latency.id)}/`,
+      });
+    }
+  } else if (latency && latency.kind === "region_latency") {
+    const total = latency.regions.reduce((n, r) => n + r.nodes, 0);
+    const mins = latency.regions.map((r) => r.minMs).filter((v): v is number => v !== null);
+    const maxs = latency.regions.map((r) => r.maxMs).filter((v): v is number => v !== null);
+    if (mins.length && maxs.length) {
+      notes.push({
+        kind: "latency",
+        date: testedDateText(latency) ?? latency.testedAt!.slice(0, 10),
+        text: `客户端延迟：${total} 个节点，${Math.min(...mins)}–${Math.max(...maxs)} ms${latency.timeoutNodes.length ? `，${latency.timeoutNodes.length} 个超时` : ""}`,
         href: `/speedtests/${fieldTestSlug(latency.id)}/`,
       });
     }

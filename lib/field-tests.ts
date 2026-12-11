@@ -174,7 +174,7 @@ export function unlockScope(services: readonly string[]): UnlockScope | null {
 export type FieldTestNameInput = { kind: Exclude<FieldTestKind, "node_unlock"> } | { kind: "node_unlock"; services: readonly string[] };
 
 /** 判断同品牌同名记录时用到的字段 */
-export type FieldTestNamed = FieldTestNameInput & { id: string; brandId: string; testedAt: string | null };
+export type FieldTestNamed = FieldTestNameInput & { id: string; brandId: string; testedAt: string | null; testedDateTo?: string | null };
 
 /**
  * 记录的名称，不带品牌与日期。Title、H1、面包屑、描述、相关记录列表与品牌页卡片都从这里取，保证说法一致。
@@ -203,6 +203,47 @@ function timePart(testedAt: string | null): string | null {
   return testedAt?.match(/T(\d{2}:\d{2})/)?.[1] ?? null;
 }
 
+/** 日期范围的结束日写法：同一年只写月日（2026-11-29 至 12-05），跨年写完整日期 */
+function rangeEnd(from: string, to: string): string {
+  return from.slice(0, 4) === to.slice(0, 4) ? to.slice(5) : to;
+}
+
+/** 测试时间的时间与日期范围字段（lib/types.ts 的 FieldTestBase） */
+export interface TestedTimeFields {
+  testedAt: string | null;
+  testedDateTo?: string | null;
+  testedTimeTo?: string | null;
+}
+
+/**
+ * 测试日期的文字：只有一天时写那一天；品牌方只给了范围时写「2026-11-29 至 12-05 之间」，不替它挑某一天。
+ * 没有测试时间时返回 null。
+ */
+export function testedDateText(t: TestedTimeFields): string | null {
+  const from = datePart(t.testedAt);
+  if (!from) return null;
+  return t.testedDateTo && t.testedDateTo !== from ? `${from} 至 ${rangeEnd(from, t.testedDateTo)} 之间` : from;
+}
+
+/** 测试时刻的文字：「20:00–21:00」或「20:00」；没有时刻时返回 null */
+export function testedTimeText(t: TestedTimeFields): string | null {
+  const time = timePart(t.testedAt);
+  if (!time) return null;
+  return t.testedTimeTo ? `${time}–${t.testedTimeTo}` : time;
+}
+
+/**
+ * 记录页与品牌页「测试时间」一栏的写法（北京时间）。只有一个时间点时返回 null，由调用方按原来的写法显示；
+ * 有日期范围或时间段时写成「2026-11-29 至 12-05 之间（具体日期未提供），北京时间 01:00–02:00」。
+ */
+export function testedPeriodText(t: TestedTimeFields): string | null {
+  if (!t.testedAt || (!t.testedDateTo && !t.testedTimeTo)) return null;
+  const date = testedDateText(t);
+  const time = testedTimeText(t);
+  const range = t.testedDateTo && t.testedDateTo !== datePart(t.testedAt);
+  return `${date}${range ? "（具体日期未提供）" : ""}${time ? `，北京时间 ${time}` : ""}`;
+}
+
 /** 同一品牌、名称相同的其他记录；siblings 里可以包含 test 自己，按 id 排除 */
 function sameNameSiblings(test: FieldTestNamed, siblings: readonly FieldTestNamed[]): FieldTestNamed[] {
   const label = fieldTestLabel(test);
@@ -216,6 +257,8 @@ function sameNameSiblings(test: FieldTestNamed, siblings: readonly FieldTestName
 export function fieldTestWhen(test: FieldTestNamed, siblings: readonly FieldTestNamed[] = []): string | null {
   const date = datePart(test.testedAt);
   if (!date) return null;
+  // 只知道日期范围时，标题写范围（「2026-11-29 至 12-05」），不加时刻
+  if (test.testedDateTo && test.testedDateTo !== date) return `${date} 至 ${rangeEnd(date, test.testedDateTo)}`;
   const time = timePart(test.testedAt);
   const sameDay = sameNameSiblings(test, siblings).some((s) => datePart(s.testedAt) === date);
   return sameDay && time ? `${date} ${time}` : date;

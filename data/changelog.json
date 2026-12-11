@@ -1,5 +1,29 @@
 [
   {
+    "id": "2026-12-11-brand-speed-records",
+    "date": "2026-12-11",
+    "type": "data",
+    "summary": "收录品牌方提供的测速汇总图 6 份（品牌方提供 · 本站未复测，不参与评分）：暮光加速、隐形人、飞猫云、梯子云、FLYV 各一份节点延迟汇总，测于 2026-11-29 至 12-05 之间（品牌方没有给出具体哪一天，按图上写的一小时时段记录）；灵动云一份 Cloudflare 测速（4 个测速服务器的下载、上传、延迟、抖动与丢包）。灵动云 11-29 的客户端延迟记录补上站长确认的测试时段 20:00–21:00。记录页新增汇总图：本站裁去了图上对品牌和购买人群的评价、星级评分与外站标识，测量数字未改动。相关品牌档案里「没有外部测速数据」的说法相应改写。",
+    "affectedPaths": [
+      "/speedtests/",
+      "/speedtests/muguang-jiasu-region-latency-2026-11-29-12-05/",
+      "/speedtests/yinxingren-region-latency-2026-11-29-12-05/",
+      "/speedtests/feimaoyun-region-latency-2026-11-29-12-05/",
+      "/speedtests/tiziyun-region-latency-2026-11-29-12-05/",
+      "/speedtests/flyv-region-latency-2026-11-29-12-05/",
+      "/speedtests/lingdongyun-speed-test-2026-11-30/",
+      "/speedtests/lingdongyun-node-latency-2026-11-29/",
+      "/brands/muguang-jiasu/",
+      "/brands/yinxingren/",
+      "/brands/feimaoyun/",
+      "/brands/tiziyun/",
+      "/brands/flyv/",
+      "/brands/lingdongyun/"
+    ],
+    "indexNowSubmitted": false,
+    "indexNowSubmittedAt": null
+  },
+  {
     "id": "2026-12-11-seo-recommend",
     "date": "2026-12-11",
     "type": "content",
