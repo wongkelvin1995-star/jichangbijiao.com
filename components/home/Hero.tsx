@@ -65,7 +65,8 @@ export function Hero({ brands, stats, overview }: { brands: BrandSearchItem[]; s
                 <>
                   {title[0]}
                   <span className="text-lab inline-block">{title[1]}</span>
-                  {title[2] ? <span className="inline-block">{title[2]}</span> : null}
+                  {/* 后半句正常换行：标点「：」紧跟在强调词后面，不会单独起一行 */}
+                  {title[2] ? <span>{title[2]}</span> : null}
                 </>
               ) : (
                 HOME_SEO.h1

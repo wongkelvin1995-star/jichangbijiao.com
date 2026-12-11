@@ -1,5 +1,30 @@
 [
   {
+    "id": "2026-12-11-seo-recommend",
+    "date": "2026-12-11",
+    "type": "content",
+    "summary": "首页以「机场推荐」为主题：标题、主标题与描述更新，首屏入口改为按需求查看、品牌比较、套餐价格与选购指南，并新增「按需求选择机场」——低预算、每 GB 成本、大流量、长期付费、多设备与路由器、偶尔使用六类，每类写明数据条件，符合的品牌由套餐资料现算，不是排名。新增 8 篇选购指南：机场哪个好、好用的机场有什么特点、中转与专线的区别、节点地区与线路、流量倍率、购买前核对清单、跑路风险识别与新手入门；3 篇现有指南补充导读与关联链接。排行榜与选购指南栏目的标题补充「机场排名」「机场怎么选」等问法。",
+    "affectedPaths": [
+      "/",
+      "/ranking/",
+      "/guides/",
+      "/contact/",
+      "/guides/which-airport-is-better/",
+      "/guides/good-airport-checklist/",
+      "/guides/relay-vs-dedicated-lines/",
+      "/guides/node-regions-and-routes/",
+      "/guides/traffic-multiplier/",
+      "/guides/pre-purchase-checklist/",
+      "/guides/shutdown-risk-check/",
+      "/guides/beginner-guide/",
+      "/guides/complete-guide-2026/",
+      "/guides/cost-per-gb-analysis/",
+      "/guides/measuring-peak-hour-stability/"
+    ],
+    "indexNowSubmitted": false,
+    "indexNowSubmittedAt": null
+  },
+  {
     "id": "2026-12-01-static-export",
     "date": "2026-12-01",
     "type": "site",

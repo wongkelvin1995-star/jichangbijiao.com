@@ -141,17 +141,19 @@
 
 ## 12. 交付物状态
 
+站长 2026-12-11 的决定：D1 首页改为「机场推荐」；D2 保留资料面排名；D3 只做按需求分类，不做推荐卡片；D4 保留深色风格；D5 按 CONTENT_PLAN_2026.md 执行。
+
 | 文件 | 状态 |
 |---|---|
 | SEO_AUDIT_REPORT.md | ✅ 本文件 |
 | KEYWORD_MAPPING.md | ✅ 已完成（建议稿，D1 决定后定稿） |
 | BRAND_DATA_AUDIT.md | ✅ 已完成 |
 | DATABASE_AUDIT_REPORT.md | ✅ 已完成 |
-| CONTENT_PLAN_2026.md | ✅ 规划已完成，文章尚未撰写 |
-| RECOMMENDATION_METHODOLOGY.md | ⏸ 等 D2 |
-| BING_SEO_GUIDE.md | ⏸ P3 |
-| SEO_VALIDATION_REPORT.md | ⏸ P3（需要先有改动才有验收对象） |
-| SEO_MAINTENANCE_GUIDE.md | ⏸ P3 |
-| CHANGELOG_SEO.md | ⏸ 开始改代码时建立 |
+| CONTENT_PLAN_2026.md | ✅ 8 篇新文章已撰写，3 篇已更新 |
+| RECOMMENDATION_METHODOLOGY.md | ✅ 已完成（站长决定保留资料面排名） |
+| BING_SEO_GUIDE.md | ✅ 已完成 |
+| SEO_VALIDATION_REPORT.md | ✅ 自动生成，21/21 通过 |
+| SEO_MAINTENANCE_GUIDE.md | ✅ 已完成 |
+| CHANGELOG_SEO.md | ✅ 已建立 |
 
 关于排名：搜索结果的名次由 Bing 决定，本报告与后续改造都不承诺任何名次。
