@@ -259,5 +259,14 @@
     "capturedAt": "2026-12-01",
     "note": "成立时间、协议、节点数量与地区分布、设备数、限速、客户端与订阅方式；购买链接更新。",
     "evidencePath": null
+  },
+  {
+    "id": "src-brand-database-2026-12-09",
+    "type": "editorial",
+    "title": "站长机场资料库（2026-12-09 核对）",
+    "url": null,
+    "capturedAt": "2026-12-09",
+    "note": "站长整理并核实的品牌资料与套餐价格（34 家），本次用于更新站内 20 家品牌；购买链接取自其中的目录表。",
+    "evidencePath": null
   }
 ]

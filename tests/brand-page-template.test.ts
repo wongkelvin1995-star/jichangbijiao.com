@@ -143,7 +143,8 @@ describe("regionCountNote：列出的地区与给出节点数的地区分开说�
   it("只有一部分地区给出节点数时写明", () => {
     assert.equal(note("feimaoyun"), "共 13 个地区，其中 6 个给出节点数");
     assert.equal(note("weituyun"), "共 10 个地区，其中 7 个给出节点数");
-    assert.equal(note("guangsuyun"), "共 10 个地区，其中 5 个给出节点数");
+    // 2026-12-11 资料库补了马来西亚 2 个节点
+    assert.equal(note("guangsuyun"), "共 10 个地区，其中 6 个给出节点数");
     assert.equal(note("yinxingren"), "共 6 个地区，其中 5 个给出节点数");
   });
 

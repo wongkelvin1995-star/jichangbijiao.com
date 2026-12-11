@@ -12,8 +12,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "主打 IEPL 专线的机场，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 60 个节点，全节点 1x 倍率、不限设备，周期套餐月付 ¥20 起（100 GB）。",
-    "officialUrl": "https://varnexa.lingdongaff.com/#/?code=bY9BaPRB",
-    "purchaseUrl": "https://varnexa.lingdongaff.com/#/?code=bY9BaPRB",
+    "officialUrl": "https://varnexa.lingdongaff.com/#/?code=kvkETGFJ",
+    "purchaseUrl": "https://varnexa.lingdongaff.com/#/?code=kvkETGFJ",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "founded": "2026-07",
@@ -65,8 +65,8 @@
     },
     "paymentMethods": [
       "支付宝",
-      "微信（付款 ¥500 及以上需联系客服开通）",
-      "加密货币（付款 ¥500 及以上需联系客服开通）"
+      "USDT",
+      "微信（需联系客服咨询）"
     ],
     "officialClaims": {
       "positioning": "主打 IEPL 专线，全节点 1x 倍率、不限设备，月付 ¥20 起",
@@ -116,11 +116,12 @@
     "sourceIds": [
       "src-lingdongyun-material-2026-11-12",
       "src-lingdongyun-line-2026-11-16",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-11",
     "displayOrder": 1
   },
   {
@@ -136,8 +137,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "以大流量档位为主的机场，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 60 个节点，BGP 智能路由 + IPLC 专线出口，全节点 1x 倍率、不限设备、不限速，周期套餐月付 ¥20 起（120 GB）。",
-    "officialUrl": "https://varnexa.twilightaff.com/#/?code=sA7SmB7h",
-    "purchaseUrl": "https://varnexa.twilightaff.com/#/?code=sA7SmB7h",
+    "officialUrl": "https://varnexa.twilightaff.com/#/?code=8zm4oNsw",
+    "purchaseUrl": "https://varnexa.twilightaff.com/#/?code=8zm4oNsw",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "founded": "2026-06",
@@ -156,7 +157,13 @@
       "US"
     ],
     "nodeCount": 60,
-    "nodesByRegion": null,
+    "nodesByRegion": {
+      "HK": 20,
+      "TW": 10,
+      "JP": 10,
+      "SG": 10,
+      "US": 10
+    },
     "deviceLimit": "unlimited",
     "clients": {
       "platforms": {
@@ -179,8 +186,8 @@
     },
     "paymentMethods": [
       "支付宝",
-      "微信",
-      "加密货币（USDT）"
+      "微信（需联系客服）",
+      "USDT（需联系客服）"
     ],
     "officialClaims": {
       "positioning": "大流量档位机场，至尊版每月 1500 GB ¥180，全节点 1x、不限速",
@@ -224,11 +231,12 @@
     "assessments": null,
     "sourceIds": [
       "src-muguang-jiasu-material-2026-11-12",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-11",
     "displayOrder": 2
   },
   {
@@ -283,9 +291,9 @@
     },
     "support": {
       "channels": [
-        "在线客服"
+        "用户中心工单"
       ],
-      "responseNote": "7×24 小时在线，夜间由 AI 客服值守",
+      "responseNote": "7×24 小时在线，夜间由 AI 客服值守；在线客服是否开放以官网为准",
       "refundNote": "不支持退款",
       "trialNote": "无免费试用"
     },
@@ -338,11 +346,12 @@
     "sourceIds": [
       "src-breezenet-material-2026-11-12",
       "src-affiliate-links-2026-11-16",
-      "src-affiliate-links-2026-12-01"
+      "src-affiliate-links-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-11",
     "displayOrder": 3
   },
   {
@@ -357,8 +366,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "主打 IPLC 专线的机场，资料列出 13 个地区，其中香港、台湾、日本、新加坡、美国、韩国 6 个地区给出节点数，合计 63 个；全节点 1x 倍率、不限设备，周期套餐月付 ¥25 起（150 GB），另有 ¥84/年学生版。",
-    "officialUrl": "https://flycat1.flycatvipaff.cc/#/?code=Sy0560Tc",
-    "purchaseUrl": "https://flycat1.flycatvipaff.cc/#/?code=Sy0560Tc",
+    "officialUrl": "https://flycat1.flycatvipaff.cc/#/?code=QUPeSWw3",
+    "purchaseUrl": "https://flycat1.flycatvipaff.cc/#/?code=QUPeSWw3",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "founded": "2023",
@@ -463,11 +472,12 @@
     "assessments": null,
     "sourceIds": [
       "src-feimaoyun-material-2026-11-12",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-11",
     "displayOrder": 4
   },
   {
@@ -482,8 +492,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "2026 年上线的低价 IEPL 专线机场，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 60 个节点，VLESS 协议，周期套餐全节点 1x 倍率、不限设备，最低月付 ¥19.99（120 GB）。",
-    "officialUrl": "https://a01vipaff.dalaoyunaff.com/#/?code=1NKFDD5G",
-    "purchaseUrl": "https://a01vipaff.dalaoyunaff.com/#/?code=1NKFDD5G",
+    "officialUrl": "https://a01vipaff.dalaoyunaff.com/#/?code=9xplPtHj",
+    "purchaseUrl": "https://a01vipaff.dalaoyunaff.com/#/?code=9xplPtHj",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "founded": "2026",
@@ -524,7 +534,8 @@
     },
     "support": {
       "channels": [
-        "真人即时客服（7×24）"
+        "用户中心工单",
+        "Crisp 在线客服"
       ],
       "responseNote": "相关资讯需通过官网询问",
       "refundNote": "需联系客服申请退款",
@@ -569,11 +580,12 @@
     "assessments": null,
     "sourceIds": [
       "src-dalaoyun-material-2026-11-12",
-      "src-affiliate-links-2026-11-26"
+      "src-affiliate-links-2026-11-26",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-11",
     "displayOrder": 5
   },
   {
@@ -588,8 +600,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "主打企业级 IEPL 专线、VLESS 协议与三网优化的机场，节点覆盖香港、台湾、日本、新加坡、美国等地区（资料称 60+ 节点），不限设备，周期套餐月付 ¥30 起（150 GB）；目前仅提供官方客户端，暂不支持订阅。",
-    "officialUrl": "https://varnexa.wavenetaff.com/#/?code=Ba50rgh4",
-    "purchaseUrl": "https://varnexa.wavenetaff.com/#/?code=Ba50rgh4",
+    "officialUrl": "https://varnexa.wavenetaff.com/#/?code=FYTbyfNp",
+    "purchaseUrl": "https://varnexa.wavenetaff.com/#/?code=FYTbyfNp",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "founded": "2026-07",
@@ -609,7 +621,13 @@
       "US"
     ],
     "nodeCount": 60,
-    "nodesByRegion": null,
+    "nodesByRegion": {
+      "HK": 20,
+      "TW": 10,
+      "JP": 10,
+      "SG": 10,
+      "US": 10
+    },
     "deviceLimit": "unlimited",
     "clients": {
       "platforms": {
@@ -624,7 +642,8 @@
     },
     "support": {
       "channels": [
-        "Telegram 客服"
+        "Telegram 真人客服",
+        "工单"
       ],
       "responseNote": "真人客服（资料提供 Telegram 联系方式）",
       "refundNote": "需联系客服",
@@ -678,12 +697,13 @@
     "assessments": null,
     "sourceIds": [
       "src-wavenet-material-2026-11-12",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
-    "nodeCountPlus": true,
+    "updatedAt": "2026-12-11",
+    "nodeCountPlus": false,
     "displayOrder": 7
   },
   {
@@ -700,7 +720,7 @@
     "dataStatus": "verified",
     "summary": "主打专线线路与官方客户端、不对外发放订阅链接的机场，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 60 个节点（港台 IEPL，日新 IPLC/IEPL，美国 BGP 直连优化），常规套餐全节点 1x 倍率、不限设备，周期套餐月付 ¥25 起（150 GB）。",
     "officialUrl": "https://flyv.site",
-    "purchaseUrl": "https://varnexa.flyvaff.com/#/?code=Z81EaZSQ",
+    "purchaseUrl": "https://varnexa.flyvaff.com/#/?code=l8EXSlJz",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "founded": "2026",
@@ -792,11 +812,12 @@
     "assessments": null,
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-11",
     "displayOrder": 6
   },
   {
@@ -812,8 +833,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "主打 IEPL 专线（全节点）与大流量套餐的机场，资料列出香港、台湾、日本、新加坡、马来西亚、美国 6 个地区，马来西亚以外的 5 个地区合计 60 个节点；全节点 1x 倍率，周期套餐不限设备、不限速，月付 ¥24 起（144 GB），顶档每月 1600 GB。",
-    "officialUrl": "https://varnexa.invisibleaff.com/#/?code=uLZI4fIU",
-    "purchaseUrl": "https://varnexa.invisibleaff.com/#/?code=uLZI4fIU",
+    "officialUrl": "https://varnexa.invisibleaff.com/#/?code=ZpUDThgK",
+    "purchaseUrl": "https://varnexa.invisibleaff.com/#/?code=ZpUDThgK",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "founded": "2026",
@@ -910,11 +931,12 @@
     "assessments": null,
     "sourceIds": [
       "src-yinxingren-material-2026-11-12",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-12",
-    "updatedAt": "2026-11-16",
+    "updatedAt": "2026-12-11",
     "displayOrder": 8
   },
   {
@@ -930,8 +952,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "低门槛入门机场，主打跨境电商与 TikTok，IPLC 专线、全线 1x 倍率、不限设备，覆盖香港、台湾、日本、新加坡、美国等地区共 50+ 节点，周期套餐月付 ¥19 起（100 GB），另有 ¥79/年的 MINI 小包。",
-    "officialUrl": "https://wep01.worryfreeaff.com/#/?code=SRkvGxoy",
-    "purchaseUrl": "https://wep01.worryfreeaff.com/#/?code=SRkvGxoy",
+    "officialUrl": "https://wep01.worryfreeaff.com/#/?code=PQKobbDW",
+    "purchaseUrl": "https://wep01.worryfreeaff.com/#/?code=PQKobbDW",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "displayOrder": 10,
@@ -953,8 +975,14 @@
       "US"
     ],
     "nodeCount": 50,
-    "nodeCountPlus": true,
-    "nodesByRegion": null,
+    "nodeCountPlus": false,
+    "nodesByRegion": {
+      "HK": 15,
+      "TW": 5,
+      "JP": 10,
+      "SG": 10,
+      "US": 10
+    },
     "deviceLimit": "unlimited",
     "clients": {
       "platforms": {
@@ -973,7 +1001,7 @@
       ],
       "responseNote": "7×24 小时在线，夜间由 AI 客服值守",
       "refundNote": "依实际订单条件处理，具体以客服答复为准",
-      "trialNote": null
+      "trialNote": "无免费试用，可购买常规月付套餐体验"
     },
     "paymentMethods": [
       "支付宝",
@@ -1017,11 +1045,12 @@
     "assessments": null,
     "sourceIds": [
       "src-wuyou-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "firefly",
@@ -1036,8 +1065,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "IPLC 专线入门机场，品牌主打低延迟与晚高峰稳定，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 50+ 节点，不限设备，周期套餐月付 ¥25 起（150 GB），另有 ¥96/年小包与 100 GB 不限时包。",
-    "officialUrl": "https://vip02.fireflyaff.com/#/?code=H6wrDgui",
-    "purchaseUrl": "https://vip02.fireflyaff.com/#/?code=H6wrDgui",
+    "officialUrl": "https://vip02.fireflyaff.com/#/?code=xoDD1QBg",
+    "purchaseUrl": "https://vip02.fireflyaff.com/#/?code=xoDD1QBg",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "displayOrder": 11,
@@ -1056,9 +1085,15 @@
       "SG",
       "US"
     ],
-    "nodeCount": 50,
-    "nodeCountPlus": true,
-    "nodesByRegion": null,
+    "nodeCount": 49,
+    "nodeCountPlus": false,
+    "nodesByRegion": {
+      "HK": 15,
+      "TW": 5,
+      "JP": 10,
+      "SG": 10,
+      "US": 9
+    },
     "deviceLimit": "unlimited",
     "clients": {
       "platforms": {
@@ -1077,7 +1112,7 @@
       ],
       "responseNote": "7×24 小时在线，夜间由 AI 客服值守",
       "refundNote": "通过工单申请，具体条件以客服答复为准",
-      "trialNote": null
+      "trialNote": "无免费试用，可购买最低月付套餐体验"
     },
     "paymentMethods": [
       "支付宝",
@@ -1122,11 +1157,12 @@
     "sourceIds": [
       "src-firefly-material-2026-11-13",
       "src-affiliate-links-2026-11-16",
-      "src-affiliate-links-2026-12-01"
+      "src-affiliate-links-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-12-01"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "weituyun",
@@ -1199,7 +1235,7 @@
       ],
       "responseNote": "全天在线",
       "refundNote": "依实际订单处理，不公布固定比例和期限",
-      "trialNote": null
+      "trialNote": "无免费试用，可购买普通版月付套餐体验"
     },
     "paymentMethods": [
       "支付宝",
@@ -1245,11 +1281,12 @@
     "assessments": null,
     "sourceIds": [
       "src-weituyun-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "lingmao",
@@ -1263,8 +1300,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "全 IPLC 专线、不限设备的机场，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 50+ 节点，周期套餐 Small 150 GB 月付 ¥25、Big 300 GB 月付 ¥45，年付小包 ¥85/年，另有 ¥999/月的直播电商定制线路。",
-    "officialUrl": "https://vip02.civetaff.com/#/?code=Oe00Q3Wp",
-    "purchaseUrl": "https://vip02.civetaff.com/#/?code=Oe00Q3Wp",
+    "officialUrl": "https://vip02.civetaff.com/#/?code=hYsychWj",
+    "purchaseUrl": "https://vip02.civetaff.com/#/?code=hYsychWj",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "displayOrder": 14,
@@ -1285,8 +1322,14 @@
       "US"
     ],
     "nodeCount": 50,
-    "nodeCountPlus": true,
-    "nodesByRegion": null,
+    "nodeCountPlus": false,
+    "nodesByRegion": {
+      "HK": 15,
+      "TW": 5,
+      "JP": 10,
+      "SG": 10,
+      "US": 10
+    },
     "deviceLimit": "unlimited",
     "clients": {
       "platforms": {
@@ -1306,7 +1349,7 @@
       ],
       "responseNote": "全天在线；增加节点需提交工单",
       "refundNote": "未公布正式退款条款，需咨询客服",
-      "trialNote": null
+      "trialNote": "无免费试用"
     },
     "paymentMethods": [
       "支付宝",
@@ -1341,7 +1384,7 @@
     },
     "promo": {
       "code": "lingmao",
-      "discount": "9 折",
+      "discount": "8 折",
       "appliesTo": "Small、Big",
       "excludes": "年付小包",
       "limits": "新用户专享",
@@ -1350,11 +1393,12 @@
     "assessments": null,
     "sourceIds": [
       "src-lingmao-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "quanqiuyun",
@@ -1367,8 +1411,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "大流量机场，BGP 智能优化 + 专线出口（轻量版为全 IPLC 专线），全节点 1x 倍率、不限设备，节点位于香港、台湾、日本、新加坡、美国共 60+ 个（其他地区需联系客服增加），周期套餐月付 ¥20 起（120 GB），顶档每月 1500 GB，另有不限时流量包与独享专线。",
-    "officialUrl": "https://sswdh.gcvipaff.com/#/?code=dNDKX0yU",
-    "purchaseUrl": "https://sswdh.gcvipaff.com/#/?code=dNDKX0yU",
+    "officialUrl": "https://n3oplhjnm.quanqiugttt1.club/#/?code=BeEIuMLA",
+    "purchaseUrl": "https://n3oplhjnm.quanqiugttt1.club/#/?code=BeEIuMLA",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "displayOrder": 12,
@@ -1391,7 +1435,7 @@
       "US"
     ],
     "nodeCount": 60,
-    "nodeCountPlus": true,
+    "nodeCountPlus": false,
     "nodesByRegion": {
       "HK": 20,
       "TW": 10,
@@ -1418,8 +1462,8 @@
         "Telegram"
       ],
       "responseNote": "7×24 小时",
-      "refundNote": "第三方资料称首单 24 小时内可按未用流量折算申请退款，以客服答复为准",
-      "trialNote": null
+      "refundNote": "以客服答复为准",
+      "trialNote": "需联系客服询问"
     },
     "paymentMethods": [
       "支付宝",
@@ -1464,11 +1508,12 @@
     "assessments": null,
     "sourceIds": [
       "src-quanqiuyun-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "kuajie",
@@ -1482,8 +1527,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "大流量 IPLC 专线机场，所有节点 1x 倍率、不限设备，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 50+ 节点，周期套餐月付 ¥20 起（120 GB），顶档每月 1800 GB 月付 ¥130，另有 ¥96/年小包。",
-    "officialUrl": "https://vip02.kuajieaff.com/#/?code=ymfpQyui",
-    "purchaseUrl": "https://vip02.kuajieaff.com/#/?code=ymfpQyui",
+    "officialUrl": "https://vip02.kuajieaff.com/#/?code=RRYaGiux",
+    "purchaseUrl": "https://vip02.kuajieaff.com/#/?code=RRYaGiux",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "displayOrder": 15,
@@ -1505,8 +1550,14 @@
       "US"
     ],
     "nodeCount": 50,
-    "nodeCountPlus": true,
-    "nodesByRegion": null,
+    "nodeCountPlus": false,
+    "nodesByRegion": {
+      "HK": 15,
+      "TW": 5,
+      "JP": 10,
+      "SG": 10,
+      "US": 10
+    },
     "deviceLimit": "unlimited",
     "clients": {
       "platforms": {
@@ -1525,7 +1576,7 @@
       ],
       "responseNote": null,
       "refundNote": "可通过工单申请，是否通过取决于客服答复",
-      "trialNote": null
+      "trialNote": "无免费试用"
     },
     "paymentMethods": [
       "支付宝",
@@ -1570,11 +1621,12 @@
     "assessments": null,
     "sourceIds": [
       "src-kuajie-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "shanyue",
@@ -1588,8 +1640,8 @@
     "status": "published",
     "dataStatus": "verified",
     "summary": "纯 IPLC 专线机场，品牌主打晚高峰稳定，不限设备、不限速，覆盖香港、台湾、日本、新加坡、美国 5 个地区共 50+ 节点，周期套餐月付 ¥24 起（150 GB），另有 ¥96/年小包。",
-    "officialUrl": "https://vip02.flashleapaff.com/#/?code=zdQfEAqf",
-    "purchaseUrl": "https://vip02.flashleapaff.com/#/?code=zdQfEAqf",
+    "officialUrl": "https://vip02.flashleapaff.com/#/?code=lD8lLXqy",
+    "purchaseUrl": "https://vip02.flashleapaff.com/#/?code=lD8lLXqy",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "displayOrder": 16,
@@ -1609,8 +1661,14 @@
       "US"
     ],
     "nodeCount": 50,
-    "nodeCountPlus": true,
-    "nodesByRegion": null,
+    "nodeCountPlus": false,
+    "nodesByRegion": {
+      "HK": 15,
+      "TW": 5,
+      "JP": 10,
+      "SG": 10,
+      "US": 10
+    },
     "deviceLimit": "unlimited",
     "clients": {
       "platforms": {
@@ -1631,7 +1689,7 @@
       ],
       "responseNote": "工单 24 小时内回复",
       "refundNote": "可通过工单申请，具体条件以客服答复为准",
-      "trialNote": null
+      "trialNote": "无免费试用"
     },
     "paymentMethods": [
       "支付宝",
@@ -1674,11 +1732,12 @@
     "assessments": null,
     "sourceIds": [
       "src-shanyue-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "sogoyun",
@@ -1789,11 +1848,12 @@
     "assessments": null,
     "sourceIds": [
       "src-sogoyun-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "xingdaomeng",
@@ -1804,11 +1864,11 @@
       "StarDream",
       "星岛梦机场"
     ],
-    "status": "archived",
+    "status": "published",
     "dataStatus": "verified",
     "summary": "2025 年 10 月开始运营的 IEPL / IPLC 专线机场，套餐形式丰富，全节点 1x 倍率、不限设备，共 50+ 节点，周期套餐月付 ¥25 起（150 GB），另有 ¥96/年小包、永久不限时流量包与定制套餐。",
-    "officialUrl": "https://kfccbb.xingdaomeng.com/#/?code=8OfXD5OF",
-    "purchaseUrl": "https://kfccbb.xingdaomeng.com/#/?code=8OfXD5OF",
+    "officialUrl": "https://vip05.xdmaffvip.com/#/?code=hwCvKvoe",
+    "purchaseUrl": "https://vip05.xdmaffvip.com/#/?code=hwCvKvoe",
     "purchaseLinkType": "affiliate",
     "sponsored": false,
     "displayOrder": 18,
@@ -1899,7 +1959,7 @@
         "Gemini"
       ],
       "speedPolicy": "每 30 天自动刷新流量；晚高峰不降速，单节点峰值至 2.5 Gbps",
-      "note": "以上为品牌自述，未经本站实测；速度、稳定性与流媒体 / AI 可用性以实测为准。"
+      "note": "以上为品牌自述；速度、稳定性与流媒体 / AI 可用性以官方说明为准，本站暂未实测。"
     },
     "promo": {
       "code": "nmw888",
@@ -1911,11 +1971,12 @@
     },
     "assessments": null,
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "guangsuyun",
@@ -1956,14 +2017,15 @@
       "TH",
       "BR"
     ],
-    "nodeCount": 50,
+    "nodeCount": 60,
     "nodeCountPlus": true,
     "nodesByRegion": {
       "HK": 20,
+      "TW": 5,
       "JP": 10,
       "SG": 10,
       "US": 10,
-      "TW": 5
+      "MY": 2
     },
     "deviceLimit": "unlimited",
     "clients": {
@@ -2033,11 +2095,12 @@
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
       "src-guangsuyun-pricing-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "u1s1",
@@ -2072,11 +2135,21 @@
       "JP",
       "SG",
       "US",
-      "EU"
+      "EU",
+      "MY",
+      "RU"
     ],
-    "nodeCount": 50,
-    "nodeCountPlus": true,
-    "nodesByRegion": null,
+    "nodeCount": 66,
+    "nodeCountPlus": false,
+    "nodesByRegion": {
+      "HK": 20,
+      "TW": 5,
+      "JP": 14,
+      "SG": 10,
+      "US": 14,
+      "MY": 2,
+      "RU": 1
+    },
     "deviceLimit": "unlimited",
     "clients": {
       "platforms": {
@@ -2092,7 +2165,8 @@
     },
     "support": {
       "channels": [
-        "工单"
+        "工单",
+        "在线客服"
       ],
       "responseNote": null,
       "refundNote": "需通过工单咨询",
@@ -2141,11 +2215,12 @@
     "assessments": null,
     "sourceIds": [
       "src-u1s1-material-2026-11-13",
-      "src-affiliate-links-2026-11-16"
+      "src-affiliate-links-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-13",
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-12-11"
   },
   {
     "id": "tiziyun",
@@ -2158,7 +2233,7 @@
     ],
     "status": "published",
     "dataStatus": "verified",
-    "summary": "按用量分档的机场：四档常规订阅月付 ¥25 起（125 GB），最高每月 1600 GB，另有 ¥89/年的年付小包（每月 60 GB）、三档不限时流量包与 ¥680/月的独享定制方案；各档分别标注基础中转、BGP 优化与 IEPL 专线，协议为 VLESS，节点在香港、台湾、日本、新加坡、美国共 50 个，不限设备。",
+    "summary": "按用量分档的机场：四档常规订阅月付 ¥25 起（125 GB），最高每月 1600 GB，另有 ¥89/年的年付小包（每月 60 GB）、三档不限时流量包与 ¥680/月的独享定制方案；各档分别标注基础中转、BGP 优化与 IEPL 专线，协议为 VLESS，节点在香港、台湾、日本、新加坡、美国共 60 个，不限设备。",
     "officialUrl": "https://tiziy01.ladderaff.com/#/?code=LGBPYVFE",
     "purchaseUrl": "https://tiziy01.ladderaff.com/#/?code=LGBPYVFE",
     "purchaseLinkType": "affiliate",
@@ -2182,14 +2257,14 @@
       "SG",
       "US"
     ],
-    "nodeCount": 50,
+    "nodeCount": 60,
     "nodeCountPlus": false,
     "nodesByRegion": {
-      "HK": 13,
+      "HK": 20,
       "TW": 10,
       "JP": 10,
       "SG": 10,
-      "US": 7
+      "US": 10
     },
     "deviceLimit": "unlimited",
     "clients": {
@@ -2252,7 +2327,7 @@
         "Gemini"
       ],
       "speedPolicy": "品牌资料写不限速；常规订阅每月刷新流量，未用完不结转；初阶套餐说明写全节点 1x 计费，其他套餐没有逐档的倍率表",
-      "note": "以上为品牌与渠道资料中的说法，本站暂未实测。品牌宣传节点规模 60 个以上，本站录入的是 2026 年 11 月客户端记录里的 50 个；SLA 条款与独立带宽未见可核对的依据。"
+      "note": "以上为品牌与渠道资料中的说法，本站暂未实测。节点数量按站长 2026-12-09 核实的资料录入 60 个；SLA 条款与独立带宽未见可核对的依据。"
     },
     "promo": {
       "code": "tzy888",
@@ -2266,10 +2341,11 @@
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
       "src-affiliate-links-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
     "createdAt": "2026-11-16",
-    "updatedAt": "2026-12-01"
+    "updatedAt": "2026-12-11"
   }
 ]

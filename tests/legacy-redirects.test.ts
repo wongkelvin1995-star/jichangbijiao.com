@@ -8,6 +8,8 @@
  * 运行：npx tsx --test tests/legacy-redirects.test.ts
  */
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
 import { createRequire } from "node:module";
 import { describe, it } from "node:test";
 import type { NextConfig } from "next";
@@ -98,9 +100,13 @@ describe("buildLegacyRedirects：规则本身", () => {
     for (const s of LEGACY_SECTIONS) assert.equal(bySource.get(s.from), s.to);
   });
 
-  it("未发布的品牌与文章没有规则（下线的星岛梦、草稿对比文章直接 404）", () => {
+  it("未发布的品牌与文章没有规则（下线品牌、草稿对比文章直接 404）", () => {
     const sources = new Set(rules.map((r) => r.source));
-    for (const p of LEGACY_BRAND_PREFIXES) assert.equal(sources.has(`${p}xingdaomeng/`), false);
+    // 下线品牌按数据现算（星岛梦 2026-12-11 恢复上线后暂时没有）；另加一个不存在的品牌
+    const offline = (JSON.parse(fs.readFileSync(path.join(__dirname, "../data/brands.json"), "utf8")) as { slug: string; status: string }[])
+      .filter((b) => b.status !== "published")
+      .map((b) => b.slug);
+    for (const p of LEGACY_BRAND_PREFIXES) for (const slug of [...offline, "not-a-brand"]) assert.equal(sources.has(`${p}${slug}/`), false, slug);
     for (const [oldSlug, slug] of Object.entries(LEGACY_COMPARISON_SLUGS)) {
       if (live.comparisons.includes(slug)) continue;
       assert.equal(sources.has(`/compare/${oldSlug}/`), false, `${slug} 还没发布，不应有 /compare/${oldSlug}/`);

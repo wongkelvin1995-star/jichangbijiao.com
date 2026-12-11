@@ -5,10 +5,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "拂风",
     "billingCycle": "monthly",
     "price": 20,
@@ -26,10 +27,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "拂风",
     "billingCycle": "quarterly",
     "price": 57,
@@ -47,10 +49,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "拂风",
     "billingCycle": "semiannual",
     "price": 108,
@@ -68,10 +71,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "拂风",
     "billingCycle": "annual",
     "price": 204,
@@ -89,10 +93,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "拂风",
     "billingCycle": "biennial",
     "price": 384,
@@ -110,10 +115,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "拂风",
     "billingCycle": "triennial",
     "price": 540,
@@ -131,10 +137,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "驭浪",
     "billingCycle": "monthly",
     "price": 50,
@@ -152,10 +159,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "驭浪",
     "billingCycle": "quarterly",
     "price": 142.5,
@@ -173,10 +181,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "驭浪",
     "billingCycle": "semiannual",
     "price": 270,
@@ -194,10 +203,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "驭浪",
     "billingCycle": "annual",
     "price": 510,
@@ -215,10 +225,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "驭浪",
     "billingCycle": "biennial",
     "price": 960,
@@ -236,10 +247,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "驭浪",
     "billingCycle": "triennial",
     "price": 1350,
@@ -257,10 +269,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "破晓",
     "billingCycle": "monthly",
     "price": 100,
@@ -278,10 +291,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "破晓",
     "billingCycle": "quarterly",
     "price": 285,
@@ -299,10 +313,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "破晓",
     "billingCycle": "semiannual",
     "price": 540,
@@ -320,10 +335,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "破晓",
     "billingCycle": "annual",
     "price": 1020,
@@ -341,10 +357,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "破晓",
     "billingCycle": "biennial",
     "price": 1920,
@@ -362,10 +379,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "破晓",
     "billingCycle": "triennial",
     "price": 2700,
@@ -383,10 +401,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌霄",
     "billingCycle": "monthly",
     "price": 180,
@@ -404,10 +423,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌霄",
     "billingCycle": "quarterly",
     "price": 513,
@@ -425,10 +445,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌霄",
     "billingCycle": "semiannual",
     "price": 972,
@@ -446,10 +467,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌霄",
     "billingCycle": "annual",
     "price": 1836,
@@ -467,10 +489,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌霄",
     "billingCycle": "biennial",
     "price": 3456,
@@ -488,10 +511,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌霄",
     "billingCycle": "triennial",
     "price": 4860,
@@ -510,10 +534,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-lingdongyun-material-2026-11-12",
-      "src-lingdongyun-line-2026-11-16"
+      "src-lingdongyun-line-2026-11-16",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-16",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "穿云（IEPL 专线）",
     "billingCycle": "annual",
     "price": 99,
@@ -531,10 +556,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "闲云",
     "billingCycle": "one_time",
     "price": 199,
@@ -552,10 +578,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "惊云",
     "billingCycle": "one_time",
     "price": 499,
@@ -573,10 +600,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "飞云",
     "billingCycle": "one_time",
     "price": 899,
@@ -594,10 +622,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingdongyun-material-2026-11-12"
+      "src-lingdongyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "至尊私人定制",
     "billingCycle": "monthly",
     "price": 680,
@@ -615,10 +644,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "基础版",
     "billingCycle": "monthly",
     "price": 20,
@@ -636,10 +666,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "基础版",
     "billingCycle": "quarterly",
     "price": 57,
@@ -657,10 +688,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "基础版",
     "billingCycle": "semiannual",
     "price": 108,
@@ -678,10 +710,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "基础版",
     "billingCycle": "annual",
     "price": 204,
@@ -699,10 +732,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "标准版",
     "billingCycle": "monthly",
     "price": 40,
@@ -720,10 +754,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "标准版",
     "billingCycle": "quarterly",
     "price": 114,
@@ -741,10 +776,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "标准版",
     "billingCycle": "semiannual",
     "price": 216,
@@ -762,10 +798,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "标准版",
     "billingCycle": "annual",
     "price": 408,
@@ -783,10 +820,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "旗舰版",
     "billingCycle": "monthly",
     "price": 100,
@@ -804,10 +842,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "旗舰版",
     "billingCycle": "quarterly",
     "price": 285,
@@ -825,10 +864,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "旗舰版",
     "billingCycle": "semiannual",
     "price": 540,
@@ -846,10 +886,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "旗舰版",
     "billingCycle": "annual",
     "price": 1020,
@@ -867,10 +908,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "至尊版",
     "billingCycle": "monthly",
     "price": 180,
@@ -888,10 +930,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "至尊版",
     "billingCycle": "quarterly",
     "price": 513,
@@ -909,10 +952,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "至尊版",
     "billingCycle": "semiannual",
     "price": 972,
@@ -930,10 +974,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "至尊版",
     "billingCycle": "annual",
     "price": 1836,
@@ -951,10 +996,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "年付轻量版",
     "billingCycle": "annual",
     "price": 109,
@@ -972,10 +1018,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "轻量包",
     "billingCycle": "one_time",
     "price": 219,
@@ -993,10 +1040,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "标准包",
     "billingCycle": "one_time",
     "price": 529,
@@ -1014,10 +1062,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "大容量包",
     "billingCycle": "one_time",
     "price": 959,
@@ -1035,10 +1084,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-muguang-jiasu-material-2026-11-12"
+      "src-muguang-jiasu-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "独享私人定制节点",
     "billingCycle": "monthly",
     "price": 680,
@@ -1056,10 +1106,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "乘风（Riding）",
     "billingCycle": "monthly",
     "price": 25,
@@ -1077,10 +1128,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "乘风（Riding）",
     "billingCycle": "quarterly",
     "price": 67,
@@ -1098,10 +1150,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "乘风（Riding）",
     "billingCycle": "semiannual",
     "price": 127,
@@ -1119,10 +1172,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "乘风（Riding）",
     "billingCycle": "annual",
     "price": 240,
@@ -1140,10 +1194,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "破风（Breaking）",
     "billingCycle": "monthly",
     "price": 55,
@@ -1161,10 +1216,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "破风（Breaking）",
     "billingCycle": "quarterly",
     "price": 148,
@@ -1182,10 +1238,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "破风（Breaking）",
     "billingCycle": "semiannual",
     "price": 280,
@@ -1203,10 +1260,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "破风（Breaking）",
     "billingCycle": "annual",
     "price": 528,
@@ -1224,10 +1282,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "御风（Mastery）",
     "billingCycle": "monthly",
     "price": 125,
@@ -1245,10 +1304,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "御风（Mastery）",
     "billingCycle": "quarterly",
     "price": 337,
@@ -1266,10 +1326,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "御风（Mastery）",
     "billingCycle": "semiannual",
     "price": 637,
@@ -1287,10 +1348,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "御风（Mastery）",
     "billingCycle": "annual",
     "price": 998,
@@ -1308,10 +1370,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "清风（Breeze）",
     "billingCycle": "annual",
     "price": 99,
@@ -1329,10 +1392,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "微风·不限时",
     "billingCycle": "one_time",
     "price": 100,
@@ -1350,10 +1414,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "信风·不限时",
     "billingCycle": "one_time",
     "price": 200,
@@ -1371,10 +1436,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-breezenet-material-2026-11-12"
+      "src-breezenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "长风·不限时",
     "billingCycle": "one_time",
     "price": 370,
@@ -1392,10 +1458,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "星耀版",
     "billingCycle": "monthly",
     "price": 25,
@@ -1413,10 +1480,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "星耀版",
     "billingCycle": "quarterly",
     "price": 67,
@@ -1434,10 +1502,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "星耀版",
     "billingCycle": "semiannual",
     "price": 127,
@@ -1455,10 +1524,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "星耀版",
     "billingCycle": "annual",
     "price": 240,
@@ -1476,10 +1546,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "星环版",
     "billingCycle": "monthly",
     "price": 45,
@@ -1497,10 +1568,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "星环版",
     "billingCycle": "quarterly",
     "price": 121,
@@ -1518,10 +1590,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "星环版",
     "billingCycle": "semiannual",
     "price": 229,
@@ -1539,10 +1612,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "星环版",
     "billingCycle": "annual",
     "price": 432,
@@ -1560,10 +1634,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "银河版",
     "billingCycle": "monthly",
     "price": 85,
@@ -1581,10 +1656,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "银河版",
     "billingCycle": "quarterly",
     "price": 229,
@@ -1602,10 +1678,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "银河版",
     "billingCycle": "semiannual",
     "price": 433,
@@ -1623,10 +1700,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "银河版",
     "billingCycle": "annual",
     "price": 816,
@@ -1644,10 +1722,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "宇宙版",
     "billingCycle": "monthly",
     "price": 150,
@@ -1665,13 +1744,14 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "宇宙版",
     "billingCycle": "quarterly",
-    "price": 405,
+    "price": 400,
     "trafficGB": 1000,
     "trafficPeriod": "monthly",
     "deviceLimit": "unlimited",
@@ -1686,13 +1766,14 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "宇宙版",
     "billingCycle": "semiannual",
-    "price": 765,
+    "price": 750,
     "trafficGB": 1000,
     "trafficPeriod": "monthly",
     "deviceLimit": "unlimited",
@@ -1707,13 +1788,14 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "宇宙版",
     "billingCycle": "annual",
-    "price": 1440,
+    "price": 1360,
     "trafficGB": 1000,
     "trafficPeriod": "monthly",
     "deviceLimit": "unlimited",
@@ -1728,10 +1810,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "学生版",
     "billingCycle": "annual",
     "price": 84,
@@ -1749,10 +1832,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "不限时套餐",
     "billingCycle": "one_time",
     "price": 680,
@@ -1770,10 +1854,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-feimaoyun-material-2026-11-12"
+      "src-feimaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "定制套餐",
     "billingCycle": "monthly",
     "price": 550,
@@ -1791,10 +1876,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "初云·福利版",
     "billingCycle": "monthly",
     "price": 19.99,
@@ -1812,10 +1898,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "初云·进阶版",
     "billingCycle": "monthly",
     "price": 25,
@@ -1833,10 +1920,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌云·基础版",
     "billingCycle": "monthly",
     "price": 43,
@@ -1854,10 +1942,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌云·基础版",
     "billingCycle": "quarterly",
     "price": 123,
@@ -1875,10 +1964,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌云·基础版",
     "billingCycle": "annual",
     "price": 408,
@@ -1896,10 +1986,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "御云·高级版",
     "billingCycle": "monthly",
     "price": 73,
@@ -1917,10 +2008,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "御云·高级版",
     "billingCycle": "quarterly",
     "price": 210,
@@ -1938,10 +2030,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "御云·高级版",
     "billingCycle": "annual",
     "price": 696,
@@ -1959,10 +2052,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "年付活动包",
     "billingCycle": "annual",
     "price": 96,
@@ -1980,10 +2074,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "闲云·随心包",
     "billingCycle": "one_time",
     "price": 99,
@@ -2001,10 +2096,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-dalaoyun-material-2026-11-12"
+      "src-dalaoyun-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "悠云·长享包",
     "billingCycle": "one_time",
     "price": 199,
@@ -2022,10 +2118,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入口",
     "billingCycle": "monthly",
     "price": 30,
@@ -2043,10 +2140,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入口",
     "billingCycle": "quarterly",
     "price": 85.5,
@@ -2064,10 +2162,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入口",
     "billingCycle": "semiannual",
     "price": 162,
@@ -2085,10 +2184,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入口",
     "billingCycle": "annual",
     "price": 306,
@@ -2106,10 +2206,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶",
     "billingCycle": "monthly",
     "price": 70,
@@ -2127,10 +2228,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶",
     "billingCycle": "quarterly",
     "price": 199.5,
@@ -2148,10 +2250,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶",
     "billingCycle": "semiannual",
     "price": 378,
@@ -2169,10 +2272,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶",
     "billingCycle": "annual",
     "price": 714,
@@ -2190,10 +2294,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端",
     "billingCycle": "monthly",
     "price": 120,
@@ -2211,10 +2316,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端",
     "billingCycle": "quarterly",
     "price": 342,
@@ -2232,10 +2338,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端",
     "billingCycle": "semiannual",
     "price": 648,
@@ -2253,10 +2360,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端",
     "billingCycle": "annual",
     "price": 1224,
@@ -2274,10 +2382,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业",
     "billingCycle": "monthly",
     "price": 200,
@@ -2295,10 +2404,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业",
     "billingCycle": "quarterly",
     "price": 570,
@@ -2316,10 +2426,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业",
     "billingCycle": "semiannual",
     "price": 1080,
@@ -2337,10 +2448,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业",
     "billingCycle": "annual",
     "price": 2040,
@@ -2358,10 +2470,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "年付标准",
     "billingCycle": "annual",
     "price": 119,
@@ -2379,10 +2492,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "不限时流量包 180 GB",
     "billingCycle": "one_time",
     "price": 239,
@@ -2400,10 +2514,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "不限时流量包 450 GB",
     "billingCycle": "one_time",
     "price": 569,
@@ -2421,10 +2536,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "不限时流量包 900 GB",
     "billingCycle": "one_time",
     "price": 1099,
@@ -2442,10 +2558,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wavenet-material-2026-11-12"
+      "src-wavenet-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "定制线路包",
     "billingCycle": "monthly",
     "price": 680,
@@ -2464,10 +2581,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入门方案",
     "billingCycle": "monthly",
     "price": 25,
@@ -2486,10 +2604,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入门方案",
     "billingCycle": "quarterly",
     "price": 71.25,
@@ -2508,10 +2627,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入门方案",
     "billingCycle": "semiannual",
     "price": 135,
@@ -2530,10 +2650,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入门方案",
     "billingCycle": "annual",
     "price": 255,
@@ -2552,10 +2673,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶方案",
     "billingCycle": "monthly",
     "price": 50,
@@ -2574,10 +2696,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶方案",
     "billingCycle": "quarterly",
     "price": 142.5,
@@ -2596,10 +2719,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶方案",
     "billingCycle": "semiannual",
     "price": 270,
@@ -2618,10 +2742,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶方案",
     "billingCycle": "annual",
     "price": 510,
@@ -2640,10 +2765,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端方案",
     "billingCycle": "monthly",
     "price": 110,
@@ -2662,10 +2788,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端方案",
     "billingCycle": "quarterly",
     "price": 313.5,
@@ -2684,10 +2811,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端方案",
     "billingCycle": "semiannual",
     "price": 594,
@@ -2706,10 +2834,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端方案",
     "billingCycle": "annual",
     "price": 1122,
@@ -2728,10 +2857,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业方案",
     "billingCycle": "monthly",
     "price": 190,
@@ -2750,10 +2880,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业方案",
     "billingCycle": "quarterly",
     "price": 541.5,
@@ -2772,10 +2903,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业方案",
     "billingCycle": "semiannual",
     "price": 1026,
@@ -2794,10 +2926,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业方案",
     "billingCycle": "annual",
     "price": 1938,
@@ -2816,10 +2949,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "年付标准轻量版",
     "billingCycle": "annual",
     "price": 99,
@@ -2838,10 +2972,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "单次轻量版 · 小流量包",
     "billingCycle": "one_time",
     "price": 189,
@@ -2860,10 +2995,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "单次轻量版 · 标准流量包",
     "billingCycle": "one_time",
     "price": 479,
@@ -2882,10 +3018,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "单次轻量版 · 精英流量包",
     "billingCycle": "one_time",
     "price": 799,
@@ -2904,10 +3041,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-flyv-material-2026-11-12",
-      "src-flyv-pricing-screenshots-2026-11-12"
+      "src-flyv-pricing-screenshots-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "原生 IP · 独享黄金专线",
     "billingCycle": "monthly",
     "price": 680,
@@ -2925,10 +3063,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "白银纪元",
     "billingCycle": "monthly",
     "price": 24,
@@ -2946,10 +3085,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "白银纪元",
     "billingCycle": "quarterly",
     "price": 68.4,
@@ -2967,10 +3107,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "白银纪元",
     "billingCycle": "semiannual",
     "price": 129.6,
@@ -2988,10 +3129,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "白银纪元",
     "billingCycle": "annual",
     "price": 244.8,
@@ -3009,10 +3151,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "黄金序列",
     "billingCycle": "monthly",
     "price": 48,
@@ -3030,10 +3173,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "黄金序列",
     "billingCycle": "quarterly",
     "price": 136.8,
@@ -3051,10 +3195,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "黄金序列",
     "billingCycle": "semiannual",
     "price": 259.2,
@@ -3072,10 +3217,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "黄金序列",
     "billingCycle": "annual",
     "price": 489.6,
@@ -3093,10 +3239,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "铂金至臻",
     "billingCycle": "monthly",
     "price": 105,
@@ -3114,10 +3261,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "铂金至臻",
     "billingCycle": "quarterly",
     "price": 299.25,
@@ -3135,10 +3283,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "铂金至臻",
     "billingCycle": "semiannual",
     "price": 567,
@@ -3156,10 +3305,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "铂金至臻",
     "billingCycle": "annual",
     "price": 1071,
@@ -3177,10 +3327,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "钻石穹顶",
     "billingCycle": "monthly",
     "price": 185,
@@ -3198,10 +3349,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "钻石穹顶",
     "billingCycle": "quarterly",
     "price": 527.25,
@@ -3219,10 +3371,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "钻石穹顶",
     "billingCycle": "semiannual",
     "price": 999,
@@ -3240,10 +3393,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "钻石穹顶",
     "billingCycle": "annual",
     "price": 1887,
@@ -3261,10 +3415,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "星耀风暴",
     "billingCycle": "annual",
     "price": 109,
@@ -3282,10 +3437,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "小流量包",
     "billingCycle": "one_time",
     "price": 229,
@@ -3303,10 +3459,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "标准流量包",
     "billingCycle": "one_time",
     "price": 549,
@@ -3324,10 +3481,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "精英流量包",
     "billingCycle": "one_time",
     "price": 1199,
@@ -3345,10 +3503,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-yinxingren-material-2026-11-12"
+      "src-yinxingren-material-2026-11-12",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "王者定制版（独享带宽）",
     "billingCycle": "monthly",
     "price": 680,
@@ -3366,10 +3525,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "舒心链接",
     "billingCycle": "monthly",
     "price": 19,
@@ -3387,10 +3547,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "舒心链接",
     "billingCycle": "quarterly",
     "price": 51,
@@ -3408,10 +3569,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "舒心链接",
     "billingCycle": "annual",
     "price": 182,
@@ -3429,10 +3591,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "省心链接",
     "billingCycle": "monthly",
     "price": 33,
@@ -3450,10 +3613,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "省心链接",
     "billingCycle": "quarterly",
     "price": 89,
@@ -3471,10 +3635,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "省心链接",
     "billingCycle": "annual",
     "price": 316,
@@ -3492,10 +3657,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "随心链接",
     "billingCycle": "monthly",
     "price": 77,
@@ -3513,10 +3679,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "随心链接",
     "billingCycle": "quarterly",
     "price": 207,
@@ -3534,10 +3701,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "随心链接",
     "billingCycle": "annual",
     "price": 739,
@@ -3555,10 +3723,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "忘忧链接",
     "billingCycle": "monthly",
     "price": 117,
@@ -3576,10 +3745,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "忘忧链接",
     "billingCycle": "quarterly",
     "price": 315,
@@ -3597,10 +3767,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "忘忧链接",
     "billingCycle": "annual",
     "price": 1123,
@@ -3618,10 +3789,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "MINI 链接",
     "billingCycle": "annual",
     "price": 79,
@@ -3639,10 +3811,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "100G 永久不限时",
     "billingCycle": "one_time",
     "price": 108,
@@ -3660,10 +3833,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-wuyou-material-2026-11-13"
+      "src-wuyou-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "300G 永久不限时",
     "billingCycle": "one_time",
     "price": 298,
@@ -3681,10 +3855,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Lite",
     "billingCycle": "monthly",
     "price": 25,
@@ -3702,10 +3877,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Lite",
     "billingCycle": "quarterly",
     "price": 67,
@@ -3723,10 +3899,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Lite",
     "billingCycle": "annual",
     "price": 240,
@@ -3744,10 +3921,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Plus",
     "billingCycle": "monthly",
     "price": 45,
@@ -3765,10 +3943,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Plus",
     "billingCycle": "quarterly",
     "price": 121,
@@ -3786,10 +3965,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Plus",
     "billingCycle": "annual",
     "price": 432,
@@ -3807,10 +3987,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Blaze",
     "billingCycle": "monthly",
     "price": 85,
@@ -3828,10 +4009,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Blaze",
     "billingCycle": "quarterly",
     "price": 229,
@@ -3849,10 +4031,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Blaze",
     "billingCycle": "annual",
     "price": 816,
@@ -3870,10 +4053,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Nova",
     "billingCycle": "monthly",
     "price": 150,
@@ -3891,13 +4075,14 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Nova",
     "billingCycle": "quarterly",
-    "price": 405,
+    "price": 400,
     "trafficGB": 1000,
     "trafficPeriod": "monthly",
     "deviceLimit": "unlimited",
@@ -3912,13 +4097,14 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Nova",
     "billingCycle": "annual",
-    "price": 1440,
+    "price": 1360,
     "trafficGB": 1000,
     "trafficPeriod": "monthly",
     "deviceLimit": "unlimited",
@@ -3933,10 +4119,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "年付版",
     "billingCycle": "annual",
     "price": 96,
@@ -3954,10 +4141,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-firefly-material-2026-11-13"
+      "src-firefly-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "不限时套餐",
     "billingCycle": "one_time",
     "price": 100,
@@ -3975,10 +4163,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "普通版",
     "billingCycle": "monthly",
     "price": 19.9,
@@ -3996,10 +4185,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "普通版",
     "billingCycle": "quarterly",
     "price": 53.9,
@@ -4017,10 +4207,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "普通版",
     "billingCycle": "semiannual",
     "price": 101.9,
@@ -4038,10 +4229,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "普通版",
     "billingCycle": "annual",
     "price": 191.9,
@@ -4059,10 +4251,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶版",
     "billingCycle": "monthly",
     "price": 29.9,
@@ -4080,10 +4273,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶版",
     "billingCycle": "quarterly",
     "price": 80.9,
@@ -4101,10 +4295,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶版",
     "billingCycle": "semiannual",
     "price": 152.9,
@@ -4122,10 +4317,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶版",
     "billingCycle": "annual",
     "price": 286.9,
@@ -4143,10 +4339,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "专业版",
     "billingCycle": "monthly",
     "price": 59.9,
@@ -4164,10 +4361,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "专业版",
     "billingCycle": "quarterly",
     "price": 161.9,
@@ -4185,10 +4383,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "专业版",
     "billingCycle": "semiannual",
     "price": 305.9,
@@ -4206,10 +4405,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "专业版",
     "billingCycle": "annual",
     "price": 547.9,
@@ -4227,10 +4427,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "至尊版",
     "billingCycle": "monthly",
     "price": 119.9,
@@ -4248,10 +4449,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "至尊版",
     "billingCycle": "quarterly",
     "price": 323.9,
@@ -4269,10 +4471,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "至尊版",
     "billingCycle": "semiannual",
     "price": 611.9,
@@ -4290,10 +4493,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "至尊版",
     "billingCycle": "annual",
     "price": 1150.9,
@@ -4311,10 +4515,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "节假日限时",
     "billingCycle": "monthly",
     "price": 14.9,
@@ -4332,10 +4537,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "节假日限时",
     "billingCycle": "quarterly",
     "price": 40.9,
@@ -4353,10 +4559,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "节假日限时",
     "billingCycle": "semiannual",
     "price": 75.9,
@@ -4374,10 +4581,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "节假日限时",
     "billingCycle": "annual",
     "price": 149.9,
@@ -4395,10 +4603,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "年付版限量款（全 IPLC 专线）",
     "billingCycle": "annual",
     "price": 79.9,
@@ -4416,10 +4625,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "年付加强专线（IEPL）",
     "billingCycle": "annual",
     "price": 120,
@@ -4437,10 +4647,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "永久不限时 100 GB",
     "billingCycle": "one_time",
     "price": 100,
@@ -4458,10 +4669,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "永久不限时 200 GB",
     "billingCycle": "one_time",
     "price": 160,
@@ -4479,10 +4691,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-weituyun-material-2026-11-13"
+      "src-weituyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "永久不限时 500 GB",
     "billingCycle": "one_time",
     "price": 340,
@@ -4500,10 +4713,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingmao-material-2026-11-13"
+      "src-lingmao-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Small",
     "billingCycle": "monthly",
     "price": 25,
@@ -4521,10 +4735,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingmao-material-2026-11-13"
+      "src-lingmao-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Small",
     "billingCycle": "quarterly",
     "price": 65,
@@ -4542,10 +4757,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingmao-material-2026-11-13"
+      "src-lingmao-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Small",
     "billingCycle": "annual",
     "price": 195,
@@ -4563,10 +4779,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingmao-material-2026-11-13"
+      "src-lingmao-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Big",
     "billingCycle": "monthly",
     "price": 45,
@@ -4584,10 +4801,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingmao-material-2026-11-13"
+      "src-lingmao-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Big",
     "billingCycle": "quarterly",
     "price": 125,
@@ -4605,10 +4823,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingmao-material-2026-11-13"
+      "src-lingmao-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "Big",
     "billingCycle": "annual",
     "price": 295,
@@ -4626,10 +4845,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingmao-material-2026-11-13"
+      "src-lingmao-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "年付小包",
     "billingCycle": "annual",
     "price": 85,
@@ -4647,10 +4867,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-lingmao-material-2026-11-13"
+      "src-lingmao-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "大流量定制（直播、电商专线）",
     "billingCycle": "monthly",
     "price": 999,
@@ -4668,10 +4889,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入门方案",
     "billingCycle": "monthly",
     "price": 20,
@@ -4689,10 +4911,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入门方案",
     "billingCycle": "quarterly",
     "price": 54,
@@ -4710,10 +4933,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入门方案",
     "billingCycle": "semiannual",
     "price": 102,
@@ -4731,10 +4955,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "入门方案",
     "billingCycle": "annual",
     "price": 192,
@@ -4752,10 +4977,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶方案",
     "billingCycle": "monthly",
     "price": 40,
@@ -4773,10 +4999,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶方案",
     "billingCycle": "quarterly",
     "price": 108,
@@ -4794,10 +5021,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶方案",
     "billingCycle": "semiannual",
     "price": 204,
@@ -4815,10 +5043,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶方案",
     "billingCycle": "annual",
     "price": 384,
@@ -4836,10 +5065,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端方案",
     "billingCycle": "monthly",
     "price": 100,
@@ -4857,10 +5087,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端方案",
     "billingCycle": "quarterly",
     "price": 270,
@@ -4878,10 +5109,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端方案",
     "billingCycle": "semiannual",
     "price": 510,
@@ -4899,10 +5131,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高端方案",
     "billingCycle": "annual",
     "price": 960,
@@ -4920,10 +5153,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业方案",
     "billingCycle": "monthly",
     "price": 180,
@@ -4941,10 +5175,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业方案",
     "billingCycle": "quarterly",
     "price": 486,
@@ -4962,10 +5197,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业方案",
     "billingCycle": "semiannual",
     "price": 918,
@@ -4983,10 +5219,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "商业方案",
     "billingCycle": "annual",
     "price": 1728,
@@ -5004,10 +5241,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "轻量版（全 IPLC 专线）",
     "billingCycle": "annual",
     "price": 99,
@@ -5025,10 +5263,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "不限时轻量包",
     "billingCycle": "one_time",
     "price": 100,
@@ -5046,10 +5285,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "不限时标准包",
     "billingCycle": "one_time",
     "price": 360,
@@ -5067,10 +5307,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "不限时大容量包",
     "billingCycle": "one_time",
     "price": 700,
@@ -5088,10 +5329,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-quanqiuyun-material-2026-11-13"
+      "src-quanqiuyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "独享私人专线节点",
     "billingCycle": "monthly",
     "price": 680,
@@ -5109,10 +5351,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-kuajie-material-2026-11-13"
+      "src-kuajie-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "轻云 Lite",
     "billingCycle": "monthly",
     "price": 20,
@@ -5130,10 +5373,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-kuajie-material-2026-11-13"
+      "src-kuajie-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "轻云 Lite",
     "billingCycle": "quarterly",
     "price": 54,
@@ -5151,10 +5395,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-kuajie-material-2026-11-13"
+      "src-kuajie-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "轻云 Lite",
     "billingCycle": "annual",
     "price": 192,
@@ -5172,10 +5417,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-kuajie-material-2026-11-13"
+      "src-kuajie-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "跃云 Leap",
     "billingCycle": "monthly",
     "price": 40,
@@ -5193,10 +5439,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-kuajie-material-2026-11-13"
+      "src-kuajie-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "跃云 Leap",
     "billingCycle": "annual",
     "price": 384,
@@ -5214,10 +5461,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-kuajie-material-2026-11-13"
+      "src-kuajie-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌云 Soar",
     "billingCycle": "monthly",
     "price": 90,
@@ -5235,10 +5483,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-kuajie-material-2026-11-13"
+      "src-kuajie-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "凌云 Soar",
     "billingCycle": "annual",
     "price": 864,
@@ -5256,10 +5505,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-kuajie-material-2026-11-13"
+      "src-kuajie-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "无界 Infinity",
     "billingCycle": "monthly",
     "price": 130,
@@ -5277,10 +5527,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-kuajie-material-2026-11-13"
+      "src-kuajie-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "无界 Infinity",
     "billingCycle": "annual",
     "price": 1248,
@@ -5298,10 +5549,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-kuajie-material-2026-11-13"
+      "src-kuajie-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "跨界年付版",
     "billingCycle": "annual",
     "price": 96,
@@ -5319,10 +5571,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "闪动 Flicker",
     "billingCycle": "monthly",
     "price": 24,
@@ -5340,10 +5593,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "闪动 Flicker",
     "billingCycle": "quarterly",
     "price": 64,
@@ -5361,10 +5615,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "闪动 Flicker",
     "billingCycle": "annual",
     "price": 230,
@@ -5382,10 +5637,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "飞跃 Leap",
     "billingCycle": "monthly",
     "price": 44,
@@ -5403,10 +5659,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "飞跃 Leap",
     "billingCycle": "quarterly",
     "price": 118,
@@ -5424,10 +5681,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "飞跃 Leap",
     "billingCycle": "annual",
     "price": 422,
@@ -5445,10 +5703,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "瞬移 Teleport",
     "billingCycle": "monthly",
     "price": 84,
@@ -5466,10 +5725,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "瞬移 Teleport",
     "billingCycle": "quarterly",
     "price": 226,
@@ -5487,10 +5747,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "瞬移 Teleport",
     "billingCycle": "annual",
     "price": 806,
@@ -5508,10 +5769,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "跃迁 Warp",
     "billingCycle": "monthly",
     "price": 134,
@@ -5529,10 +5791,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "跃迁 Warp",
     "billingCycle": "quarterly",
     "price": 369,
@@ -5550,10 +5813,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "跃迁 Warp",
     "billingCycle": "annual",
     "price": 1315,
@@ -5571,10 +5835,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-shanyue-material-2026-11-13"
+      "src-shanyue-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "闪跃年付版",
     "billingCycle": "annual",
     "price": 96,
@@ -5592,10 +5857,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "基础版",
     "billingCycle": "monthly",
     "price": 25,
@@ -5613,10 +5879,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "基础版",
     "billingCycle": "quarterly",
     "price": 65,
@@ -5634,10 +5901,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "基础版",
     "billingCycle": "semiannual",
     "price": 120,
@@ -5655,10 +5923,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "基础版",
     "billingCycle": "annual",
     "price": 250,
@@ -5676,10 +5945,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "优选版",
     "billingCycle": "monthly",
     "price": 45,
@@ -5697,10 +5967,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "优选版",
     "billingCycle": "quarterly",
     "price": 125,
@@ -5718,10 +5989,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "优选版",
     "billingCycle": "semiannual",
     "price": 245,
@@ -5739,10 +6011,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "优选版",
     "billingCycle": "annual",
     "price": 485,
@@ -5760,10 +6033,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "强化版",
     "billingCycle": "monthly",
     "price": 80,
@@ -5781,10 +6055,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "强化版",
     "billingCycle": "quarterly",
     "price": 230,
@@ -5802,10 +6077,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "强化版",
     "billingCycle": "semiannual",
     "price": 450,
@@ -5823,10 +6099,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "强化版",
     "billingCycle": "annual",
     "price": 850,
@@ -5844,10 +6121,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "顶配版",
     "billingCycle": "monthly",
     "price": 150,
@@ -5865,10 +6143,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "顶配版",
     "billingCycle": "quarterly",
     "price": 440,
@@ -5886,10 +6165,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "顶配版",
     "billingCycle": "semiannual",
     "price": 870,
@@ -5907,10 +6187,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "顶配版",
     "billingCycle": "annual",
     "price": 1750,
@@ -5928,10 +6209,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "小包·年付版",
     "billingCycle": "annual",
     "price": 98,
@@ -5949,10 +6231,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "基础餐不限时版",
     "billingCycle": "one_time",
     "price": 120,
@@ -5970,10 +6253,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "优选餐不限时版",
     "billingCycle": "one_time",
     "price": 220,
@@ -5991,10 +6275,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "强化餐不限时版",
     "billingCycle": "one_time",
     "price": 450,
@@ -6012,10 +6297,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-sogoyun-material-2026-11-13"
+      "src-sogoyun-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "至尊餐不限时版",
     "billingCycle": "one_time",
     "price": 850,
@@ -6033,10 +6319,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "超量150G",
     "billingCycle": "monthly",
     "price": 25,
@@ -6046,7 +6333,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-chaoliang-150-quarterly",
@@ -6054,10 +6341,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "超量150G",
     "billingCycle": "quarterly",
     "price": 75,
@@ -6067,7 +6355,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-chaoliang-150-semiannual",
@@ -6075,10 +6363,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "超量150G",
     "billingCycle": "semiannual",
     "price": 135,
@@ -6088,7 +6377,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-chaoliang-150-annual",
@@ -6096,10 +6385,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "超量150G",
     "billingCycle": "annual",
     "price": 240,
@@ -6109,7 +6399,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-jinjie-300-monthly",
@@ -6117,10 +6407,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶300G",
     "billingCycle": "monthly",
     "price": 50,
@@ -6130,7 +6421,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-jinjie-300-quarterly",
@@ -6138,10 +6429,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶300G",
     "billingCycle": "quarterly",
     "price": 145,
@@ -6151,7 +6443,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-jinjie-300-semiannual",
@@ -6159,10 +6451,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶300G",
     "billingCycle": "semiannual",
     "price": 270,
@@ -6172,7 +6465,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-jinjie-300-annual",
@@ -6180,10 +6473,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "进阶300G",
     "billingCycle": "annual",
     "price": 480,
@@ -6193,7 +6487,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-shanguang-500-monthly",
@@ -6201,10 +6495,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "闪光500G",
     "billingCycle": "monthly",
     "price": 70,
@@ -6214,7 +6509,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-shanguang-500-quarterly",
@@ -6222,10 +6517,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "闪光500G",
     "billingCycle": "quarterly",
     "price": 195,
@@ -6235,7 +6531,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-shanguang-500-semiannual",
@@ -6243,10 +6539,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "闪光500G",
     "billingCycle": "semiannual",
     "price": 385,
@@ -6256,7 +6553,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-shanguang-500-annual",
@@ -6264,10 +6561,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "闪光500G",
     "billingCycle": "annual",
     "price": 699,
@@ -6277,7 +6575,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-qijian-1t-monthly",
@@ -6285,10 +6583,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "旗舰1T版",
     "billingCycle": "monthly",
     "price": 130,
@@ -6298,7 +6597,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-qijian-1t-quarterly",
@@ -6306,10 +6605,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "旗舰1T版",
     "billingCycle": "quarterly",
     "price": 370,
@@ -6319,7 +6619,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-qijian-1t-semiannual",
@@ -6327,10 +6627,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "旗舰1T版",
     "billingCycle": "semiannual",
     "price": 699,
@@ -6340,7 +6641,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-qijian-1t-annual",
@@ -6348,10 +6649,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "旗舰1T版",
     "billingCycle": "annual",
     "price": 1249,
@@ -6361,7 +6663,7 @@
     "speedLimitMbps": "unlimited",
     "validityDays": null,
     "tier": "period",
-    "notes": "每 30 天自动刷新流量；晚高峰不降速"
+    "notes": "每 30 天自动刷新流量"
   },
   {
     "id": "xingdaomeng-tiexin-annual",
@@ -6369,10 +6671,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "贴心小包（全 IPLC 专线）",
     "billingCycle": "annual",
     "price": 96,
@@ -6390,10 +6693,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "永久不限时 100",
     "billingCycle": "one_time",
     "price": 100,
@@ -6411,10 +6715,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "永久不限时 300",
     "billingCycle": "one_time",
     "price": 300,
@@ -6432,10 +6737,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "永久不限时 1TB",
     "billingCycle": "one_time",
     "price": 600,
@@ -6453,10 +6759,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-xingdaomeng-material-2026-11-13"
+      "src-xingdaomeng-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "定制套餐",
     "billingCycle": "monthly",
     "price": 680,
@@ -6475,10 +6782,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "极速A版",
     "billingCycle": "monthly",
     "price": 25,
@@ -6497,10 +6805,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "极速A版",
     "billingCycle": "quarterly",
     "price": 74,
@@ -6519,10 +6828,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "极速A版",
     "billingCycle": "semiannual",
     "price": 94,
@@ -6541,10 +6851,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "极速A版",
     "billingCycle": "annual",
     "price": 179,
@@ -6563,10 +6874,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "流光C版",
     "billingCycle": "monthly",
     "price": 34,
@@ -6585,10 +6897,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "流光C版",
     "billingCycle": "quarterly",
     "price": 96,
@@ -6607,10 +6920,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "流光C版",
     "billingCycle": "semiannual",
     "price": 147,
@@ -6629,10 +6943,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "流光C版",
     "billingCycle": "annual",
     "price": 249,
@@ -6651,10 +6966,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "量子B版",
     "billingCycle": "monthly",
     "price": 68,
@@ -6673,10 +6989,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "量子B版",
     "billingCycle": "quarterly",
     "price": 198,
@@ -6695,10 +7012,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "量子B版",
     "billingCycle": "semiannual",
     "price": 375,
@@ -6717,10 +7035,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "量子B版",
     "billingCycle": "annual",
     "price": 667,
@@ -6739,10 +7058,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "无界A版",
     "billingCycle": "monthly",
     "price": 138,
@@ -6761,10 +7081,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "无界A版",
     "billingCycle": "quarterly",
     "price": 398,
@@ -6783,10 +7104,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "无界A版",
     "billingCycle": "semiannual",
     "price": 567,
@@ -6805,10 +7127,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "无界A版",
     "billingCycle": "annual",
     "price": 998,
@@ -6827,10 +7150,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "轻量B版",
     "billingCycle": "annual",
     "price": 99,
@@ -6849,10 +7173,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "致敬斯诺克147永久C套餐",
     "billingCycle": "one_time",
     "price": 147,
@@ -6871,10 +7196,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-guangsuyun-material-2026-11-13",
-      "src-guangsuyun-pricing-2026-11-13"
+      "src-guangsuyun-pricing-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "定制套餐（美国原生家宽 IP，全 IPLC 专线接入）",
     "billingCycle": "monthly",
     "price": 680,
@@ -6892,10 +7218,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "普通人真够了包",
     "billingCycle": "monthly",
     "price": 20,
@@ -6913,10 +7240,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "普通人真够了包",
     "billingCycle": "quarterly",
     "price": 54,
@@ -6934,10 +7262,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "普通人真够了包",
     "billingCycle": "semiannual",
     "price": 102,
@@ -6955,10 +7284,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "普通人真够了包",
     "billingCycle": "annual",
     "price": 192,
@@ -6976,10 +7306,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "你以为用不到包",
     "billingCycle": "monthly",
     "price": 40,
@@ -6997,10 +7328,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "你以为用不到包",
     "billingCycle": "quarterly",
     "price": 108,
@@ -7018,10 +7350,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "你以为用不到包",
     "billingCycle": "semiannual",
     "price": 204,
@@ -7039,10 +7372,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "你以为用不到包",
     "billingCycle": "annual",
     "price": 384,
@@ -7060,10 +7394,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "瘾大就拉满包",
     "billingCycle": "monthly",
     "price": 100,
@@ -7081,10 +7416,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "瘾大就拉满包",
     "billingCycle": "quarterly",
     "price": 270,
@@ -7102,10 +7438,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "瘾大就拉满包",
     "billingCycle": "semiannual",
     "price": 510,
@@ -7123,10 +7460,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "瘾大就拉满包",
     "billingCycle": "annual",
     "price": 960,
@@ -7144,10 +7482,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "我全都要包",
     "billingCycle": "monthly",
     "price": 180,
@@ -7165,10 +7504,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "我全都要包",
     "billingCycle": "quarterly",
     "price": 486,
@@ -7186,10 +7526,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "我全都要包",
     "billingCycle": "semiannual",
     "price": 918,
@@ -7207,10 +7548,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "我全都要包",
     "billingCycle": "annual",
     "price": 1728,
@@ -7228,10 +7570,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "就是好用包",
     "billingCycle": "annual",
     "price": 96,
@@ -7249,10 +7592,11 @@
     "currency": "CNY",
     "dataStatus": "verified",
     "sourceIds": [
-      "src-u1s1-material-2026-11-13"
+      "src-u1s1-material-2026-11-13",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-11-13",
-    "updatedAt": "2026-11-13",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "定制包",
     "billingCycle": "monthly",
     "price": 600,
@@ -7271,10 +7615,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "初阶网络 · 基础视界",
     "billingCycle": "monthly",
     "price": 25,
@@ -7293,10 +7638,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "初阶网络 · 基础视界",
     "billingCycle": "quarterly",
     "price": 71.25,
@@ -7315,10 +7661,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "初阶网络 · 基础视界",
     "billingCycle": "semiannual",
     "price": 135,
@@ -7337,10 +7684,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "初阶网络 · 基础视界",
     "billingCycle": "annual",
     "price": 255,
@@ -7359,10 +7707,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "初阶网络 · 基础视界",
     "billingCycle": "biennial",
     "price": 480,
@@ -7381,10 +7730,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "初阶网络 · 基础视界",
     "billingCycle": "triennial",
     "price": 675,
@@ -7403,10 +7753,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "中阶加速 · 极清多线",
     "billingCycle": "monthly",
     "price": 60,
@@ -7425,10 +7776,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "中阶加速 · 极清多线",
     "billingCycle": "quarterly",
     "price": 171,
@@ -7447,10 +7799,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "中阶加速 · 极清多线",
     "billingCycle": "semiannual",
     "price": 324,
@@ -7469,10 +7822,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "中阶加速 · 极清多线",
     "billingCycle": "annual",
     "price": 612,
@@ -7491,10 +7845,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "中阶加速 · 极清多线",
     "billingCycle": "biennial",
     "price": 1152,
@@ -7513,10 +7868,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "中阶加速 · 极清多线",
     "billingCycle": "triennial",
     "price": 1620,
@@ -7535,10 +7891,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高阶专线 · 全球智联",
     "billingCycle": "monthly",
     "price": 110,
@@ -7557,10 +7914,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高阶专线 · 全球智联",
     "billingCycle": "quarterly",
     "price": 313.5,
@@ -7579,10 +7937,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高阶专线 · 全球智联",
     "billingCycle": "semiannual",
     "price": 594,
@@ -7601,10 +7960,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高阶专线 · 全球智联",
     "billingCycle": "annual",
     "price": 1122,
@@ -7623,10 +7983,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高阶专线 · 全球智联",
     "billingCycle": "biennial",
     "price": 2112,
@@ -7645,10 +8006,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "高阶专线 · 全球智联",
     "billingCycle": "triennial",
     "price": 2970,
@@ -7667,10 +8029,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "顶阶商业 · 全球骨干",
     "billingCycle": "monthly",
     "price": 190,
@@ -7689,10 +8052,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "顶阶商业 · 全球骨干",
     "billingCycle": "quarterly",
     "price": 541.5,
@@ -7711,10 +8075,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "顶阶商业 · 全球骨干",
     "billingCycle": "semiannual",
     "price": 1026,
@@ -7733,10 +8098,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "顶阶商业 · 全球骨干",
     "billingCycle": "annual",
     "price": 1938,
@@ -7755,10 +8121,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "顶阶商业 · 全球骨干",
     "billingCycle": "biennial",
     "price": 3648,
@@ -7777,10 +8144,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "顶阶商业 · 全球骨干",
     "billingCycle": "triennial",
     "price": 5130,
@@ -7799,10 +8167,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "天梯随行 · 年度保活方案",
     "billingCycle": "annual",
     "price": 89,
@@ -7821,10 +8190,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "云端买断 · 永不限时轻量包",
     "billingCycle": "one_time",
     "price": 169,
@@ -7843,10 +8213,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "云端买断 · 永不限时标准包",
     "billingCycle": "one_time",
     "price": 449,
@@ -7865,10 +8236,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "云端买断 · 永不限时精英包",
     "billingCycle": "one_time",
     "price": 849,
@@ -7887,10 +8259,11 @@
     "dataStatus": "verified",
     "sourceIds": [
       "src-tiziyun-material-2026-12-01",
-      "src-tiziyun-details-2026-12-01"
+      "src-tiziyun-details-2026-12-01",
+      "src-brand-database-2026-12-09"
     ],
-    "verifiedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-09",
+    "updatedAt": "2026-12-11",
     "name": "云端独享 · 私人定制专线",
     "billingCycle": "monthly",
     "price": 680,

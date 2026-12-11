@@ -279,7 +279,7 @@ describe("/updates/ 受影响页面的名称（审计 KW-09、KW-10）", () => {
       if (!dynamic.test(p)) continue;
       assert.equal(labelOf(p) !== null, live.has(p), p);
     }
-    assert.equal(labelOf("/brands/xingdaomeng/"), null);
+    assert.equal(labelOf("/brands/not-a-brand/"), null);
     assert.equal(labelOf("/guides/no-such-guide/"), null);
     assert.equal(labelOf("/speedtests/no-such-record/"), null);
   });

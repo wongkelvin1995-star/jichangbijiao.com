@@ -66,7 +66,8 @@ describe("导入脚本改过的数据（2026-11-26-claim-notes / plan-claims）"
 
   it("大佬云的购买入口是站长确认的推广链接，官网入口同步，来源已登记", () => {
     const d = brand("dalaoyun");
-    assert.match(d.purchaseUrl ?? "", /code=1NKFDD5G$/);
+    // 2026-12-11 按站长资料库（2026-12-09）换成新的推广链接
+    assert.match(d.purchaseUrl ?? "", /code=9xplPtHj$/);
     assert.equal(d.officialUrl, d.purchaseUrl);
     assert.ok(d.sourceIds.includes("src-affiliate-links-2026-11-26"));
   });

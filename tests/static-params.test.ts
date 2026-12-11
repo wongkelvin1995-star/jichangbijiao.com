@@ -46,6 +46,8 @@ after(() => {
 
 /** 数据里还是草稿的真实品牌（按 data/brands.json 现算，不写死品牌名） */
 const DRAFT_BRAND_SLUGS = (localRequire("../data/brands.json") as { slug: string; status: string }[]).filter((b) => b.status === "draft").map((b) => b.slug);
+/** 下线（archived）的品牌：按数据现算；星岛梦 2026-12-11 恢复上线后暂时没有 */
+const OFFLINE_BRAND_SLUGS = (localRequire("../data/brands.json") as { slug: string; status: string }[]).filter((b) => b.status === "archived").map((b) => b.slug);
 
 const slugs = (params: { slug: string }[]) => params.map((p) => p.slug).sort();
 const sorted = (list: string[]) => [...list].sort();
@@ -85,7 +87,7 @@ describe("正式环境：slug 正好是已发布的那些", () => {
     for (const { slug } of comparisonStaticParams()) assert.ok(getComparisonEntryBySlug(slug), slug);
     for (const { slug } of recordStaticParams()) assert.ok(getSpeedTestBySlug(slug) || getFieldTestBySlug(slug), slug);
     const brands = slugs(brandStaticParams());
-    for (const missing of ["LingDongYun", "xingdaomeng", "not-a-brand", ...DRAFT_BRAND_SLUGS]) assert.equal(brands.includes(missing), false, missing);
+    for (const missing of ["LingDongYun", "not-a-brand", ...OFFLINE_BRAND_SLUGS, ...DRAFT_BRAND_SLUGS]) assert.equal(brands.includes(missing), false, missing);
     // 梯子云 2026-12-01 上线（scripts/imports/2026-12-01-tiziyun.mjs），此前是草稿
     assert.ok(brands.includes("tiziyun"), "tiziyun");
     assert.equal(getBrandBySlug("LingDongYun"), undefined);
@@ -103,7 +105,7 @@ describe("预览环境：与页面查找函数同一套可见性", () => {
     }));
     // 草稿品牌按数据现算：目前没有草稿品牌时这一行没有对象，以后再有草稿品牌会自动核对
     for (const draft of DRAFT_BRAND_SLUGS) assert.ok(brands.includes(draft), `预览环境应能打开草稿品牌 ${draft}`);
-    assert.equal(brands.includes("xingdaomeng"), false, "下线品牌在预览环境也是 404");
+    for (const slug of OFFLINE_BRAND_SLUGS) assert.equal(brands.includes(slug), false, `下线品牌 ${slug} 在预览环境也是 404`);
     for (const draft of ["lingdongyun-vs-muguang", "breezenet-vs-flycat"]) assert.ok(comparisons.includes(draft), draft);
     inPreview(() => {
       for (const slug of brands) assert.ok(getBrandBySlug(slug), slug);
