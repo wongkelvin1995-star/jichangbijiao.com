@@ -17,7 +17,8 @@ const RECENT_LIMIT = 5;
 const TOPIC_NAMES = GUIDE_TOPICS.map((t) => t.name).join("、");
 
 const SEO = {
-  title: "机场选购指南与原创分析",
+  // 2026-12-11：Title 补上「机场怎么选」「机场哪个好」这两个问法，H1 不变（关键词映射见 docs/seo/KEYWORD_MAPPING.md）
+  title: "机场怎么选、机场哪个好：选购指南与原创分析",
   // 审计 CA-10：场景专题没有引用外部资料，描述不再说每篇都附资料来源，只说引用的资料列在文末
   description: `机场比较平台的原创指南，按主题分组：${TOPIC_NAMES}。从每 GB 成本、月付年付、测速报告、晚高峰到 IEPL、IPLC 线路与 Clash 订阅，每篇标注更新日期，引用的资料列在文末。`,
   path: "/guides/",

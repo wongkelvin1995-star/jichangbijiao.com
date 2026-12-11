@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "页面不存在（404）",
+  // 404 页面自己的描述，不再沿用首页的描述（2026-12-11 审计）
+  description: "你访问的页面不存在或已被移除。可以从首页、机场品牌大全、套餐价格表或选购指南重新查找。",
   robots: { index: false, follow: false },
 };
 

@@ -27,7 +27,9 @@ import { FaqList } from "@/components/ui/FaqList";
 import { getFeaturedGuides, getGuidesByCategory, getPublishedGuides } from "@/lib/articles";
 import { getPublishedComparisonEntries } from "@/lib/comparisons";
 import { getComparisons, getSiteStats } from "@/lib/data";
+import { NeedFinder } from "@/components/home/NeedFinder";
 import { RelatedBlog } from "@/components/home/RelatedBlog";
+import { buildNeedCategories } from "@/lib/need-categories";
 import { homeFaqGroups } from "@/lib/faq";
 import { buildBrandBoard, summarizeBoard } from "@/lib/home-brand-board";
 import { getDualCompareProps, getFilterBrandCards, selectHomePricePreview } from "@/lib/home-compare-views";
@@ -108,6 +110,7 @@ export default function HomePage() {
     comparisonCount: comparisonEntries.length,
   });
   const faqItems = faqGroups.flatMap((g) => g.items);
+  const needCategories = buildNeedCategories(brands);
 
   return (
     <>
@@ -125,6 +128,16 @@ export default function HomePage() {
         stats={stats}
         overview={overview}
       />
+
+      {/* 按需求选择机场（2026-12-11 站长决定）：数据条件现算的分类，不是排名，不写推荐理由；首屏按钮链到 #by-need */}
+      <Section
+        id="by-need"
+        kicker="02 · 按需求选择机场"
+        title="按需求看机场推荐：先用条件缩小范围"
+        description="低预算、每 GB 成本、大流量、长期付费、多设备与偶尔使用，每一类都写明数据条件，符合的品牌由套餐资料现算。"
+      >
+        <NeedFinder categories={needCategories} />
+      </Section>
 
       {/*
         03 智能筛选：标题、文案与视觉层级按改版要求调整。

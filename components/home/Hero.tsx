@@ -1,7 +1,7 @@
 import Link from "next/link";
 
 import { NO_DATA_LABEL } from "@/lib/format";
-import { HOME_SEO, SITE_NAME } from "@/lib/site";
+import { HOME_H1_EMPHASIS, HOME_SEO } from "@/lib/site";
 
 import { StatCounter } from "../ui/StatCounter";
 import { BrandSearch, type BrandSearchItem } from "./BrandSearch";
@@ -26,12 +26,12 @@ export interface HeroStats {
   lastDataUpdate: string | null;
 }
 
-/** 副标题分成两段输出：一行放不下时在逗号后换行，不会断在词中间 */
-const SUBTITLE = ["比价格 · 比速度 · 比稳定，", "让每一次选择都有数据参考。"] as const;
+/** 副标题分成两段输出：一行放不下时在逗号后换行，不会断在词中间（2026-12-11 站长给的首屏文字） */
+const SUBTITLE = ["通过品牌资料、套餐价格、流量成本与线路特点进行横向比较，", "让机场选择更透明、更容易理解。"] as const;
 
 const UNIT_CLASS = "ml-1 text-sm font-medium tracking-normal text-muted";
 
-/** 把标题按站名拆成三段，站名用渐变色强调；标题里没有站名时返回 null，整句原样输出 */
+/** 把标题按要强调的词拆成三段，这个词用渐变色强调；标题里没有这个词时返回 null，整句原样输出 */
 function splitByName(title: string, name: string): [string, string, string] | null {
   const at = name ? title.indexOf(name) : -1;
   if (at < 0) return null;
@@ -43,7 +43,7 @@ function splitByName(title: string, name: string): [string, string, string] | nu
  * 桌面端左侧是文字、入口与品牌搜索，右侧是数据面板；手机端依次为标题、文字、按钮、搜索、数据面板、统计卡。
  */
 export function Hero({ brands, stats, overview }: { brands: BrandSearchItem[]; stats: HeroStats; overview: HeroOverview }) {
-  const title = splitByName(HOME_SEO.h1, SITE_NAME);
+  const title = splitByName(HOME_SEO.h1, HOME_H1_EMPHASIS);
 
   return (
     <section className={`hero-shell ${styles.shell}`}>
@@ -58,7 +58,7 @@ export function Hero({ brands, stats, overview }: { brands: BrandSearchItem[]; s
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-12">
           {/* z-10：搜索下拉列表要盖在右侧面板和下方统计卡上面 */}
           <div className="relative z-10 min-w-0">
-            <p className="kicker-lab">COMPARE LAB · 数据比较实验室</p>
+            <p className="kicker-lab">机场比较 · COMPARE LAB · 2026</p>
 
             <h1 className={styles.title}>
               {title ? (
@@ -104,17 +104,21 @@ export function Hero({ brands, stats, overview }: { brands: BrandSearchItem[]; s
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-x-3 gap-y-2">
-              <Link href="/compare/" className="btn-primary flex-1 whitespace-nowrap sm:flex-none">
-                开始套餐对比
+              {/* 首屏四个入口（2026-12-11 站长指令）：按需求看推荐、品牌比较、套餐价格、选购指南 */}
+              <a href="#by-need" className="btn-primary flex-1 whitespace-nowrap sm:flex-none">
+                按需求查看机场推荐
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                   <path d="M5 12h14M13 6l6 6-6 6" />
                 </svg>
+              </a>
+              <Link href="/compare/" className="btn-secondary flex-1 whitespace-nowrap sm:flex-none">
+                机场品牌比较
               </Link>
-              <Link href="/ranking/" className="btn-secondary flex-1 whitespace-nowrap sm:flex-none">
-                查看机场排行榜
+              <Link href="/pricing/" className={`${styles.textLink} inline-flex min-h-11 items-center px-1 text-sm font-semibold whitespace-nowrap`}>
+                机场套餐价格
               </Link>
-              <Link href="/methodology/" className={`${styles.textLink} inline-flex min-h-11 items-center px-1 text-sm font-semibold whitespace-nowrap`}>
-                了解评分方法
+              <Link href="/guides/" className={`${styles.textLink} inline-flex min-h-11 items-center px-1 text-sm font-semibold whitespace-nowrap`}>
+                机场选购指南
               </Link>
             </div>
 

@@ -30,7 +30,7 @@ import { applyFilters, DEFAULT_FILTERS, isPlanLevelActive, representativePlan, s
 import { BILLING_CYCLE_ORDER } from "../lib/format";
 import { BOARD_BRAND_SLUGS } from "../lib/home-brand-board";
 import { lowestCostPerGBNote } from "../lib/pricing";
-import { HOME_H1, HOME_SEO, homeSeoText, MAIN_NAV } from "../lib/site";
+import { HOME_H1, HOME_H1_EMPHASIS, HOME_SEO, homeSeoText, MAIN_NAV } from "../lib/site";
 import type * as DataModule from "../lib/data";
 import type * as HomeCompareViewsModule from "../lib/home-compare-views";
 import type * as HomeSeoModule from "../lib/home-seo";
@@ -266,35 +266,28 @@ describe("传给浏览器的数据大小", () => {
   });
 });
 
-describe("首页 Title 与描述（2026-11-25 站长决定）", () => {
-  it("18 家、其中 7 家时的文案", () => {
-    const seo = homeSeoText(18, 7);
-    assert.equal(seo.title, "机场比较：18 家机场套餐价格、每 GB 成本与线路对比");
-    assert.ok(!seo.title.includes("｜"));
-    assert.ok([...seo.title].length <= 70);
-    assert.ok(seo.description.includes("本页汇总 18 家机场的套餐价格与每 GB 成本，其中 7 家"));
+describe("首页 Title 与描述（2026-12-11 站长决定：首页主词改为「机场推荐」）", () => {
+  it("Title 以「机场推荐 2026」开头、站名在结尾；描述带现算的品牌数", () => {
+    const seo = homeSeoText(19, 7);
+    assert.equal(seo.title, "机场推荐 2026｜机场品牌比较、套餐价格与高性价比选购指南 - 机场比较");
+    assert.ok(seo.title.startsWith("机场推荐"));
+    assert.ok(seo.description.startsWith("机场推荐与品牌比较指南"));
+    assert.ok(seo.description.includes("目前收录 19 家机场品牌"));
     const length = [...seo.description].length;
     assert.ok(length >= 50 && length <= 200, `描述 ${length} 字`);
   });
 
-  it("数不是正整数时去掉这个数，不写 0 家；对照表为 0 家时不写「其中…」那一句", () => {
-    const none = homeSeoText(0, 0);
-    assert.equal(none.title, "机场比较：机场套餐价格、每 GB 成本与线路对比");
-    assert.ok(!/\d/.test(none.title + none.description));
-    assert.ok(!none.description.includes("其中"));
-    assert.ok(none.description.includes("本页汇总机场的套餐价格与每 GB 成本，并提供"));
-    assert.ok(!homeSeoText(18, 0).description.includes("其中"));
-    assert.ok(!/\d/.test(homeSeoText(Number.NaN, -1).title));
+  it("品牌数不是正整数时不写那一句，不写 0 家", () => {
+    for (const n of [0, -1, Number.NaN, 1.5]) assert.ok(!homeSeoText(n).description.includes("目前收录"), String(n));
   });
 
-  it("getHomeSeo 用现算的品牌数：已发布的真实品牌，与对照表里已发布的品牌", () => {
+  it("getHomeSeo 用现算的品牌数；H1 以「机场推荐」开头且强调这个词", () => {
     const real = getRealBrands();
-    const published = new Set(real.map((b) => b.slug));
-    const board = BOARD_BRAND_SLUGS.filter((slug) => published.has(slug)).length;
     const seo = getHomeSeo();
-    assert.deepEqual(seo, { ...homeSeoText(real.length, board), h1: HOME_H1 });
-    assert.ok(seo.title.includes(`${real.length} 家`));
-    assert.equal(HOME_SEO.h1, "2026 机场比较与机场推荐指南");
+    assert.deepEqual(seo, { ...homeSeoText(real.length), h1: HOME_H1 });
+    assert.ok(seo.description.includes(`目前收录 ${real.length} 家`));
+    assert.equal(HOME_SEO.h1, "机场推荐：按预算、线路与使用需求比较机场品牌");
+    assert.ok(HOME_SEO.h1.startsWith(HOME_H1_EMPHASIS));
   });
 
   it("主导航里排行榜的说明是「排名、价格榜与品牌速览」", () => {

@@ -37,7 +37,8 @@ import { getAllPlanViews, getBrandSummaries, getCompatRows, type BrandSummary } 
  */
 const SEO = FIELD_TEST_POLICY.paused
   ? {
-      title: `2026 机场排行榜：${PROFILE_RANK_CONFIG.boardTitle}（${PROFILE_RANK_CONFIG.boardTag}）与价格榜`,
+      // 2026-12-11：Title 补上「机场排名」这个问法（关键词映射见 docs/seo/KEYWORD_MAPPING.md）
+      title: `2026 机场排行榜与机场排名：${PROFILE_RANK_CONFIG.boardTitle}（${PROFILE_RANK_CONFIG.boardTag}）与价格榜`,
       description: `按已核实的资料给已收录的机场品牌排名：${PROFILE_DIMENSIONS.map((d) => PROFILE_RANK_CONFIG.labels[d]).join("、")}三项计分，规则与每家的计分输入全部公开。${FIELD_TEST_POLICY.statement}，名次${PROFILE_RANK_CONFIG.boardTag}，不代表哪家更快更稳。另有分计费周期的套餐价格榜与品牌档案。`,
       path: "/ranking/",
     }

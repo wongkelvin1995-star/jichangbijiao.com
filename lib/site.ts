@@ -43,31 +43,28 @@ export const PUBLISHER = {
 };
 
 /**
- * 首页的 h1：原始建站说明指定的「2026 机场比较与机场推荐指南」（components/home/Hero.tsx 使用）。
- * 首页的 Title 与 Meta Description 不再写在这里，由 lib/home-seo.ts 用现算的品牌数调用 homeSeoText() 生成。
+ * 首页的 h1（2026-12-11 站长决定：首页主词由「机场比较」改为「机场推荐」，components/home/Hero.tsx 使用）。
+ * HOME_H1_EMPHASIS 是 H1 里用渐变色强调的那一段。
+ * 首页的 Title 与 Meta Description 不写在这里，由 lib/home-seo.ts 用现算的品牌数调用 homeSeoText() 生成。
  */
-export const HOME_H1 = "2026 机场比较与机场推荐指南";
+export const HOME_H1 = "机场推荐：按预算、线路与使用需求比较机场品牌";
+export const HOME_H1_EMPHASIS = "机场推荐";
 export const HOME_SEO = { h1: HOME_H1 } as const;
 
 /**
- * 首页的 Title 与 Meta Description（2026-11-25 站长决定）。
- *  - Title 写成「机场比较：{N} 家机场套餐价格、每 GB 成本与线路对比」：以站名开头，所以不再加「｜机场比较」后缀；
- *    「机场怎么选」这个问法交给支柱指南 complete-guide-2026，首页不再争。
- *  - 两个数都由调用方现算后传入，这里不写死：published 是已发布的真实品牌数；
- *    board 是首页价格对照表里已发布的品牌数——描述里「并排列出最低月付、年付实付金额与一次性流量包」只对这几家成立，
- *    所以分开写成「汇总 N 家，其中 B 家并排列出…」，不把 N 家都说成有这张对照表。
- *  - 数不是正整数时把这个数连同「家」字去掉，不写成 0 家；board 为 0 时整句「，其中…一次性流量包」都不写。
+ * 首页的 Title 与 Meta Description（2026-12-11 站长决定，取代 2026-11-25 以「机场比较」为主词的写法）。
+ *  - Title 以「机场推荐 2026」开头，站名「机场比较」放在结尾；「机场对比 / 机场比较工具」交给 /compare/。
+ *  - 描述沿用站长给的文字，后面加一句由数据现算的收录规模；品牌数不是正整数时这句不写，不写成 0 家。
+ *  - board 参数保留（首页价格对照表里的品牌数），目前描述里不再用到。
  * 本文件也被客户端组件引用，不能导入 lib/data.ts：data.ts 只能在服务端加载，而且它本身就导入了本文件，会形成循环依赖。
  */
-export function homeSeoText(published: number, board: number): { title: string; description: string } {
-  const count = (n: number) => (Number.isInteger(n) && n > 0 ? n : null);
-  const n = count(published);
-  const b = count(board);
-  const brands = n === null ? "机场" : `${n} 家机场`;
-  const boardClause = b === null ? "" : `，其中 ${b} 家并排列出最低月付、年付实付金额与一次性流量包`;
+export function homeSeoText(published: number, _board?: number): { title: string; description: string } {
+  const n = Number.isInteger(published) && published > 0 ? published : null;
   return {
-    title: `机场比较：${brands}套餐价格、每 GB 成本与线路对比`,
-    description: `机场套餐怎么挑：先算每 GB 成本，再看节点地区、线路类型与客户端限制。本页汇总${n === null ? "" : " "}${brands}的套餐价格与每 GB 成本${boardClause}，并提供按预算、流量、地区和客户端筛选的工具。所有数据标注来源与核验日期，缺失项明确标示，不提供未经实测的速度结论。`,
+    title: "机场推荐 2026｜机场品牌比较、套餐价格与高性价比选购指南 - 机场比较",
+    description:
+      "机场推荐与品牌比较指南，整理不同机场的套餐价格、流量额度、每 GB 成本、线路特点及适用场景。通过品牌资料、套餐横向对比与选购分析，帮助用户找到适合自身需求的机场服务。" +
+      (n === null ? "" : `目前收录 ${n} 家机场品牌，数据标注来源与核实日期。`),
   };
 }
 
