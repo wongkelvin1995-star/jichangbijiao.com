@@ -57,8 +57,8 @@
       "/speedtests/u1s1-node-batch-2026-04-04/",
       "/statistics/"
     ],
-    "indexNowSubmitted": false,
-    "indexNowSubmittedAt": null
+    "indexNowSubmitted": true,
+    "indexNowSubmittedAt": "2026-12-11T14:54:20.691Z"
   },
   {
     "id": "2026-12-11-brand-speed-records",
@@ -81,8 +81,8 @@
       "/brands/flyv/",
       "/brands/lingdongyun/"
     ],
-    "indexNowSubmitted": false,
-    "indexNowSubmittedAt": null
+    "indexNowSubmitted": true,
+    "indexNowSubmittedAt": "2026-12-11T14:54:18.826Z"
   },
   {
     "id": "2026-12-11-seo-recommend",
@@ -106,8 +106,8 @@
       "/guides/cost-per-gb-analysis/",
       "/guides/measuring-peak-hour-stability/"
     ],
-    "indexNowSubmitted": false,
-    "indexNowSubmittedAt": null
+    "indexNowSubmitted": true,
+    "indexNowSubmittedAt": "2026-12-11T14:54:16.960Z"
   },
   {
     "id": "2026-12-01-static-export",
