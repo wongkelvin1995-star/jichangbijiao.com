@@ -1921,7 +1921,7 @@
       ],
       "responseNote": "全天在线",
       "refundNote": "按订单及套餐条款执行，无固定无理由退款承诺",
-      "trialNote": null
+      "trialNote": "无免费试用"
     },
     "paymentMethods": [
       "支付宝",
@@ -2170,7 +2170,7 @@
       ],
       "responseNote": null,
       "refundNote": "需通过工单咨询",
-      "trialNote": null
+      "trialNote": "无免费试用"
     },
     "paymentMethods": [
       "支付宝",

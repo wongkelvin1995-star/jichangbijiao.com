@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-11-trial-notes",
+    "date": "2026-12-11",
+    "type": "data",
+    "summary": "站长确认有一说一、星岛梦都没有免费试用，两家补上试用说明，品牌资料完整度由 99% 变为 100%（20 个品牌 13 项全有值）；两篇品牌档案里「资料没有列出试用说明」的说法相应改写。",
+    "affectedPaths": [
+      "/",
+      "/brands/",
+      "/brands/u1s1/",
+      "/brands/xingdaomeng/",
+      "/ranking/",
+      "/statistics/"
+    ],
+    "indexNowSubmitted": false,
+    "indexNowSubmittedAt": null
+  },
+  {
     "id": "2026-12-11-brand-database",
     "date": "2026-12-11",
     "type": "data",
